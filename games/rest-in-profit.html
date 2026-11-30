@@ -826,6 +826,71 @@
       </p>
     </div>
 
+
+    <!-- ═══ Economy by the numbers ═══ -->
+    <style>
+      .eco-flow { display:grid; grid-template-columns:1fr auto 1fr; gap:18px; align-items:stretch; }
+      @media (max-width:760px) { .eco-flow { grid-template-columns:1fr; } .eco-hub { justify-self:center; } }
+      .eco-col { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px; }
+      .eco-col h4 { font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin:0 0 12px; }
+      .eco-item { border-left:2px solid var(--border); padding:4px 0 4px 12px; margin-bottom:12px; }
+      .eco-item:last-child { margin-bottom:0; }
+      .eco-item strong { display:block; font-size:0.85rem; color:var(--text); }
+      .eco-item span { font-size:0.76rem; color:var(--muted); line-height:1.5; }
+      .eco-hub { align-self:center; text-align:center; border-radius:50%; width:120px; height:120px; display:flex; flex-direction:column; justify-content:center; background:radial-gradient(circle,rgba(251,191,36,0.16),rgba(251,191,36,0.03)); border:1px solid rgba(251,191,36,0.45); }
+      .eco-hub b { color:#fbbf24; font-size:1rem; }
+      .eco-hub small { color:var(--muted); font-size:0.68rem; margin-top:4px; }
+      .eco-gem { margin-top:14px; background:var(--surface); border:1px dashed rgba(192,132,252,0.4); border-radius:12px; padding:14px 18px; font-size:0.8rem; color:var(--muted); line-height:1.6; }
+      .eco-chart { margin-top:28px; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 18px 12px; }
+      .eco-scroll { overflow-x:auto; }
+      .eco-scroll svg { min-width:560px; }
+      .eco-legend { font-size:0.74rem; color:var(--muted); margin:0 0 10px; display:flex; flex-wrap:wrap; row-gap:6px; }
+      .eco-table { width:100%; border-collapse:collapse; font-size:0.8rem; margin-top:28px; }
+      .eco-table th, .eco-table td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--border); }
+      .eco-table th { color:var(--text); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; }
+      .eco-table td { color:var(--muted); }
+      .eco-table td:first-child { color:var(--text); font-weight:600; }
+    </style>
+    <div style="margin-top:56px;" id="economy">
+      <div class="section-line">The economy, by the numbers</div>
+      <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
+        One currency runs both halves of the game. Combat earns it, and digging and upgrading spend it. Here's where coins come from, where they go, and the curves that keep the two sinks from fighting each other.
+      </p>
+      <div class="eco-flow">
+        <div class="eco-col">
+          <h4 style="color:#a3e635;">Sources</h4>
+          <div class="eco-item"><strong>Hero bounties</strong><span>Every kill pays out, multiplied by the monster's duplicate level: &times;1.0 / 1.25 / 1.6 / 2.0 / 2.5</span></div>
+          <div class="eco-item"><strong>Wave-clear bonus</strong><span>A lump sum for each wave you clear, so progressing earns more than sitting on kills.</span></div>
+          <div class="eco-item"><strong>Offline raids</strong><span>Simulated rather than paid out as time &times; rate, and capped at 8 hours so leaving for days doesn't pile up coins</span></div>
+          <div class="eco-item"><strong>Dig coins</strong><span>A small bonus. Kept small on purpose, so digging never competes with defending as a way to earn.</span></div>
+        </div>
+        <div class="eco-hub"><b>Coins</b><small>one currency,<br>both loops</small></div>
+        <div class="eco-col">
+          <h4 style="color:#fb7185;">Sinks</h4>
+          <div class="eco-item"><strong>Expeditions &middot; access</strong><span>Linear: 100 coins, +10 per run, capped at 2,000. Collecting stays affordable.</span></div>
+          <div class="eco-item"><strong>Attack &amp; Health &middot; power</strong><span>Exponential: 10 &times; rarity &times; 1.15<sup>level</sup>. Rarity multiplier &times;1 / 2.5 / 6. Hard cap at level 25 (base stat &times;3.5).</span></div>
+        </div>
+      </div>
+      <div class="eco-gem"><strong style="color:var(--accent2);">Soul Gems sit outside this loop.</strong> Free players earn them, and they buy time (extra digs, revives, collecting income early). They never buy into either sink, so the coin economy can't be paid around.</div>
+
+      <div class="eco-chart">
+        <div class="eco-legend"><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px dashed #a3e635;"></span>Expedition (run N)</span><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px solid #cbd5e1;"></span>Common stat level</span><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px solid #60a5fa;"></span>Rare stat level</span><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px solid #c084fc;"></span>Epic stat level</span></div>
+        <div class="eco-scroll"><svg viewBox="0 0 680 300" role="img" aria-label="Cost of the Nth purchase: expeditions rise linearly, stat upgrades rise exponentially" style="width:100%;height:auto;font-family:Inter,sans-serif;font-size:11px;fill:#7878a0;"><line x1="52" x2="664" y1="260.0" y2="260.0" stroke="#21213a"/><text x="44" y="264.0" text-anchor="end">0</text><line x1="52" x2="664" y1="199.0" y2="199.0" stroke="#21213a"/><text x="44" y="203.0" text-anchor="end">450</text><line x1="52" x2="664" y1="138.0" y2="138.0" stroke="#21213a"/><text x="44" y="142.0" text-anchor="end">900</text><line x1="52" x2="664" y1="77.0" y2="77.0" stroke="#21213a"/><text x="44" y="81.0" text-anchor="end">1,350</text><line x1="52" x2="664" y1="16.0" y2="16.0" stroke="#21213a"/><text x="44" y="20.0" text-anchor="end">1,800</text><text x="52.0" y="278" text-anchor="middle">0</text><text x="154.0" y="278" text-anchor="middle">4</text><text x="256.0" y="278" text-anchor="middle">8</text><text x="358.0" y="278" text-anchor="middle">12</text><text x="460.0" y="278" text-anchor="middle">16</text><text x="562.0" y="278" text-anchor="middle">20</text><text x="664.0" y="278" text-anchor="middle">24</text><text x="358" y="296" text-anchor="middle">Purchase number (expedition run, or upgrade level)</text><path d="M52.0,246.4 L77.5,245.1 L103.0,243.7 L128.5,242.4 L154.0,241.0 L179.5,239.7 L205.0,238.3 L230.5,237.0 L256.0,235.6 L281.5,234.2 L307.0,232.9 L332.5,231.5 L358.0,230.2 L383.5,228.8 L409.0,227.5 L434.5,226.1 L460.0,224.8 L485.5,223.4 L511.0,222.0 L536.5,220.7 L562.0,219.3 L587.5,218.0 L613.0,216.6 L638.5,215.3 L664.0,213.9" fill="none" stroke="#a3e635" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M52.0,258.6 L77.5,258.4 L103.0,258.2 L128.5,257.9 L154.0,257.6 L179.5,257.3 L205.0,256.9 L230.5,256.4 L256.0,255.9 L281.5,255.2 L307.0,254.5 L332.5,253.7 L358.0,252.7 L383.5,251.7 L409.0,250.4 L434.5,249.0 L460.0,247.3 L485.5,245.4 L511.0,243.2 L536.5,240.7 L562.0,237.8 L587.5,234.5 L613.0,230.7 L638.5,226.3 L664.0,221.2" fill="none" stroke="#cbd5e1" stroke-width="2.2"/><path d="M52.0,256.6 L77.5,256.1 L103.0,255.5 L128.5,254.8 L154.0,254.1 L179.5,253.2 L205.0,252.2 L230.5,251.0 L256.0,249.6 L281.5,248.1 L307.0,246.3 L332.5,244.2 L358.0,241.9 L383.5,239.1 L409.0,236.0 L434.5,232.4 L460.0,228.3 L485.5,223.5 L511.0,218.1 L536.5,211.8 L562.0,204.5 L587.5,196.2 L613.0,186.6 L638.5,175.6 L664.0,163.0" fill="none" stroke="#60a5fa" stroke-width="2.2"/><path d="M52.0,251.9 L77.5,250.6 L103.0,249.2 L128.5,247.6 L154.0,245.8 L179.5,243.6 L205.0,241.2 L230.5,238.4 L256.0,235.1 L281.5,231.4 L307.0,227.1 L332.5,222.2 L358.0,216.5 L383.5,210.0 L409.0,202.5 L434.5,193.8 L460.0,183.9 L485.5,172.5 L511.0,159.3 L536.5,144.2 L562.0,126.9 L587.5,106.9 L613.0,84.0 L638.5,57.5 L664.0,27.2" fill="none" stroke="#c084fc" stroke-width="2.2"/><circle cx="256.0" cy="235.6" r="4" fill="#c084fc"/><text x="250.0" y="223.6" text-anchor="end" fill="#c084fc">Epic passes a dig at level 8</text><circle cx="511.0" cy="222.0" r="4" fill="#60a5fa"/><text x="505.0" y="252.0" text-anchor="end" fill="#60a5fa">Rare at level 18</text></svg></div>
+        <p style="font-size:0.76rem; color:var(--muted); line-height:1.6; margin:8px 0 0;">Cost of the Nth purchase. Early on, a dig costs more than an upgrade, so the start of the game is about collecting. Epic upgrades pass the price of a dig at level 8, and Rare upgrades at level 18. Common upgrades never do, which keeps commons worth investing in next to stronger monsters.</p>
+      </div>
+
+      <table class="eco-table">
+        <tr><th>Coins to max one monster</th><th>Common</th><th>Rare</th><th>Epic</th></tr>
+        <tr><td>One stat, level 0 &rarr; 25</td><td>~2,100</td><td>~5,300</td><td>~12,800</td></tr>
+        <tr><td>Both stats</td><td>~4,300</td><td>~10,600</td><td>~25,500</td></tr>
+        <tr><td>Duplicates to max level</td><td>18</td><td>11</td><td>8</td></tr>
+      </table>
+
+      <p style="font-size:0.8rem; color:var(--muted); line-height:1.65; max-width:680px; margin-top:20px;">
+        <strong style="color:var(--text);">Why a hard cap:</strong> waves can only be tuned against a known maximum. Infinite upgrades would leave hero difficulty chasing a number that never stops. <strong style="color:var(--text);">What tuning changed:</strong> in the first closed test, players reached wave 100 too easily. I made hero HP and attack scale much faster and tied offline earnings to the player's relics.
+      </p>
+    </div>
+
     <!-- ═══ Relics ═══ -->
     <style>
       .wk-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; }
