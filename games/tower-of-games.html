@@ -4,14 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tower of Games | Dekel Riess</title>
-  <meta name="description" content="Tower of Games, a deckbuilder in Unreal Engine where the deck is board game pieces and your life is a piece on the grid. Design breakdown: an abandoned design question, a reversal onto a playable board, and commanders." />
+  <meta name="description" content="Tower of Games is a tactical deckbuilder where you build a deck of pieces and play them onto a shared board. See how I developed its grid combat, commanders and card abilities in Unreal Engine." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Tower of Games | Dekel Riess" />
-  <meta property="og:description" content="Tower of Games, a deckbuilder in Unreal Engine where the deck is board game pieces and your life is a piece on the grid. Design breakdown: an abandoned design question, a reversal onto a playable board, and commanders." />
+  <meta property="og:description" content="Tower of Games is a tactical deckbuilder where you build a deck of pieces and play them onto a shared board. See how I developed its grid combat, commanders and card abilities in Unreal Engine." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/games/tower-of-games.html" />
-  <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/dekel.png" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/tower-of-games.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -497,20 +499,17 @@
 
       <div class="game-meta-col">
         <span class="badge badge-wip">In Development</span>
-        <div style="display:flex; align-items:center; gap:12px; margin-top:12px;">
-          <img src="../tower_of_games.png" alt="Tower of Games logo" style="width:40px; height:40px; object-fit:contain; flex-shrink:0;" onerror="this.style.display='none'">
+        <div style="margin-top:12px;">
           <h2 style="margin:0;">Tower of Games</h2>
         </div>
-        <p class="concept">
-          A deckbuilder where the deck is board game pieces. You walk a branching tower map in 2.5D, and fights play out on a grid where pieces move and act on your command. The thing that is your life is a piece standing on that grid — and climbing means reaching the one standing on theirs.
-        </p>
+        <p class="concept">A tactical deckbuilder where you build a deck of pieces and play them onto a shared board. Deploy your pieces, move them around the grid, and protect your commander while trying to take down the enemy's.</p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Engine</span><span class="game-info-val">Unreal Engine 5, Blueprints</span></div>
           <div class="game-info-item"><span class="game-info-key">Genre</span><span class="game-info-val">Deckbuilder + grid tactics</span></div>
           <div class="game-info-item"><span class="game-info-key">Platform</span><span class="game-info-val">PC</span></div>
           <div class="game-info-item"><span class="game-info-key">Context</span><span class="game-info-val">Tiltan College, Introduction to Unreal</span></div>
           <div class="game-info-item"><span class="game-info-key">Team</span><span class="game-info-val">Solo: design and implementation</span></div>
-          <div class="game-info-item"><span class="game-info-key">Status</span><span class="game-info-val">Prototype — grid, movement and cards driving movement in engine</span></div>
+          <div class="game-info-item"><span class="game-info-key">Status</span><span class="game-info-val">Playable combat prototype</span></div>
         </div>
       </div>
 
@@ -518,38 +517,38 @@
         <div class="key-decisions">
           <h3>Key decisions</h3>
           <ol>
-            <li><strong>I abandoned the design question I started from,</strong> because I couldn't answer it and everything built on it would have been arbitrary. <a href="#question">More ↓</a></li>
-            <li><strong>I reversed onto a playable grid</strong> after explicitly ruling one out. <a href="#reversal">More ↓</a></li>
-            <li><strong>Every commander stands on the board — but only one of them moves.</strong> <a href="#commanders">More ↓</a></li>
-            <li><strong>Drawing a card costs your whole turn,</strong> which only works once there's something worth doing instead. <a href="#draw">More ↓</a></li>
+            <li><strong>I used chess pieces as placeholders</strong> while developing the board and combat rules for my own piece designs. <a href="#question">More ↓</a></li>
+            <li><strong>I added a playable board</strong> after initially deciding against it. <a href="#reversal">More ↓</a></li>
+            <li><strong>Every commander is on the board.</strong> The Architect's King can also move and act. <a href="#commanders">More ↓</a></li>
+            <li><strong>Drawing ends your turn,</strong> so getting another card means putting your next move on hold. <a href="#draw">More ↓</a></li>
           </ol>
         </div>
 
-        <div class="section-line" id="question">The question I couldn't answer</div>
-        <p class="body-text">I started from one question: <strong>if cards had never existed in real life, what piece would replace them?</strong> I wanted to break the rules a card takes for granted — that it's placed down to be played, that it carries an ability, that it sometimes has a cost. The first answer I liked was a deck built from board game pieces, with a class made mostly of chess pieces, each with health, damage and an effect.</p>
-        <p class="body-text">I set the question aside. I couldn't answer it beyond the chess idea, and by then I had also ruled out a playable board — and without a board, the chess framing collapses. Keeping a question I couldn't answer at the centre would have made every later decision arbitrary. The pieces survived; the thesis didn't. Chess became one class's set rather than the whole premise, which is also why the game spans board games generally instead of one.</p>
+        <div class="section-line" id="question">Starting with placeholder pieces</div>
+        <p class="body-text">The project started with a question: <strong>if cards didn't exist, what would a deckbuilder use instead?</strong> I liked the idea of building a deck out of pieces you could place and move on a board, each with its own health, damage and abilities.</p>
+        <p class="body-text">Chess pieces were placeholders while I worked out the combat. The goal was to build a board where I could create my own pieces, each with its own abilities and role. Familiar pieces gave me something to test while I figured out how movement, positioning and combat should work together.</p>
 
-        <div class="section-line" style="margin-top:36px;" id="reversal">Reversing onto the board</div>
-        <p class="body-text">The settled shape was 2.5D, a map walked with WASD, and a fixed arena camera for combat in the style of Slay the Spire. No playable board. That left fights as a card game with no spatial layer, in a game whose cards are board game pieces.</p>
-        <p class="body-text">I reversed it. Combat is now a <strong>grid</strong> in the vein of Duelyst: pieces occupy tiles and move where I send them. The map stayed Slay the Spire's branching structure, but the lines are corridors you walk rather than nodes you click, and you can walk back at a branch.</p>
+        <div class="section-line" style="margin-top:36px;" id="reversal">Adding a playable board</div>
+        <p class="body-text">My first plan was a 2.5D map you explored with WASD, with a fixed camera during fights, similar to Slay the Spire. There was no playable board. But the more I worked on it, the stranger it felt to use board game pieces without giving them a board to move around on.</p>
+        <p class="body-text">So I changed the combat to a <strong>grid</strong>, inspired by Duelyst. Pieces now occupy tiles and move where you send them. The planned tower map still follows a branching structure like Slay the Spire, but with corridors you can walk through and backtrack along.</p>
 
-        <div class="section-line" style="margin-top:36px;">What the design is built on</div>
+        <div class="section-line" style="margin-top:36px;">Core ideas</div>
         <div class="pillars-grid">
           <div class="pillar">
-            <h4>Your life is a piece</h4>
-            <p>No abstract health anywhere. Both sides have a commander standing on the grid. Winning means reaching theirs; losing means losing yours.</p>
+            <h4>Protect your commander</h4>
+            <p>Both sides have a commander on the board. You win by defeating theirs, and lose if yours goes down.</p>
           </div>
           <div class="pillar">
-            <h4>Keywords before content</h4>
-            <p>Set, Act, Choose and Extend are the vocabulary. New pieces are combinations of keywords, not new rules.</p>
+            <h4>Shared abilities</h4>
+            <p>Pieces share abilities such as Act, Set, Extend and Advance. Combining these lets me create new pieces without adding a new rule for each one.</p>
           </div>
           <div class="pillar">
-            <h4>Nothing is hidden</h4>
-            <p>Enemies telegraph everything: where they'll move, who they'll buff, the card they intend to play. The difficulty is in reading it, not in guessing.</p>
+            <h4>Show enemy intentions</h4>
+            <p>The goal is to show enemy actions in advance, including movement, buffs and cards. Players should be able to plan around what they can see.</p>
           </div>
           <div class="pillar">
-            <h4>A turn is one choice</h4>
-            <p>Each piece does one of move, defend or attack. Drawing costs the whole turn. Everything competes for the same scarce thing.</p>
+            <h4>Make each turn count</h4>
+            <p>Each piece can move, defend or attack. Drawing ends your turn, so you have to decide when an extra card is worth waiting for.</p>
           </div>
         </div>
 
@@ -559,156 +558,162 @@
 
     <div id="gameplay-footage" style="margin-top:64px; scroll-margin-top:90px;">
       <div class="section-line">Gameplay</div>
-      <div class="coming-soon">
-        <span class="coming-soon-icon">◆</span>
-        <div>
-          <div class="coming-soon-title">Footage coming as the build comes together</div>
-          <div class="coming-soon-sub">The prototype currently has the grid, camera, piece movement and cards driving that movement. Clips go here once combat and keywords are in.</div>
-        </div>
-      </div>
-      <!-- When footage exists, replace the .coming-soon block above with this:
-      <div class="gif-showcase">
+      <p class="body-text">The current prototype lets you deploy pieces from your hand, move, attack and defend. Enemies show their intended attacks, which can miss if you move the target out of the way. The tower map, placement restrictions and enemy deployment are still planned.</p>
+      <div class="gif-showcase" style="margin-top:20px;">
         <figure class="gif-slot">
           <video src="../tog_grid.mp4" aria-label="Tower of Games grid combat" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tog_grid.mp4 here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Combat video unavailable</span></div>
           <figcaption>Grid combat: <span>moving a piece, then attacking</span></figcaption>
         </figure>
         <figure class="gif-slot">
-          <video src="../tog_map.mp4" aria-label="Tower of Games map traversal" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tog_map.mp4 here</span></div>
-          <figcaption>The tower: <span>walking the branching map instead of clicking it</span></figcaption>
+          <video src="../tog_deploy.mp4" aria-label="Tower of Games deployment from hand" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Deployment video unavailable</span></div>
+          <figcaption>Deployment: <span>selecting a piece from hand and placing it</span></figcaption>
+        </figure>
+        <figure class="gif-slot">
+          <video src="../tog_intent.mp4" aria-label="Tower of Games telegraphed enemy intent" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Enemy intent video unavailable</span></div>
+          <figcaption>Enemy intent: <span>an attack misses after the target moves</span></figcaption>
         </figure>
       </div>
-      -->
     </div>
 
     <div id="commanders" style="margin-top:72px; scroll-margin-top:90px;">
-      <div class="section-line">The decision I'm proudest of: commanders on the board</div>
-      <p class="body-text">This is the change that made the grid matter, and it started as a complaint about my own design.</p>
+      <div class="section-line">Putting commanders on the board</div>
+      <p class="body-text">Putting commanders on the board gave positioning a much bigger role in combat. Before that, I wasn't happy with how little the grid added to a fight.</p>
 
       <div style="background:rgba(239,68,68,0.06); border:1px solid rgba(239,68,68,0.2); border-radius:12px; padding:20px 24px; margin-bottom:16px;">
         <h4 style="font-size:0.95rem; font-weight:700; color:#f87171; margin-bottom:8px;">The problem</h4>
-        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">The game is named after boards, but almost nothing about the grid mattered. Enemy health sat off the board behind their back row. Killing enemy pieces wasn't the win condition. Defend couldn't protect allies. So enemy pieces weren't obstacles to clear and couldn't shield anything — my pieces walked toward a wall to poke an abstract number. Strip the art away and the grid was a range meter.</p>
+        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">Enemy health originally sat off the board, behind the back row. Defeating enemy pieces didn't win the fight, and Defend couldn't protect allies. That meant there was little reason to fight through the enemy's formation. Most of the time, the grid just determined how far my pieces had to move before they could deal damage.</p>
       </div>
 
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px;">
-          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">The fix I rejected first</h4>
-          <div class="ba-tags"><span>CONSIDERED · every commander identical on the board</span><span class="after">BUILT · same board, different behaviour</span></div>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">Putting all commanders on the board as the same kind of piece cleans up the rules, but it costs the Architect his identity: if everyone's life is a piece, "my life is a piece" stops being his class and becomes the rulebook. That trade was too expensive, so I kept the idea and changed the shape.</p>
+          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Keeping the Architect distinct</h4>
+          <div class="ba-tags"><span>CONSIDERED · identical commanders</span><span class="after">BUILT · commanders with different roles</span></div>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I considered making every commander work the same way. That would simplify the rules, but it would also take away what made the Architect special: his King was already a piece on the board. I wanted to keep that identity while giving every fight a commander to target.</p>
         </div>
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px;">
           <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">What I built instead</h4>
           <div class="ba-tags"><span>BEFORE · two health models</span><span class="after">AFTER · one model, a <code>can act</code> flag</span></div>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">The default commander is a passive objective: it has health, holds a tile, can be shielded, and does nothing. The Architect's King is the exception — <strong>his commander plays.</strong> It moves and takes actions like any piece.</p>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">Most commanders now stay in place. They have health, occupy a tile and can be protected by other pieces. The Architect's King is different: <strong>it can move and take actions.</strong> You can use it in a fight, but you're also risking the piece you need to keep alive.</p>
         </div>
       </div>
 
       <div class="prog-row" style="margin-bottom:20px;">
         <div class="prog-block">
-          <h3>Plays</h3>
+          <h3>The Architect's King</h3>
           <ul>
             <li>The Architect's King</li>
             <li>Moves and acts like any piece</li>
-            <li>Can be walked out of danger</li>
-            <li>Or walked into a fight it shouldn't take</li>
+            <li>Can move out of danger</li>
+            <li>Can fight, but risks being defeated</li>
           </ul>
         </div>
         <div class="prog-block">
-          <h3>Sits</h3>
+          <h3>Enemy commanders</h3>
           <ul>
             <li>Every regular enemy and Gatekeeper</li>
-            <li>An objective to reach and kill</li>
-            <li>Their pieces body-block it</li>
-            <li>Defend can shield it</li>
+            <li>Defeat them to win</li>
+            <li>Their pieces can block your approach</li>
+            <li>Defend can protect them</li>
           </ul>
         </div>
         <div class="prog-block">
-          <h3>Sits and decays</h3>
+          <h3>The Arcanist (planned)</h3>
           <ul>
-            <li>The Arcanist — the wizard himself</li>
+            <li>The Arcanist, the wizard himself</li>
             <li>Immobile, no placement phase</li>
-            <li>His pressure comes from pieces that fade</li>
-            <li>Each fade hands him Armor</li>
+            <li>His pieces disappear after a few turns</li>
+            <li>Gains Armor when a piece fades</li>
           </ul>
         </div>
       </div>
 
       <div class="note-card">
-        <h4>Why this was worth reversing a settled design</h4>
-        <p>It gave the board a front that advances, so position, range and tempo all became live at once. It made the Architect's two existing costs make sense — the placement phase exists because a commander that acts needs positioning up front, and it eats one of his three capacity slots because it's genuinely a unit, not a health bar. And it answered an open question I'd been stuck on for days.</p>
-        <p>It was also <strong>less</strong> work than what it replaced: it deleted the abstract-health path, the off-board health UI and the branch in damage resolution that handled two models, in exchange for one commander class with a flag. The final boss stopped being a special case too — he was the only fight where the design had been fully itself, which in hindsight was the tell.</p>
+        <h4>Why the change helped</h4>
+        <p>With commanders on the board, positioning and range had a clearer purpose. It also helped explain two of the Architect's rules: you choose where to place his King at the start, and it takes up one of his three capacity slots because it can act like the rest of his pieces.</p>
+        <p>The change also simplified the implementation. I could remove the separate health UI and damage handling for off-board enemies, and use one commander class with a flag that controls whether it can act. The final boss already worked this way, so the same rules could now apply across fights.</p>
       </div>
     </div>
 
     <div id="draw" style="margin-top:72px; scroll-margin-top:90px;">
       <div class="section-line">Drawing costs a turn</div>
-      <p class="body-text">There's no free draw at the start of a turn. You open a fight with three cards, and after that <strong>pressing Draw ends your turn.</strong> Your hand isn't discarded, it persists, and it caps at five.</p>
-      <p class="body-text">For a while this was broken and I knew it without being able to say why. If drawing costs a turn, something else has to be worth that turn — and for the Architect, nothing was. Once his board was set and his King was walled behind it, there was no reason not to draw forever. The button was a dead choice dressed up as a decision.</p>
-      <p class="body-text">Putting the enemy commander on the board fixed it as a side effect. A reachable objective creates a race: a turn you spend drawing is a turn you don't advance, while your opponent does. Drawing became a tempo decision, which is what I wanted it to be in the first place.</p>
+      <p class="body-text">You start a fight with three cards and keep your hand between turns, up to a maximum of five. There's no automatic draw each turn. Instead, <strong>pressing Draw ends your turn.</strong></p>
+      <p class="body-text">At first, drawing didn't feel like much of a choice. Once the Architect had his pieces in place and his King safely behind them, there was little reason to do anything else. I wanted drawing to involve a tradeoff, but there wasn't enough pressure to act.</p>
+      <p class="body-text">Putting the enemy commander on the board helped. There was now a target to move toward, and drawing meant delaying that advance while the opponent took another turn. That gave the draw button the tradeoff I'd been looking for.</p>
       <div class="note-card">
         <h4>What this taught me</h4>
-        <p>I'd been treating the draw economy as a numbers problem — hand size, costs, how many cards per draw. It wasn't. It was a missing source of pressure somewhere else entirely in the game, and no amount of tuning the draw itself would have found it.</p>
+        <p>I'd been looking at hand size, draw costs and cards per draw to solve this. What helped was changing the combat around it. Drawing only became an interesting choice once there was a good reason to spend the turn doing something else.</p>
       </div>
     </div>
 
     <div style="margin-top:72px;">
       <div class="section-line">Keywords</div>
-      <p class="body-text">The keyword system is the first thing I wanted to build, before I'd reasoned my way to needing it. Four are defined and two slots are deliberately open, so pieces I design later can want something I haven't invented yet.</p>
+      <p class="body-text">Keywords were one of the first systems I wanted to build. Four currently work in the prototype, with a few more planned.</p>
       <div class="mechanics-grid">
         <div class="mechanic-card">
           <h3>Set</h3>
-          <p>The piece is dormant the turn it's deployed. When its condition triggers, the bonus fires and it can act normally after that. Setting <em>is</em> that piece's turn.</p>
+          <p>The piece waits on the turn it's deployed. When its condition is met, its bonus activates and it can act normally afterward. Setting uses that piece's turn.</p>
         </div>
         <div class="mechanic-card">
           <h3>Act</h3>
-          <p>An on-deploy trigger. The effect fires the moment the piece hits the board. Summoned pieces never trigger it, so summon chains can't feed themselves.</p>
+          <p>An effect that activates as soon as you deploy the piece. Pieces created by summoning don't trigger Act, which prevents repeated summon chains.</p>
         </div>
         <div class="mechanic-card">
-          <h3>Choose</h3>
-          <p>Presents two or three options affecting the board or the piece. The decision point sits inside the piece rather than before it.</p>
+          <h3>Advance</h3>
+          <p>Lets a piece move <em>and</em> attack in the same turn. Other pieces have to choose one action.</p>
         </div>
         <div class="mechanic-card">
           <h3>Extend</h3>
-          <p>Hits an enemy commander from anywhere, ignoring range. This is the anti-turtle keyword: it's why walling up a commander isn't a strategy.</p>
+          <p>Lets a piece hit the enemy commander from any distance. This gives players a way to threaten commanders protected behind a wall of pieces.</p>
         </div>
       </div>
-      <p class="body-text" style="margin-top:20px;"><strong>Defend didn't survive as a keyword.</strong> It became an action instead, alongside move and attack, because it isn't a property a piece has — it's a thing a piece spends its turn doing.</p>
+      <div class="note-card" style="margin-top:20px;">
+        <h4>Designed, not yet built</h4>
+        <p><strong>Choose</strong> gives a piece two or three options. <strong>Sworn N</strong> and <strong>Front N</strong> restrict placement to areas near your commander or the neutral row. <strong>Fade</strong> is the Arcanist's class rule: pieces disappear after a few turns and return to the discard pile. These are still at the design stage.</p>
+      </div>
+      <p class="body-text" style="margin-top:20px;"><strong>I changed Defend from a keyword to an action.</strong> It made more sense alongside moving and attacking, since defending is something a piece spends its turn doing.</p>
       <div class="note-card" style="margin-top:16px;">
-        <h4>A worked example — the Rook</h4>
-        <p>"<strong>Set:</strong> your King gains +10 Armor for 2 turns. <strong>Act:</strong> if your King is at 50% HP or below, summon 1 additional Rook." Two keywords, no new rules, and a piece that reads differently depending on how badly the fight is going.</p>
+        <h4>Example: the Rook</h4>
+        <p><strong>Set:</strong> your King gains +10 Armor for 2 turns. <strong>Act:</strong> if your King is at 50% HP or below, summon 1 additional Rook. The Rook combines protection with a way to get another piece on the board when your King is in trouble.</p>
       </div>
     </div>
 
     <div style="margin-top:72px;">
       <div class="section-line">Where it stands</div>
-      <p class="body-text">It's early. The prototype has the grid, camera control, piece movement and cards driving that movement. Combat, keywords and the tower are ahead of it.</p>
+      <p class="body-text">The game is currently a <strong>combat prototype</strong>. It has deployment, grid movement, attacks, Defend, four working keywords and four pieces: Pawn, Knight, Rook and Trebuchet. The tower map and placement restrictions aren't built yet. Enemy behaviour is basic: enemies advance toward your commander, but don't deploy pieces of their own.</p>
       <div class="postmortem-grid">
         <div class="pm-card pm-good">
-          <h4>Settled</h4>
+          <h4>Current design</h4>
           <ul>
             <li>Commanders on the board, with one model and a can-act flag</li>
-            <li>Grid combat with pieces that move on command</li>
-            <li>Four keywords, two slots held open on purpose</li>
-            <li>Draw as a turn cost rather than a free top-up</li>
-            <li>Fully telegraphed enemies — no hidden information</li>
+            <li>Grid combat with pieces that move on command <em>(built)</em></li>
+            <li>Deployment from hand, keys 1&ndash;5 <em>(built)</em></li>
+            <li>Act, Set, Extend and Advance <em>(built)</em></li>
+            <li>Pawn, Knight, Rook, Trebuchet <em>(built)</em></li>
+            <li>Drawing ends your turn</li>
+            <li>Enemies show their intended actions</li>
+            <li>The Trebuchet needs an adjacent ally to operate; commanders can't crew it</li>
             <li>Defend as an action, not a keyword</li>
           </ul>
         </div>
         <div class="pm-card pm-bad">
           <h4>Still open</h4>
           <ul>
-            <li>Commander distance. Too close and a fight is a two-turn rush; too far behind too many bodies and clearing the board is the only strategy. This is the next thing I test.</li>
-            <li>The two remaining keyword slots</li>
+            <li>Commander spacing is the next thing I want to test. Too close and fights end in a rush; too far back and you have to clear the whole board to reach them.</li>
+            <li>Enemies currently just advance toward your commander. Next, I want to give them their own hands, draws and deployments so there's more for the player to plan around.</li>
+            <li>Build and test Choose, Sworn, Front and Fade</li>
+            <li>Decide how many turns Fade pieces last, then use that to design the Arcanist's cards</li>
             <li>The opening draw-and-shuffle rule</li>
-            <li>Whether the Arcanist needs a capacity bonus to stay viable</li>
+            <li>Test whether the Arcanist needs room for more pieces</li>
           </ul>
         </div>
         <!-- TODO (Dekel): "What I'd change next" has to be yours, not a draft.
              The candidate below is written from your own log for you to rewrite or replace. -->
         <div class="pm-lesson">
           <h4>What I'd change next</h4>
-          <p>I designed the keyword vocabulary before I had a board worth using it on, and the draw economy before there was pressure to make drawing a real choice. Both ended up fine, but both were fixed by changing something else entirely — which tells me I was designing the pieces before the space they sit in. Next time the board comes first.</p>
+          <p>I spent a lot of time designing keywords and drawing rules before the board was ready. Both became easier to work on once I knew how positioning and commanders would work. Next time, I'd prototype the board earlier and use it to test the other systems as I go.</p>
         </div>
       </div>
     </div>
@@ -778,7 +783,7 @@
   .coming-soon-title { font-size: 0.95rem; font-weight: 700; color: var(--text); margin-bottom: 4px; }
   .coming-soon-sub { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
 
-  /* Map slots — show full map, don't crop */
+  /* Map slots, show full map, don't crop */
   .map-showcase {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
