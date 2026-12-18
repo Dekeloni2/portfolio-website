@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TiltanTale | Dekel Riess</title>
-  <meta name="description" content="TiltanTale, an Undertale-style RPG made in MonoGame where you fight your teachers. Design breakdown: bosses, playtesting, endings." />
+  <meta name="description" content="We turned our teachers into bosses in TiltanTale, an Undertale-inspired RPG with eight endings." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="TiltanTale | Dekel Riess" />
-  <meta property="og:description" content="TiltanTale, an Undertale-style RPG made in MonoGame where you fight your teachers. Design breakdown: bosses, playtesting, endings." />
+  <meta property="og:description" content="We turned our teachers into bosses in TiltanTale, an Undertale-inspired RPG with eight endings." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/games/tiltantale.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/tiltantale.png" />
   <meta property="og:image:width" content="1200" />
@@ -911,7 +911,7 @@
           <h2 style="margin:0;">TiltanTale</h2>
         </div>
         <p class="concept">
-          An Undertale-style RPG made in MonoGame. You're a student who has fallen into Tiltan College and has to find a way back out. You explore the school and fight your teachers as bosses in turn-based bullet-hell battles, where you can attack, act, use items, or spare a teacher once the right conditions are met.
+          We turned our teachers into bosses in this Undertale-inspired RPG. To escape Tiltan College, you’ll have to dodge their attacks and decide who to fight and who to spare.
         </p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Engine</span><span class="game-info-val">C#, MonoGame</span></div>
@@ -920,7 +920,7 @@
           <div class="game-info-item"><span class="game-info-key">Length</span><span class="game-info-val">~15 minutes</span></div>
           <div class="game-info-item"><span class="game-info-key">Team</span><span class="game-info-val">2 people</span></div>
           <div class="game-info-item"><span class="game-info-key">Role</span><span class="game-info-val">Developer, lead gameplay designer</span></div>
-          <div class="game-info-item"><span class="game-info-key">I owned</span><span class="game-info-val">Story, level design, attack patterns, sprites</span></div>
+          <div class="game-info-item"><span class="game-info-key">My work</span><span class="game-info-val">Story, level design, attack patterns and sprites</span></div>
           <div class="game-info-item"><span class="game-info-key">Status</span><span class="game-info-val">Released on itch.io</span></div>
         </div>
         <a href="play-tiltantale.html" style="display:flex; align-items:center; justify-content:center; gap:8px; margin-top:20px; padding:12px 22px; border-radius:8px; font-size:0.9rem; font-weight:700; color:#fff; background:linear-gradient(135deg, var(--accent), #7c3aed); box-shadow:0 0 20px rgba(147,51,234,0.35); text-decoration:none;">▶ Play in your browser</a>
@@ -930,42 +930,41 @@
 
       <div class="game-content-col">
         <div class="key-decisions">
-          <h3>Key decisions</h3>
+          <h3>Design notes</h3>
           <ol>
-            <li><strong>Built each boss on a real teacher,</strong> so the attack patterns are the character. <a href="#bosses">More ↓</a></li>
-            <li><strong>Wrote a separate ending for every combination of who you spared,</strong> so the choice actually changes something. <a href="#endings">More ↓</a></li>
-            <li><strong>Shortened attacks after a playtest,</strong> using Undertale's ~40-second attacks as the limit. <a href="#playtest">More ↓</a></li>
-            <li><strong>Skipped a tester's live-photo signs idea,</strong> because it wasn't worth the build time. <a href="#playtest">More ↓</a></li>
+            <li>Our math teacher opens with a wall of hexagons. <a href="#bosses">More ↓</a></li>
+            <li>Three teachers, eight possible endings. <a href="#endings">More ↓</a></li>
+            <li>We shortened two attacks after a playtest. <a href="#playtest">More ↓</a></li>
+            <li>We put jokes on the signs and skipped the live photos. <a href="#playtest">More ↓</a></li>
           </ol>
         </div>
 
 
-        <div class="section-line" id="breakdown">The problem</div>
-        <p class="body-text">TiltanTale started as an Undertale-inspired RPG set in my college. Since the game was only about 15 minutes long and built by two people in MonoGame with no engine tools, I had to find a way to make each teacher memorable without creating a huge amount of content.</p>
-        <p class="body-text">I based each boss on a real teacher from Tiltan and tied their attacks to things students would recognize from class. I also wrote different endings depending on who the player spared.</p>
+        <div class="section-line" id="breakdown">Turning teachers into bosses</div>
+        <p class="body-text">We had about 15 minutes of game time to make each teacher recognizable. We borrowed their favorite sayings, office decorations and running jokes from class.</p>
 
         <div class="section-line" style="margin-top:36px;">How a fight works</div>
-        <p class="body-text">On your turn you pick an action. On the teacher's turn you steer your CLOVER, a small token, through a bullet pattern inside the battle box. Survive it and it's your turn again.</p>
+        <p class="body-text">Pick an action, then steer your CLOVER around the teacher’s bullets until it’s your turn again.</p>
         <div class="mechanics-grid">
           <div class="mechanic-card">
             <div class="mechanic-icon"><img src="../attack.png" alt=""></div>
             <h3>FIGHT</h3>
-            <p>A marker sweeps across a bar; stop it in the center for the most damage. It's the direct route, but beating every teacher isn't always the ending you want.</p>
+            <p>Stop the marker in the middle of the bar for maximum damage.</p>
           </div>
           <div class="mechanic-card">
             <div class="mechanic-icon"><img src="../act.png" alt=""></div>
             <h3>ACT</h3>
-            <p>Talk, observe, or do something specific to that teacher. The right ACTs change the fight and open the way to sparing them.</p>
+            <p>Talk, observe or try an action unique to that teacher. The right combination lets you spare them.</p>
           </div>
           <div class="mechanic-card">
             <div class="mechanic-icon"><img src="../item.png" alt=""></div>
             <h3>ITEM</h3>
-            <p>Heal with things you found around the school. It matters when a boss has a long, escalating set of patterns.</p>
+            <p>Heal with items you’ve picked up around school.</p>
           </div>
           <div class="mechanic-card">
             <div class="mechanic-icon"><img src="../mercy.png" alt=""></div>
             <h3>MERCY</h3>
-            <p>Spare a teacher once their condition is met. It ends the fight without a knockout and changes how the school treats you.</p>
+            <p>Spare the teacher once you’ve met their conditions. They can show up again later.</p>
           </div>
         </div>
 
@@ -975,55 +974,54 @@
 
     <div style="margin-top:72px;">
       <div class="section-line" id="bosses">The bosses</div>
-      <p class="body-text">This was my first time designing bosses: patterns, pacing, difficulty, personality. Every pattern comes from something real about the teacher, like an in-joke, a quirk or a thing they always say. I wrote over 15 patterns in code, with no visual editor or animation timeline, on one battle system that new teachers, patterns and spare conditions plug into.</p>
+      <p class="body-text">We coded over 15 attack patterns in MonoGame without a visual editor or animation timeline. The teachers share one battle system, but each has different attacks and conditions for mercy.</p>
       <div class="gif-showcase" style="margin-bottom:16px;">
         <figure class="gif-slot">
           <video src="../tiltantale_attack1.mp4" aria-label="TiltanTale hexagon attack pattern" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tiltantale_attack1.gif here</span></div>
-          <figcaption>Hexagon: <span>David, our math teacher, swears "hexagons are best-a-gons." His fight opens with a wall of them.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Hexagon <span>David, our math teacher, swears “hexagons are best-a-gons.” His fight opens with a wall of them.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../tiltantale_attack2.mp4" aria-label="TiltanTale Napoleon's March attack pattern" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tiltantale_attack2.gif here</span></div>
-          <figcaption>Napoleon's March: <span>Dor, our game design teacher, has Minard's famous flow chart framed in his office. His pattern is built from it.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Napoleon’s March <span>We based this attack on the Minard chart hanging in Dor’s office.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../tiltantale_cloverbyte.mp4" aria-label="TiltanTale Cloverbyte attack pattern" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tiltantale_cloverbyte.gif here</span></div>
-          <figcaption>Cloverbyte: <span>a joke about a studio Dor often mentions in class. The pattern loops back around when you don't expect it.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Cloverbyte <span>A nod to a studio Dor mentions in class. Watch for the pattern to loop back.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../tiltantale_chess.mp4" aria-label="TiltanTale chessboard attack pattern" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tiltantale_chess.gif here</span></div>
-          <figcaption>Chessboard: <span>Dor loves chess for being simple with a very high skill ceiling. You can only move on chess tiles and attack by capturing pieces, and more pieces join over time, so you have to think before you move.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Chessboard <span>Dor loves chess. You move from square to square and attack by capturing pieces. The board gets more crowded as the fight goes on.</span></figcaption>
         </figure>
       </div>
-      <p class="body-text" style="font-size:0.82rem;">Each teacher has more patterns than these. Play it to find them.</p>
 
       <h4 style="font-size:0.95rem; font-weight:700; color:var(--text); margin-top:40px; margin-bottom:6px;">Spare or defeat</h4>
-      <p class="body-text">I wanted defeated and spared teachers to feel different beyond the battle result. A spared teacher dissolves into a puff of smoke and stays part of the world, so they can appear later in the story. A defeated one says their last words, crumbles to dust, and is gone permanently.</p>
+      <p class="body-text">A spared teacher disappears in a puff of smoke and can return later. A defeated teacher says a few last words, crumbles to dust and stays gone.</p>
       <div class="gif-showcase" style="margin-bottom:40px;">
         <figure class="gif-slot">
           <video src="../tiltantale_spare.mp4" aria-label="TiltanTale sparing a teacher" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tiltantale_spare.gif here</span></div>
-          <figcaption>Spared: <span>they turn to smoke and stay in the world.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Spared <span>A puff of smoke.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../tiltantale_defeat.mp4" aria-label="TiltanTale defeating a teacher" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tiltantale_defeat.gif here</span></div>
-          <figcaption>Defeated: <span>last words, then dust.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Defeated <span>Last words, then dust.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../tiltantale_attackminigame.mp4" aria-label="TiltanTale attack timing minigame" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop tiltantale_attackminigame.gif here</span></div>
-          <figcaption>FIGHT: <span>the timing bar, HP updating and the strike animation.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>FIGHT <span>Timing a strike.</span></figcaption>
         </figure>
       </div>
     </div>
 
     <div id="playtest" style="margin-top:72px; scroll-margin-top:90px;">
       <div class="section-line">What the playtest changed</div>
-      <p class="body-text">Late in development I watched a friend play the whole game without giving hints and took notes. Then I sorted the feedback into what to build and what to skip. Deciding what not to build mattered as much as the fixes.</p>
+      <p class="body-text">We let a friend play from start to finish without hints.</p>
 
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; overflow:hidden;">
@@ -1031,45 +1029,44 @@
           <div style="padding:18px 20px;">
             <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Shorter attacks</h4>
             <div class="ba-tags"><span>BEFORE · finale ≈ 60s</span><span class="after">AFTER · shortened</span></div>
-            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">The fights dragged. Undertale's longest attacks last about 40 seconds, but my <em>basic</em> attacks were already that long and the Cloverbyte finale ran close to a minute. If a basic attack takes as much attention as a boss's climax, the pacing is broken. I shortened Yakir's final lesson and the Cloverbyte pattern so the finales feel like finales instead of endurance tests.</p>
+            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">Our basic attacks ran about 40 seconds, as long as some of Undertale’s longest attacks. Cloverbyte’s finale took nearly a minute. We could feel the fights dragging, so we shortened Cloverbyte and Yakir’s final lesson.</p>
           </div>
         </div>
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px;">
           <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">No repeated attacks</h4>
           <div class="ba-tags"><span>BEFORE · same attack could repeat</span><span class="after">AFTER · no repeats in a row</span></div>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">David and Dor could use the same attack twice in a row. Players read boss fights as patterns, and repeats kill the tension and teach the wrong things. Now those two can't repeat an attack back to back.</p>
-          <p style="font-size:0.8rem; color:var(--muted); line-height:1.6; margin:14px 0 0; padding-top:12px; border-top:1px solid var(--border);">Both changes have the same reason: a boss fight is a rhythm the player has to be able to read, and length and variety are how I control it.</p>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">David and Dor could pick the same attack twice in a row. We made each switch patterns every turn.</p>
         </div>
       </div>
 
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 22px; margin-bottom:16px;">
-        <h4 style="margin:0 0 12px; font-size:0.95rem; color:var(--text);">Smaller fixes from the same session</h4>
+        <h4 style="margin:0 0 12px; font-size:0.95rem; color:var(--text);">Other changes</h4>
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:10px;">
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Hold to quit (1.25s)</strong><br>Escape used to quit instantly, so one slip and you were out.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Settings in game (C)</strong><br>Settings used to live outside the game.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Separate SFX and music volume</strong><br>Instead of one slider.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Fullscreen (F11)</strong><br>A proper toggle.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Hall music</strong><br>The Tiltan Hall track was too loud, so I turned it down.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Hold to quit (1.25s)</strong><br>One accidental tap of Escape used to end the game.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Settings in game (C)</strong><br>You can now change settings without leaving the game.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Sound and music</strong><br>Each has its own volume slider.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Fullscreen</strong><br>Press F11 to toggle.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Hall music</strong><br>I turned down the track in Tiltan Hall.</div>
         </div>
       </div>
 
       <div style="border-left:2px solid var(--border); padding:4px 0 4px 16px;">
-        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong style="color:var(--text);">Skipped:</strong> the tester suggested signs in the game that show live photos from Tiltan. I left it out. The signs carry small jokes instead, because the photo system would have added complexity without much payoff. A good idea still has to be worth the time it takes to build.</p>
+        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong style="color:var(--text);">A suggestion we skipped</strong> Our tester wanted the signs to show live photos from Tiltan. That would’ve taken too long to build, so we wrote little jokes for them instead.</p>
       </div>
     </div>
 
     <div style="margin-top:72px;">
       <div class="section-line">Story</div>
-      <p class="body-text">The story is based on my experience studying at Tiltan. I exaggerated familiar places, teachers and situations to create a parody version of the school, while still keeping the player's goal simple: escape and get home. Because each fight can end in a knockout or a spare, the way you fight is also the way you tell the story.</p>
+      <p class="body-text">We wrote TiltanTale as a parody of our time at college. The student just wants to go home. The teachers get in the way.</p>
       <div style="margin-top:20px;">
         <a href="https://drive.google.com/file/d/1zqWfrjA0Ob6FdtLIK3nvDj8_BYWL_L3j/view" target="_blank" rel="noopener" class="btn btn-primary">Read the full script ↗</a>
-        <p style="font-size:0.78rem; color:var(--muted); margin-top:10px;">Every teacher conversation, spare and fight route, and NPC reaction, with the state flags I tracked.</p>
+        <p style="font-size:0.78rem; color:var(--muted); margin-top:10px;">Includes teacher dialogue, NPC reactions and the flags we used to track choices.</p>
       </div>
     </div>
 
     <div style="margin-top:72px;">
       <div class="section-line" id="endings">Endings</div>
-      <p class="body-text">The game remembers every fight. Your epilogue depends on <em>which</em> teachers you spared, not how many, and every combination has its own ending, written from scratch. There's no shared template with names swapped in. I'm not going to say here what's in them.</p>
+      <p class="body-text">We wrote eight endings. Sparing David and defeating Dor gives you a different ending from sparing Dor and defeating David.</p>
 
       <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(150px,1fr)); gap:12px; margin-bottom:14px;">
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px; text-align:center;"><div style="font-size:1.15rem; letter-spacing:0.22em; color:var(--accent2); margin-bottom:8px;">○○○</div><div style="font-size:0.72rem; color:var(--muted); line-height:1.5;">All spared</div></div>
@@ -1082,58 +1079,58 @@
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px; text-align:center;"><div style="font-size:1.15rem; letter-spacing:0.22em; color:var(--accent2); margin-bottom:8px;">✕✕✕</div><div style="font-size:0.72rem; color:var(--muted); line-height:1.5;">All defeated</div></div>
       </div>
       <p style="font-size:0.75rem; color:var(--muted); line-height:1.6; max-width:660px; margin-bottom:28px;">
-        <span style="color:var(--accent2);">○</span> spared &nbsp;·&nbsp; <span style="color:var(--accent2);">✕</span> defeated. Eight endings, and one playthrough sees exactly one. I left the positions unlabeled on purpose; you find out who's who by playing.
+        <span style="color:var(--accent2);">○</span> spared &nbsp;·&nbsp; <span style="color:var(--accent2);">✕</span> defeated. You’ll find out which symbol belongs to which teacher as you play.
       </p>
 
       <div class="pillars-grid">
         <div class="pillar">
-          <h4>The cast changes</h4>
-          <p>Because each teacher can survive or disappear from the story, I had to write different dialogue and reactions depending on who was still around.</p>
+          <h4>Dialogue</h4>
+          <p>We rewrote conversations to account for who’s still around.</p>
         </div>
         <div class="pillar">
-          <h4>Each ending stands alone</h4>
-          <p>Each ending was written separately rather than generated from a shared template. That helped me keep the dialogue consistent with the choices made during that playthrough.</p>
+          <h4>Epilogues</h4>
+          <p>We wrote a separate scene for each combination.</p>
         </div>
         <div class="pillar">
-          <h4>No grading</h4>
-          <p>I intentionally avoided adding a morality score or "correct" route. The ending simply reflects the choices the player made.</p>
+          <h4>Morality</h4>
+          <p>There’s no score or preferred route.</p>
         </div>
         <div class="pillar">
-          <h4>Worth replaying</h4>
-          <p>Different combinations of spared and defeated teachers unlock different endings, giving players a reason to replay and see content they missed.</p>
+          <h4>Replaying</h4>
+          <p>Change one fight and you’ll see a different ending.</p>
         </div>
       </div>
     </div>
 
     <div style="margin-top:72px;">
       <div class="section-line">Maps</div>
-      <p class="body-text">I built the school by hand in Tiled. The level design is about guiding the player, putting encounters where they work, and letting the rooms tell some of the story.</p>
+      <p class="body-text">We built the school by hand in Tiled.</p>
       <div class="map-showcase">
         <figure class="map-slot">
           <img src="../entrance.png" alt="TiltanTale entrance map" onerror="this.closest('.map-slot').classList.add('gif-missing')">
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">▦</span><span>Drop <code>entrance.png</code> here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">▦</span><span>Preview unavailable</span></div>
           <figcaption>Entrance</figcaption>
         </figure>
         <figure class="map-slot">
           <img src="../elevator.png" alt="TiltanTale elevator map" onerror="this.closest('.map-slot').classList.add('gif-missing')">
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">▦</span><span>Drop <code>elevator.png</code> here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">▦</span><span>Preview unavailable</span></div>
           <figcaption>Elevator
-            <span style="display:block; font-weight:400; color:var(--muted); margin-top:6px; line-height:1.5;">A hub between Floor 0, Floor 2 (Cloverbite offices) and Floor 3 (Tiltan College). The elevator controls which areas you can reach and when.</span>
+            <span style="display:block; font-weight:400; color:var(--muted); margin-top:6px; line-height:1.5;">The elevator connects Floor 0, the Cloverbite offices on Floor 2 and Tiltan College on Floor 3. It controls when each floor opens.</span>
           </figcaption>
         </figure>
         <figure class="map-slot" style="grid-column:1 / -1;">
           <img src="../tiltan_hall.png" alt="TiltanTale Tiltan Hall map" style="aspect-ratio:1200 / 640; object-fit:contain;" onerror="this.closest('.map-slot').classList.add('gif-missing')">
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">▦</span><span>Drop <code>tiltan_hall.png</code> here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">▦</span><span>Preview unavailable</span></div>
           <figcaption>Tiltan Hall
-            <span style="display:block; font-weight:400; color:var(--muted); margin-top:6px; line-height:1.5;">The floor where the teacher fights happen. Things to interact with around the hall give you a breather between fights.</span>
+            <span style="display:block; font-weight:400; color:var(--muted); margin-top:6px; line-height:1.5;">All the boss fights happen here. You can poke around the hall between classes.</span>
           </figcaption>
         </figure>
       </div>
     </div>
 
     <div style="margin-top:72px;">
-      <div class="section-line">What I'd change</div>
-      <p class="body-text">Some players never figured out that the right ACTs lead to mercy. I'd add a clearer sign in the fight when a spare condition is met, and an easier difficulty so players who bounce off bullet hell can still reach the story.</p>
+      <div class="section-line">What we’d change</div>
+      <p class="body-text">Some players missed the link between ACT and MERCY. We’d signal when a teacher is ready to be spared and add an easier mode for players who want to see the story.</p>
     </div>
   </div>
 </section>
@@ -1315,7 +1312,7 @@
 <section id="contact">
   <div class="container">
     <h2>Contact</h2>
-    <p>I'm open to internships and collaborations, and happy to get feedback on work in progress.</p>
+    <p>I’m open to internships and collaborations. Feedback on my games is welcome too.</p>
     <div class="contact-links">
       <a href="mailto:dekelriess@gmail.com" class="btn btn-primary">✉ dekelriess@gmail.com</a>
       <a href="https://linkedin.com/in/dekel-riess-39172433b" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>

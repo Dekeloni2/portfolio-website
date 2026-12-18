@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dekelatro | Dekel Riess</title>
-  <meta name="description" content="Dekelatro, a poker roguelike Dekel Riess built alone in C#: hand evaluator, joker system, scoring and shop, plus original jokers and balance." />
+  <meta name="description" content="I built a poker roguelike from scratch in C# for my final project, including the scoring system, shop and about 20 jokers." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Dekelatro | Dekel Riess" />
-  <meta property="og:description" content="Dekelatro, a poker roguelike Dekel Riess built alone in C#: hand evaluator, joker system, scoring and shop, plus original jokers and balance." />
+  <meta property="og:description" content="I built a poker roguelike from scratch in C# for my final project, including the scoring system, shop and about 20 jokers." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/games/balatro.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/dekelatro.png" />
   <meta property="og:image:width" content="1200" />
@@ -948,7 +948,7 @@
           <h2 style="margin:0;">Dekelatro</h2>
         </div>
         <p class="concept">
-          A poker roguelike I built alone in C# for my Intro to C# final project, with no engine and no card library. I wrote the hand evaluator, the joker system, the scoring and the shop, then rebalanced the numbers and added jokers of my own.
+          I rebuilt Balatro in the C# console for my Intro to C# final. I wrote the card logic from scratch, changed the scoring and added my own jokers.
         </p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Language</span><span class="game-info-val">C#, no engine (console)</span></div>
@@ -967,12 +967,12 @@
       <!-- Content column -->
       <div class="game-content-col">
         <div class="key-decisions">
-          <h3>Key decisions</h3>
+          <h3>Design notes</h3>
           <ol>
-            <li><strong>Rebuilt Balatro instead of starting from a blank page,</strong> to learn why its scoring, jokers and shop fit together. <a href="#breakdown">More ↓</a></li>
-            <li><strong>Made every joker a subclass of one base class,</strong> so adding a joker never touches the scorer. <a href="#breakdown">More ↓</a></li>
-            <li><strong>Only cards in the combo score their chips,</strong> so which cards you play matters more. <a href="#changes">More ↓</a></li>
-            <li><strong>Added Pi Man, a joker of my own,</strong> as a risky build-around you have to plan your hands for. <a href="#changes">More ↓</a></li>
+            <li>How I worked out the scoring order <a href="#breakdown">More ↓</a></li>
+            <li>Adding jokers without changing the scorer <a href="#breakdown">More ↓</a></li>
+            <li>Which cards count toward a pair <a href="#changes">More ↓</a></li>
+            <li>Pi Man, a joker that needs an Ace, a 3 and a 4 <a href="#changes">More ↓</a></li>
           </ol>
         </div>
 
@@ -981,59 +981,59 @@
         <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:10px; border:1px solid var(--border); margin-bottom:8px;">
           <iframe src="https://www.youtube.com/embed/I_cDxYgxb6o" title="Dekelatro gameplay walkthrough" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute; top:0; left:0; width:100%; height:100%;"></iframe>
         </div>
-        <p class="body-text" style="font-size:0.8rem;">I play a run and explain how the game works and why I changed what I changed.</p>
+        <p class="body-text" style="font-size:0.8rem;">I play through a run and explain the changes I made.</p>
 
-        <div class="section-line" id="breakdown">Why rebuild Balatro</div>
-        <p class="body-text">Rebuilding a game I admire made me work out why its scoring, jokers and shop fit together, instead of just knowing that they do. I reverse-engineered the math and wrote it again in C#. Four parts took most of the work.</p>
+        <div class="section-line" id="breakdown">Rebuilding Balatro</div>
+        <p class="body-text">I wanted to know how the shop prices and joker effects fit the scoring math. I worked it out by rebuilding all three without a game engine or a card library.</p>
         <div class="mechanics-grid">
           <div class="mechanic-card">
             <div class="mechanic-icon"><img src="../handevaluator_icon.png" alt=""></div>
             <h3>Hand evaluator</h3>
-            <p>Groups cards by rank, checks for flushes and straights (Ace high and Ace low) and breaks ties by kicker. Hands of fewer than five cards go through a separate path.</p>
+            <p>Groups cards by rank, recognizes flushes and straights with high or low Aces, and breaks ties by kicker. Short hands get a separate check.</p>
           </div>
           <div class="mechanic-card">
             <div class="mechanic-icon">◈</div>
             <h3>Jokers</h3>
-            <p>A <code>Joker</code> base class with virtual scoring hooks. Each of the ~20 jokers is a subclass that overrides only what it changes, so a new joker never touches the scorer.</p>
+            <p>Each of the roughly 20 jokers inherits from the <code>Joker</code> base class. I override just the scoring steps that joker changes.</p>
           </div>
           <div class="mechanic-card">
             <div class="mechanic-icon"><img src="../handevaluator_icon.png" alt=""></div>
             <h3>Scoring</h3>
-            <p>Card chips, then the hand-type bonus, then each joker's chip, mult and ×mult effects, then Planet upgrades. The order never changes, so the result is predictable.</p>
+            <p>I count card chips first, then the hand bonus. Jokers apply chips, multipliers and multiplier bonuses in order. Planet upgrades come last.</p>
           </div>
           <div class="mechanic-card">
             <div class="mechanic-icon"><img src="../shopeconomy.png" alt=""></div>
             <h3>Shop</h3>
-            <p>Rarity rolls at 70 / 25 / 5 (Common / Uncommon / Rare). It never offers a duplicate or something you already own, and each reroll costs more than the last.</p>
+            <p>Shop odds are 70% Common, 25% Uncommon and 5% Rare. It filters out duplicates and jokers you own. Each reroll costs more.</p>
           </div>
         </div>
 
-        <div class="section-line" id="changes" style="margin-top:36px;">What I changed from Balatro</div>
+        <div class="section-line" id="changes" style="margin-top:36px;">My version</div>
         <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:8px;">
           <div class="note-card">
-            <h4>Pi Man, a joker of my own</h4>
-            <p>A Rare joker: if the hand has an Ace, a 3 and a 4, its chips are raised to the power of <strong>3.14</strong>. It's a math joke, and also a risky build-around, because you have to bend your hand choices to trigger it.</p>
+            <h4>Pi Man</h4>
+            <p>Play an Ace, a 3 and a 4 together and this Rare joker raises your chips to the power of 3.14. I liked the idea of tempting someone to break up a good hand for a math joke.</p>
           </div>
           <div class="note-card">
-            <h4>Only cards in the combo score</h4>
-            <p>For pairs, trips and full houses, only the cards in the combo add their chips, not every card you played. Which cards you play matters more, and the rule shaped how I wrote the scorer.</p>
+            <h4>Scoring a pair</h4>
+            <p>Play a pair and three unrelated cards and only the pair adds chips. Trips and full houses follow the same rule.</p>
           </div>
           <div class="note-card">
             <h4>Partial hands</h4>
-            <p>You can play fewer than five cards. A separate path recognizes partial pairs, trips and straight or flush fragments, so short hands still score.</p>
+            <p>You can play fewer than five cards. The evaluator recognizes pairs, trips and parts of a straight or flush.</p>
           </div>
           <div class="note-card">
-            <h4>My own balance</h4>
-            <p>I raised every hand's base chips and mult well above Balatro's, and set my own joker prices, sell values and reroll costs.</p>
+            <h4>Balance</h4>
+            <p>I raised base chips and multipliers for every hand and set my own joker prices, resale values and reroll costs.</p>
           </div>
         </div>
         <p style="font-size:0.8rem; text-align:right; margin-bottom:28px;">
-          <a href="https://drive.google.com/file/d/1EI0id9EPUtome2YO-fD9UJKxaZQFsXCU/view?usp=sharing" target="_blank" rel="noopener">Full system documentation in the GDD ↗</a>
+          <a href="https://drive.google.com/file/d/1EI0id9EPUtome2YO-fD9UJKxaZQFsXCU/view?usp=sharing" target="_blank" rel="noopener">Read the full design doc ↗</a>
         </p>
 
         <div class="section-line" style="margin-top:36px;">What I learned</div>
-        <p class="body-text">Rebuilding a game taught me more than starting from a blank page would have. Jokers that are easy to add pushed me into real polymorphism instead of a growing switch statement, and predictable scoring meant pinning down the exact order effects resolve. Keeping track of what Balatro does and what I changed is what makes this project mine and not a clone.</p>
-        <p class="body-text">If I went back to it, I'd add more build-around jokers with stronger synergies, and a real UI so you can watch the score build up instead of reading it in a console.</p>
+        <p class="body-text">Jokers finally made polymorphism click for me. I could write a new one without adding another case to a giant switch statement. I also had to decide exactly when each effect fired, since multiplying before adding chips changes the score.</p>
+        <p class="body-text">I’d like to add more jokers that work well together and a UI that shows the score building up one card at a time.</p>
 
       </div>
     </div>
@@ -1069,7 +1069,7 @@
 <section id="contact">
   <div class="container">
     <h2>Contact</h2>
-    <p>I'm open to internships and collaborations, and happy to get feedback on work in progress.</p>
+    <p>I’m open to internships and collaborations. Feedback on my games is welcome too.</p>
     <div class="contact-links">
       <a href="mailto:dekelriess@gmail.com" class="btn btn-primary">✉ dekelriess@gmail.com</a>
       <a href="https://linkedin.com/in/dekel-riess-39172433b" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>

@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RunicRPG | Dekel Riess</title>
-  <meta name="description" content="RunicRPG, a 2.5D action RPG in Unity with a playable core loop: XP, drops, equipment scrolls and a rune skill tree." />
+  <meta name="description" content="RunicRPG is a 2.5D action RPG I built in Unity. The playable Knight build includes loot, equipment scrolls and a rune tree." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="RunicRPG | Dekel Riess" />
-  <meta property="og:description" content="RunicRPG, a 2.5D action RPG in Unity with a playable core loop: XP, drops, equipment scrolls and a rune skill tree." />
+  <meta property="og:description" content="RunicRPG is a 2.5D action RPG I built in Unity. The playable Knight build includes loot, equipment scrolls and a rune tree." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/games/sidescroller.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/runicrpg.png" />
   <meta property="og:image:width" content="1200" />
@@ -997,7 +997,7 @@
           <h2 style="margin:0;">RunicRPG</h2>
         </div>
         <p class="concept">
-          A 2.5D side-scrolling RPG where you fight monsters, upgrade your gear and upgrade your character. The core loop is playable: XP and leveling, loot drops, equipment scrolls and a rune skill tree. The rest is designed in a GDD. The point of the project is to make six systems (runes, crafting, scrolls, equipment, NPCs and classes) depend on each other instead of sitting side by side.
+          In RunicRPG you can risk destroying a weapon for a bigger upgrade. I built the Knight’s combat and progression in Unity, then paused the project before adding the other classes.
         </p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Engine</span><span class="game-info-val">Unity</span></div>
@@ -1011,18 +1011,17 @@
 
       <div class="game-content-col">
         <div class="key-decisions">
-          <h3>Key decisions</h3>
+          <h3>Design notes</h3>
           <ol>
-            <li><strong>Built the core loop first and polished its feedback,</strong> because a progression system only works if each kill and level-up feels good. <a href="#built">More ↓</a></li>
-            <li><strong>Designed the systems to depend on each other,</strong> like a strength rune mattering more because your scrolled gear scales with strength. <a href="#goals">More ↓</a></li>
-            <li><strong>Introduced systems one at a time,</strong> so players learn runes, crafting and scrolls separately before they connect. <a href="#goals">More ↓</a></li>
-            <li><strong>Made my own items in the Tiny Swords style,</strong> with one fixed process so they match the pack. <a href="#items">More ↓</a></li>
+            <li>The Knight build in action <a href="#built">More ↓</a></li>
+            <li>How gear affects the value of a rune <a href="#goals">More ↓</a></li>
+            <li>Introducing one system at a time <a href="#goals">More ↓</a></li>
+            <li>Matching my item art to Tiny Swords <a href="#items">More ↓</a></li>
           </ol>
         </div>
 
 
         <div class="section-line" id="breakdown">The core loop</div>
-        <p class="body-text">Each pass through the loop makes you stronger and opens the next zone. Optimizing your build is what keeps you going around.</p>
         <div class="loop-chain">
           <div class="loop-step"><div class="loop-dot">1</div><div class="loop-step-text">Fight monsters</div></div>
           <div class="loop-connector"></div>
@@ -1038,20 +1037,20 @@
         <div class="section-line" id="goals" style="margin-top:36px;">Design goals</div>
         <div class="pillars-grid">
           <div class="pillar">
-            <h4>Systems that affect each other</h4>
-            <p>A strength rune should matter more because your scrolled gear already scales with strength. I care about how the systems connect more than how many there are.</p>
+            <h4>Gear and runes</h4>
+            <p>If you have a scrolled weapon that scales with strength, a strength rune becomes a better investment.</p>
           </div>
           <div class="pillar">
-            <h4>A character that's a build</h4>
-            <p>Three classes that play differently, a rune tree with distinct paths, and armor that changes how you look.</p>
+            <h4>Class identity</h4>
+            <p>Each class favors different rune paths, and your gear changes how your character looks.</p>
           </div>
           <div class="pillar">
-            <h4>Deep, but learnable</h4>
-            <p>You can learn runes, crafting and scrolls one at a time before they start connecting. Complexity arrives in steps.</p>
+            <h4>Learning the systems</h4>
+            <p>I planned to introduce runes, crafting and scrolls one at a time.</p>
           </div>
           <div class="pillar">
-            <h4>NPCs that work for you</h4>
-            <p>You can hire NPCs to hunt monsters on their own or to fight next to you, so the world keeps moving when you're not there.</p>
+            <h4>Hiring NPCs</h4>
+            <p>A hireling can join your fight or hunt elsewhere for you.</p>
           </div>
         </div>
 
@@ -1060,72 +1059,71 @@
 
     <div style="margin-top:72px;">
       <div class="section-line" id="built">What's built</div>
-      <p class="body-text">These systems are running in the Knight build. I built the core loop first and spent time on its feedback, because a progression system only works if each kill and level-up feels good.</p>
-      <p class="body-text" style="font-size:0.8rem;"><strong>Early footage:</strong> recorded on a placeholder map. The environment isn't final; the systems and item art are.</p>
+      <p class="body-text">I started with the Knight. I focused on how kills, drops and level-ups look and feel.</p>
+      <p class="body-text" style="font-size:0.8rem;">I recorded these clips on a placeholder map with the finished item art.</p>
       <div class="gif-showcase">
         <figure class="gif-slot">
           <video src="../runic_xp.mp4" autoplay muted loop playsinline preload="metadata" aria-label="RunicRPG XP and leveling" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>runic_xp.mp4</code> here</span></div>
-          <figcaption>XP and leveling: <span>kill, earn XP, level up, with feedback on the bar and the level-up.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>XP <span>Watch the bar fill after each kill.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../runic_drops.mp4" autoplay muted loop playsinline preload="metadata" aria-label="RunicRPG item drops" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>runic_drops.mp4</code> here</span></div>
-          <figcaption>Drops: <span>enemies drop Common, Rare, Epic and Legendary loot that goes straight to the inventory.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Drops <span>Loot goes straight into your inventory. Rarities run from Common to Legendary.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../runic_scrolling.mp4" autoplay muted loop playsinline preload="metadata" aria-label="RunicRPG equipment scrolling" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>runic_scrolling.mp4</code> here</span></div>
-          <figcaption>Scrolling: <span>use a scroll on a piece of gear to raise one stat, and see the before and after on the item.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Scrolls <span>Compare an item’s stats before and after an upgrade.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../runic_scenario_scroll.mp4" autoplay muted loop playsinline preload="metadata" aria-label="RunicRPG scenario scrolling" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>runic_scenario_scroll.mp4</code> here</span></div>
-          <figcaption>Scenario scrolling: <span>take a safe boost, or gamble on a bigger one and risk destroying the item.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Risky upgrades <span>Take a safe boost or risk destroying the item for a bigger one.</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../runic_skilltree.mp4" autoplay muted loop playsinline preload="metadata" aria-label="RunicRPG skill tree" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>runic_skilltree.mp4</code> here</span></div>
-          <figcaption>Skill tree: <span>a branching rune tree where each node you unlock sends your build down a different path.</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Runes <span>Spend points to choose a branch.</span></figcaption>
         </figure>
       </div>
     </div>
 
     <div style="margin-top:72px;">
-      <div class="section-line">Designed, not built yet</div>
-      <p class="body-text">These are in the GDD and meant to plug into the loop above.</p>
+      <div class="section-line">Planned features</div>
       <div class="mechanics-grid">
         <div class="mechanic-card">
           <div class="mechanic-icon">🧑‍🤝‍🧑</div>
           <h3>NPC hunters and companions</h3>
-          <p>Hire NPCs to farm an area while you explore somewhere else, or take them with you. You choose between passive income and help in fights.</p>
+          <p>Send a companion to farm one area while you explore another, or bring them along for a tough fight.</p>
         </div>
         <div class="mechanic-card">
           <div class="mechanic-icon">⚒</div>
           <h3>Crafting</h3>
-          <p>Every monster drops crafting materials and none of them are junk, so it pays to explore instead of farming one zone.</p>
+          <p>Each monster drops a useful material, giving players a reason to hunt in different zones.</p>
         </div>
         <div class="mechanic-card">
           <div class="mechanic-icon">🛡</div>
           <h3>Armor sets</h3>
-          <p>Sets change how you look as well as your stats. A full set pays off in power and in looking like your build.</p>
+          <p>Equipping a set changes your appearance and stats.</p>
         </div>
         <div class="mechanic-card">
           <div class="mechanic-icon">⚔</div>
           <h3>Three classes</h3>
-          <p>Knight, Lancer and Archer have different combat rhythms and rune affinities, not only different stats. Your class decides which parts of the rune tree work best.</p>
+          <p>I designed distinct attack rhythms and rune affinities for the Knight, Lancer and Archer.</p>
         </div>
       </div>
     </div>
 
     <div style="margin-top:72px;">
       <div class="section-line" id="items">Making my own items</div>
-      <p class="body-text">Tiny Swords doesn't have enough items for an RPG this heavy on gear, so I make my own in its style. Every icon goes through the same steps: nearest-neighbor upscale, the same canvas padding, a morphology pass and the same outline weight. That way my items sit next to the pack's without looking out of place, and I can make as many as the design needs.</p>
+      <p class="body-text">I needed more gear than the Tiny Swords pack included. To match it, I scaled my icons with nearest-neighbor interpolation, used consistent padding and applied a morphology pass to get the outlines the same weight.</p>
     </div>
 
     <div style="margin-top:56px;">
       <div class="section-line">Next steps</div>
-      <p class="body-text">Get crafting and hired NPCs working with the running loop, then playtest it to see whether optimizing your build actually pulls players in.</p>
+      <p class="body-text">I’d add crafting and hirelings, then see how much time players spend trying out different builds.</p>
     </div>
 
   </div>
@@ -1161,7 +1159,7 @@
 <section id="contact">
   <div class="container">
     <h2>Contact</h2>
-    <p>I'm open to internships and collaborations, and happy to get feedback on work in progress.</p>
+    <p>I’m open to internships and collaborations. Feedback on my games is welcome too.</p>
     <div class="contact-links">
       <a href="mailto:dekelriess@gmail.com" class="btn btn-primary">✉ dekelriess@gmail.com</a>
       <a href="https://linkedin.com/in/dekel-riess-39172433b" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>

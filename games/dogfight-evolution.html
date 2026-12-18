@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dogfight Evolution | Dekel Riess</title>
-  <meta name="description" content="Dogfight Evolution, a hybrid-casual vertical shooter in Unity. Design breakdown: fuel as the timer, ramming, a capped shop and enemy scaling." />
+  <meta name="description" content="In Dogfight Evolution, ramming an enemy costs fuel. I built this mobile shooter in Unity and balanced its upgrades across eight planes." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Dogfight Evolution | Dekel Riess" />
-  <meta property="og:description" content="Dogfight Evolution, a hybrid-casual vertical shooter in Unity. Design breakdown: fuel as the timer, ramming, a capped shop and enemy scaling." />
+  <meta property="og:description" content="In Dogfight Evolution, ramming an enemy costs fuel. I built this mobile shooter in Unity and balanced its upgrades across eight planes." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/games/dogfight-evolution.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/dogfight-evolution.png" />
   <meta property="og:image:width" content="1200" />
@@ -504,34 +504,34 @@
           <h2 style="margin:0;">Dogfight Evolution</h2>
         </div>
         <p class="concept">
-          A vertical dogfighting shooter for mobile where you work your way up from biplanes to supersonic jets. Your plane locks on and fires by itself, or you can fly into enemies and ram them. Fuel is the run timer: when the tank is empty you land on the carrier and cash in, and the coins pay for upgrades and new planes.
+          You steer and the plane fires automatically. Ram an enemy for a harder hit and you’ll burn through fuel faster. When the tank runs dry, you land on the carrier and spend your coins on upgrades.
         </p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Engine</span><span class="game-info-val">Unity</span></div>
           <div class="game-info-item"><span class="game-info-key">Genre</span><span class="game-info-val">Hybrid-casual vertical shooter</span></div>
           <div class="game-info-item"><span class="game-info-key">Platform</span><span class="game-info-val">Android, iOS</span></div>
-          <div class="game-info-item"><span class="game-info-key">Run length</span><span class="game-info-val">~2–3 minutes</span></div>
-          <div class="game-info-item"><span class="game-info-key">Team</span><span class="game-info-val">Solo: design, economy and code</span></div>
-          <div class="game-info-item"><span class="game-info-key">Status</span><span class="game-info-val">Finished · full loop playable in the browser</span></div>
+          <div class="game-info-item"><span class="game-info-key">Run length</span><span class="game-info-val">2 to 3 minutes</span></div>
+          <div class="game-info-item"><span class="game-info-key">Team</span><span class="game-info-val">Solo · design, economy and code</span></div>
+          <div class="game-info-item"><span class="game-info-key">Status</span><span class="game-info-val">Finished · playable in browser</span></div>
         </div>
         <a href="play-dogfight-evolution.html" style="display:flex; align-items:center; justify-content:center; gap:8px; margin-top:20px; padding:12px 22px; border-radius:8px; font-size:0.9rem; font-weight:700; color:#fff; background:linear-gradient(135deg, var(--accent), #7c3aed); box-shadow:0 0 20px rgba(147,51,234,0.35); text-decoration:none;">▶ Play in your browser</a>
       </div>
 
       <div class="game-content-col">
         <div class="key-decisions">
-          <h3>Key decisions</h3>
+          <h3>Design notes</h3>
           <ol>
-            <li><strong>Fuel replaces HP,</strong> so a run ends without a death screen but still has something at stake. <a href="#breakdown">More ↓</a></li>
-            <li><strong>Ramming costs fuel instead of adding an HP system,</strong> so it spends the same clock as everything else. <a href="#playtest">More ↓</a></li>
-            <li><strong>Added more ranks instead of raising caps,</strong> so the shop stays a choice. <a href="#shop">More ↓</a></li>
-            <li><strong>Only combat stats raise enemy difficulty,</strong> so upgrading your economy never punishes you. <a href="#scaling">More ↓</a></li>
+            <li>Running out of fuel ends the flight. You keep your coins. <a href="#breakdown">More ↓</a></li>
+            <li>Ramming costs up to 8% of a tank. <a href="#playtest">More ↓</a></li>
+            <li>I added cheaper upgrade ranks when testers maxed out too quickly. <a href="#shop">More ↓</a></li>
+            <li>Only combat upgrades make enemies tougher. <a href="#scaling">More ↓</a></li>
           </ol>
         </div>
 
 
-        <div class="section-line" id="breakdown">The problem</div>
-        <p class="body-text">Hybrid-casual runs need to end on their own, but a death screen punishes someone playing for two minutes on their phone. I wanted a run to end without HP and without a fail state, and still feel like something was at stake.</p>
-        <p class="body-text">So fuel replaces HP. The plane never dies; it runs out of gas and goes home. Everything else hangs off that one clock. Ramming costs fuel instead of needing a damage system, upgrades make the tank bigger instead of adding health, and the low-fuel warning is the only alarm in the game.</p>
+        <div class="section-line" id="breakdown">Ending a flight</div>
+        <p class="body-text">I wanted a two-minute flight to feel risky even though you always make it home.</p>
+        <p class="body-text">Fuel gave me a way to do that. If you ram a plane now, you might run dry before the next kill.</p>
 
         <div class="section-line" style="margin-top:36px;">A run</div>
         <div class="loop-chain">
@@ -539,30 +539,30 @@
           <div class="loop-connector"></div>
           <div class="loop-step"><div class="loop-dot">2</div><div class="loop-step-text">Lock on and fire, or ram for a bigger, riskier hit</div></div>
           <div class="loop-connector"></div>
-          <div class="loop-step"><div class="loop-dot">3</div><div class="loop-step-text">Fuel burns down; the bar flashes when you hit the red zone</div></div>
+          <div class="loop-step"><div class="loop-dot">3</div><div class="loop-step-text">Watch for the flashing red fuel bar</div></div>
           <div class="loop-connector"></div>
           <div class="loop-step"><div class="loop-dot">4</div><div class="loop-step-text">At zero you land and bank every coin from the run</div></div>
           <div class="loop-connector"></div>
           <div class="loop-step"><div class="loop-dot">5</div><div class="loop-step-text">Shop, then take off again in a stronger plane</div></div>
         </div>
 
-        <div class="section-line" style="margin-top:36px;">What the design is built on</div>
+        <div class="section-line" style="margin-top:36px;">Combat and progression</div>
         <div class="pillars-grid">
           <div class="pillar">
-            <h4>Fuel is the clock</h4>
-            <p>No HP and no death screen. You decide how much fuel to spend fighting and how much to save to get home, so the tension is all yours.</p>
+            <h4>Fuel</h4>
+            <p>A bigger tank buys more time in the air.</p>
           </div>
           <div class="pillar">
-            <h4>Ramming is a trade</h4>
-            <p>A ram hits hard, but it's not an instant kill and it costs fuel. You choose to take the risk; it doesn't make tough enemies trivial.</p>
+            <h4>Ramming</h4>
+            <p>A single ram can finish a damaged plane. A fresh enemy will survive it.</p>
           </div>
           <div class="pillar">
-            <h4>New planes are stronger, not reskins</h4>
-            <p>A jet has to feel much stronger than a biplane, so unlocking a plane changes its stats, not only the sprite.</p>
+            <h4>Eight planes</h4>
+            <p>Even a fully upgraded plane has lower stats than the next plane you unlock.</p>
           </div>
           <div class="pillar">
-            <h4>Only combat stats raise difficulty</h4>
-            <p>Enemies scale with Damage, Fire Rate, Lock-On and Ram Efficiency. Fuel and CPK (coins per kill) never make the game harder, so upgrading your economy never punishes you.</p>
+            <h4>Enemy difficulty</h4>
+            <p>Damage, Fire Rate, Lock-On and Ram Efficiency affect enemy strength. Fuel and coins per kill (CPK) don’t.</p>
           </div>
         </div>
 
@@ -575,12 +575,12 @@
       <div class="gif-showcase">
         <figure class="gif-slot">
           <video src="../dogfight_takeoff.mp4" aria-label="Dogfight Evolution takeoff" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop dogfight_takeoff.gif here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
           <figcaption>Takeoff: <span>this plays while the level loads</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../dogfight_combat.mp4" aria-label="Dogfight Evolution combat" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop dogfight_combat.gif here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
           <figcaption>Combat: <span>lock-on, firing, fuel draining, and a ram</span></figcaption>
         </figure>
       </div>
@@ -588,56 +588,55 @@
 
     <div id="playtest" style="margin-top:72px; scroll-margin-top:90px;">
       <div class="section-line">What playtesting changed</div>
-      <p class="body-text">Most of my testers are friends from reserve duty, who are happy to tell me when something's wrong. Between sessions I decide what to build and what to skip.</p>
+      <p class="body-text">Most of my testers are friends from reserve duty. They’re pretty blunt when something feels off.</p>
 
       <div style="background:rgba(34,197,94,0.06); border:1px solid rgba(34,197,94,0.2); border-radius:12px; padding:20px 24px; margin-bottom:16px;">
         <h4 style="font-size:0.95rem; font-weight:700; color:#4ade80; margin-bottom:8px;">The 10-second test</h4>
-        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">Hybrid-casual games live or die on whether a new player gets it in the first 10 seconds, so I checked that before anything else. I handed the phone to people who had never seen the game, with no explanation. Every one of them understood the controls and how to fight right away.</p>
+        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I handed my phone to first-time players without explaining the controls. Everyone figured out how to steer and fight right away.</p>
       </div>
 
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px;">
-          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Ramming instead of an HP system</h4>
-          <div class="ba-tags"><span>CONSIDERED · player HP + collision damage</span><span class="after">BUILT · ram costs fuel, no new stat</span></div>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I thought about bringing in plane damage and maintenance from a technician-sim idea of mine. It didn't fit, because fuel already does the job of a health bar. A ram costs about 5–8% of max fuel and deals 60–75% of the target's max HP, so it spends the same clock as everything else instead of adding a second system.</p>
+          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Collision damage</h4>
+          <div class="ba-tags"><span>Considered · separate HP bar</span><span class="after">Built · fuel cost</span></div>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I nearly borrowed a damage and maintenance system from a technician sim I’d been thinking about. Then I realized I could charge fuel for a collision.</p>
         </div>
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px;">
           <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">A low-fuel warning</h4>
           <div class="ba-tags"><span>BEFORE · bar just drained</span><span class="after">AFTER · flashes in the red zone</span></div>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">A tester wanted a warning before running dry mid-fight. Instead of a fixed number of seconds, the bar flashes when it enters the red zone, roughly the last 10–15% of that flight's fuel, so the warning means the same thing however big your tank is.</p>
-          <p style="font-size:0.8rem; color:var(--muted); line-height:1.6; margin:14px 0 0; padding-top:12px; border-top:1px solid var(--border);">Fuel is the only resource in the game, so every new system should spend it or protect it, not compete with it.</p>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">A tester asked for a warning before running dry mid-fight. I made the bar flash when the last 10% to 15% of fuel is left, regardless of tank size.</p>
         </div>
       </div>
 
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 22px; margin-bottom:16px;">
         <h4 style="margin:0 0 12px; font-size:0.95rem; color:var(--text);">Smaller changes</h4>
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:10px;">
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Summary screen</strong><br>Coins earned and a Done button, so there's a clear break between fighting and spending.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Coins at the top</strong><br>Where mobile players already look for currency.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Weapons unlock with planes</strong><br>Turrets and heat-seeking missiles come with plane tiers, not coins, so early purchases still matter.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">More ranks, same cap</strong><br>When a cap came too fast, I added more, cheaper ranks with a steeper cost curve instead of raising it.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Summary screen</strong><br>Shows your earnings before you enter the shop.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Coins at the top</strong><br>Moved the counter where mobile players expect it.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">Weapons unlock with planes</strong><br>New planes come with turrets or heat-seeking missiles.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.5;"><strong style="color:var(--text);">More ranks, same cap</strong><br>I made early ranks cheaper and later ones more expensive.</div>
         </div>
       </div>
 
       <div style="border-left:2px solid var(--border); padding:4px 0 4px 16px;">
-        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong style="color:var(--text);">Skipped:</strong> a maintenance and damage-inspection minigame. It suits the technician-sim idea, not this game. Dogfight Evolution is launch, fight, upgrade, repeat, and maintenance would compete with fuel for your attention.</p>
+        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong style="color:var(--text);">I cut the maintenance minigame.</strong> Inspecting the plane for damage would slow down the break between flights.</p>
       </div>
     </div>
 
     <div style="margin-top:72px;">
       <div class="section-line">Fuel</div>
-      <p class="body-text">One meter does what HP, a timer and a difficulty curve would usually split between them. I wanted something like a speedometer at first, but a plain bar reads faster at this pace. It goes <strong>green → yellow → red</strong> at a constant rate. Upgrades don't slow it down; they add seconds to the tank, so a fully upgraded plane gets a longer run, not a slower clock.</p>
+      <p class="body-text">I considered a speedometer, but a plain bar is easier to read in a fight. It drains from green to yellow to red at a constant rate. Upgrades add seconds to your flight.</p>
     </div>
 
     <div style="margin-top:56px;">
       <div class="section-line">Ramming and combos</div>
-      <p class="body-text">You steer and the plane shoots. Ramming sits on top of that: fly into an enemy for <strong>60–75% of its max HP</strong> at a cost of about <strong>5–8% of your max fuel</strong>. It's deliberately short of an instant kill, so bosses stay dangerous.</p>
-      <p class="body-text">Next in the build is a kill combo: chain kills within a short window for a coin multiplier that resets when the chain breaks. It rewards staying aggressive, the same trade against fuel that ramming already sets up.</p>
+      <p class="body-text">A ram deals <strong>60% to 75% of the target’s max HP</strong> and costs about <strong>5% to 8% of your tank</strong>. Upgrading Ram Efficiency changes both.</p>
+      <p class="body-text">I’m planning a coin multiplier for consecutive kills. Wait too long between kills and it resets.</p>
     </div>
 
     <div style="margin-top:56px;">
       <div class="section-line" id="shop">Shop and planes</div>
-      <p class="body-text">Six stats with no reset would sell out almost immediately. When testing showed that, I kept the caps low and gave each stat more, cheaper ranks with a steeper cost curve, so the climb stays interesting.</p>
+      <p class="body-text">Testers maxed out all six stats too quickly. I kept the limits and split the upgrades into smaller steps.</p>
       <div class="prog-row">
         <div class="prog-block">
           <h3>Stat caps</h3>
@@ -653,11 +652,11 @@
         <div class="prog-block">
           <h3>Plane milestones</h3>
           <ul>
-            <li>A bar fills with every upgrade you buy, all weighted the same</li>
-            <li>It tracks shop spending, not missions flown</li>
+            <li>Each upgrade fills the bar by the same amount</li>
+            <li>Flying alone won’t unlock a plane</li>
             <li>When it's full, you can buy the next plane</li>
             <li>You see the new plane and the stat reset together before buying</li>
-            <li>Ranks reset, but the new plane's base stats always beat the old plane maxed out</li>
+            <li>Ranks reset on purchase. The new plane starts stronger than the old one at max rank.</li>
           </ul>
         </div>
         <div class="prog-block">
@@ -665,7 +664,7 @@
           <ul>
             <li>Better base stats</li>
             <li>Turrets and heat-seeking missiles, by plane tier</li>
-            <li>In the jet era, smart enemies that shoot back and drain your fuel</li>
+            <li>Enemies that shoot back and drain fuel (planned for jets)</li>
           </ul>
         </div>
       </div>
@@ -673,12 +672,12 @@
       <div class="gif-showcase" style="margin-top:24px;">
         <figure class="gif-slot">
           <video src="../dogfight_upgrade.mp4" aria-label="Dogfight Evolution buying an upgrade" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop dogfight_upgrade.gif here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
           <figcaption>Buying an upgrade: <span>a stat rank in the capped shop</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../dogfight_planepurchase.mp4" aria-label="Dogfight Evolution buying a new plane" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop dogfight_planepurchase.gif here</span></div>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
           <figcaption>Buying a plane: <span>the new plane and the rank reset, shown together</span></figcaption>
         </figure>
       </div>
@@ -686,7 +685,7 @@
 
     <div style="margin-top:56px;">
       <div class="section-line" id="scaling">Enemy scaling</div>
-      <p class="body-text">At first enemies scaled with every upgrade, and that broke fast. A few ranks into Fuel, Damage, CPK and Fire Rate, small planes died in one hit and the boss went down almost as fast. Now difficulty only scales with the stats that make you stronger in a fight.</p>
+      <p class="body-text">In the first build, enemies scaled with every upgrade. After a few purchases I could one-shot small planes, and bosses barely lasted longer. I switched to scaling difficulty with combat upgrades only.</p>
       <div class="pillars-grid" style="margin-bottom:20px;">
         <div class="pillar">
           <h4>Raise difficulty</h4>
@@ -694,7 +693,7 @@
         </div>
         <div class="pillar">
           <h4>Never raise difficulty</h4>
-          <p>Fuel and CPK. They change how long a run lasts and how much it pays, not how hard it is.</p>
+          <p>Fuel extends a flight. CPK increases the payout per kill.</p>
         </div>
       </div>
       <div class="note-card">
@@ -704,31 +703,30 @@
     </div>
 
     <div style="margin-top:72px;">
-      <div class="section-line">Where it stands</div>
-      <p class="body-text">The build is finished, so this is what's solved and what I chose to leave out.</p>
+      <div class="section-line">The endgame</div>
       <div class="postmortem-grid">
         <div class="pm-card pm-good">
-          <h4>Solved</h4>
+          <h4>In the build</h4>
           <ul>
-            <li>Fuel as the timer, replacing HP and a prestige system</li>
-            <li>A capped shop with more ranks and a cost curve instead of a rising ceiling</li>
-            <li>Ramming as a risk that costs fuel, not a free kill or a second HP bar</li>
-            <li>Plane unlocks that change your stats</li>
-            <li>Only combat stats make the game harder</li>
+            <li>Fuel timer and automatic landing</li>
+            <li>Six capped upgrade tracks</li>
+            <li>Fuel costs for collisions</li>
+            <li>Eight planes with increasing base stats</li>
+            <li>Enemy scaling based on combat stats</li>
           </ul>
         </div>
         <div class="pm-card pm-bad">
-          <h4>Still open</h4>
+          <h4>Ideas for later</h4>
           <ul>
-            <li>Boss-gated stages with tougher enemies and better pay, meant as the endgame. Not built yet.</li>
-            <li>Whether a skill tree would add anything the shop doesn't</li>
-            <li>"Golden Plane" enemies that drop bonus currency. Only a concept; no unlock condition yet.</li>
-            <li>Smart enemies that shoot back in the jet era. Planned, not started.</li>
+            <li>Beat a boss to unlock tougher stages with bigger payouts.</li>
+            <li>A skill tree, if it adds choices the shop can’t.</li>
+            <li>Golden Planes that drop bonus coins. I haven’t settled on when they should appear.</li>
+            <li>Enemies that shoot back once you reach the jets.</li>
           </ul>
         </div>
         <div class="pm-lesson">
           <h4>What I'd do differently</h4>
-          <p>I capped the shop before designing anything to spend coins on at the end. That fixed the balance and immediately left maxed-out players with nothing to buy. Next I'll build the boss-gated stages, so coins always have somewhere to go.</p>
+          <p>I should’ve planned the last few purchases before capping the shop. Once players max out, they have nothing to spend coins on. I’d tackle boss stages next.</p>
         </div>
       </div>
     </div>
@@ -913,7 +911,7 @@
 <section id="contact">
   <div class="container">
     <h2>Contact</h2>
-    <p>I'm open to internships and collaborations, and happy to get feedback on work in progress.</p>
+    <p>I’m open to internships and collaborations. Feedback on my games is welcome too.</p>
     <div class="contact-links">
       <a href="mailto:dekelriess@gmail.com" class="btn btn-primary">✉ dekelriess@gmail.com</a>
       <a href="https://linkedin.com/in/dekel-riess-39172433b" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>

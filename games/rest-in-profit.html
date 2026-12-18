@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rest in Profit | Dekel Riess</title>
-  <meta name="description" content="Rest in Profit, a cozy mobile necromancer game: Disco Zoo-style digging plus a role-based dungeon defense. Design breakdown." />
+  <meta name="description" content="Dig up undead monsters and defend your dungeon from heroes. I built Rest in Profit solo in Unity, from the economy to the pixel art." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Rest in Profit | Dekel Riess" />
-  <meta property="og:description" content="Rest in Profit, a cozy mobile necromancer game: Disco Zoo-style digging plus a role-based dungeon defense. Design breakdown." />
+  <meta property="og:description" content="Dig up undead monsters and defend your dungeon from heroes. I built Rest in Profit solo in Unity, from the economy to the pixel art." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/games/rest-in-profit.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/rest-in-profit.png" />
   <meta property="og:image:width" content="1200" />
@@ -532,15 +532,15 @@
           <h2 style="margin:0;">Rest in Profit</h2>
         </div>
         <p class="concept">
-          A cozy, slightly macabre mobile game built on Disco Zoo's digging loop. You're a necromancer in training: you dig undead minions out of graveyards, put them in your dungeon, and they fight off looting "heroes" while earning you coins. Digging and defending share one economy.
+          You’re a necromancer in training. Dig up monsters to defend your dungeon from looting heroes. Spend the coins they earn on stronger monsters or another trip to the graveyard.
         </p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Engine</span><span class="game-info-val">Unity, C#</span></div>
           <div class="game-info-item"><span class="game-info-key">Genre</span><span class="game-info-val">Collection, management, auto-battler</span></div>
           <div class="game-info-item"><span class="game-info-key">Platform</span><span class="game-info-val">Mobile (Android)</span></div>
-          <div class="game-info-item"><span class="game-info-key">Team</span><span class="game-info-val">Solo: design, code and pixel art</span></div>
+          <div class="game-info-item"><span class="game-info-key">Team</span><span class="game-info-val">Solo · design, code and pixel art</span></div>
           <div class="game-info-item"><span class="game-info-key">Inspiration</span><span class="game-info-val">Disco Zoo (NimbleBit)</span></div>
-          <div class="game-info-item"><span class="game-info-key">Status</span><span class="game-info-val">In closed testing · full loop playable end-to-end</span></div>
+          <div class="game-info-item"><span class="game-info-key">Status</span><span class="game-info-val">In closed testing</span></div>
         </div>
 
         <!-- PLAY CTAs — each button stays invisible while its href="" is empty.
@@ -551,18 +551,18 @@
         <a class="game-cta game-cta-primary" href="" target="_blank" rel="noopener">▶ Join the closed test</a>
         <a class="game-cta game-cta-ghost" href="" target="_blank" rel="noopener">Get it on Google Play ↗</a>
         <div class="cta-pending">
-          <strong>Coming to Google Play</strong>
-          Closed testing opens first. The join link will go here when it does.
+          <strong>Google Play</strong>
+          A public release is planned.
         </div>
       </div>
 
       <div class="game-content-col">
         <div class="key-decisions">
-          <h3>Three decisions worth reading about</h3>
+          <h3>Design notes</h3>
           <ol>
-            <li><strong>Fixed a "balance" problem with positioning, not stats,</strong> and the same squad lasted ten waves longer. <a href="#playtest">More ↓</a></li>
-            <li><strong>Answered three feature requests with a tutorial,</strong> because all three came from players not understanding the loop. <a href="#playtest">More ↓</a></li>
-            <li><strong>Simulated offline raids instead of paying time × rate,</strong> so the game doesn't quietly become an idle game. <a href="#playtest">More ↓</a></li>
+            <li>Moving ranged attackers back bought the same squad ten more waves. <a href="#playtest">More ↓</a></li>
+            <li>Three feature requests led me to build a tutorial. <a href="#playtest">More ↓</a></li>
+            <li>Your army fights up to eight hours of raids while you’re away. <a href="#playtest">More ↓</a></li>
           </ol>
         </div>
 
@@ -571,30 +571,30 @@
           <div class="hero-clips">
             <figure class="gif-slot">
               <video src="../rip_dig_reveal.mp4" aria-label="Rest in Profit: digging up a monster" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-              <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_dig_reveal.mp4</code> here</span></div>
+              <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
               <figcaption>Dig: <span>uncover a monster's shape tile by tile</span></figcaption>
             </figure>
             <figure class="gif-slot">
               <video src="../rip_defense.mp4" aria-label="Rest in Profit: the undead army defending the dungeon" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-              <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_defense.mp4</code> here</span></div>
+              <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
               <figcaption>Defend: <span>your army holds the line and earns coins</span></figcaption>
             </figure>
           </div>
         </div>
 
-        <div class="section-line" id="breakdown">What the design is built on</div>
+        <div class="section-line" id="breakdown">Design goals</div>
         <div class="pillars-grid">
           <div class="pillar">
-            <h4>Cozy about death</h4>
-            <p>I wanted the game to be about necromancy without feeling dark or horror-focused. The goal was to make the world feel approachable and slightly strange, which influenced the art style, writing, UI, and tutorial.</p>
+            <h4>A cozy graveyard</h4>
+            <p>I wanted grave robbing to feel oddly cozy. That shaped everything from the pixel art to the tutorial dialogue.</p>
           </div>
           <div class="pillar">
-            <h4>An underused hook</h4>
-            <p>Disco Zoo's digging mechanic stuck with me for years. I rarely see other games build on that idea, so I wanted to explore what it would look like as the foundation of a larger progression game.</p>
+            <h4>Digging</h4>
+            <p>My favorite part of Disco Zoo was uncovering an animal one tile at a time. I borrowed that idea for the graveyard.</p>
           </div>
           <div class="pillar">
-            <h4>Two loops, one economy</h4>
-            <p>One of my biggest design goals was making sure both digging and defending remained rewarding throughout the game. I didn't want either activity to become something the player only does to support the other.</p>
+            <h4>A reason to keep collecting</h4>
+            <p>Duplicates level up the monsters defending your dungeon, so even a familiar find is worth digging up.</p>
           </div>
         </div>
 
@@ -603,13 +603,13 @@
           <div class="loop-chain">
             <div class="loop-step"><div class="loop-dot">1</div><div class="loop-step-text">Dig a graveyard and uncover the undead buried in it</div></div>
             <div class="loop-connector"></div>
-            <div class="loop-step"><div class="loop-dot">2</div><div class="loop-step-text">Collect them; duplicates level a monster up</div></div>
+            <div class="loop-step"><div class="loop-dot">2</div><div class="loop-step-text">Level up monsters with duplicate finds</div></div>
             <div class="loop-connector"></div>
-            <div class="loop-step"><div class="loop-dot">3</div><div class="loop-step-text">Deploy into the dungeon by role</div></div>
+            <div class="loop-step"><div class="loop-dot">3</div><div class="loop-step-text">Choose your dungeon defenders</div></div>
             <div class="loop-connector"></div>
             <div class="loop-step"><div class="loop-dot">4</div><div class="loop-step-text">Fight off looting heroes and earn coins</div></div>
             <div class="loop-connector"></div>
-            <div class="loop-step"><div class="loop-dot">5</div><div class="loop-step-text">Upgrade, dig deeper, repeat</div></div>
+            <div class="loop-step"><div class="loop-dot">5</div><div class="loop-step-text">Buy upgrades or pay for the next dig</div></div>
           </div>
         </div>
 
@@ -625,22 +625,18 @@
       .deep-dive-divider p { margin:0; font-size:0.8rem; color:var(--muted); }
     </style>
     <div class="deep-dive-divider">
-      <h3>Deep dive</h3>
-      <p>The reasoning, the playtests, and what changed because of them.</p>
+      <h3>Design and playtesting</h3>
     </div>
 
     <div style="margin-top:40px;">
-      <div class="section-line" id="problem">The problem</div>
-      <p class="body-text">In many collection-focused games, progression slows down once you've found most of the things there are to collect. I wanted Rest in Profit to keep giving players interesting decisions even after the collection side of the game was mostly complete, so I joined Disco Zoo's dig loop to a dungeon defense where each loop feeds the other. Coins connect the two. What turns "collect monsters" into "build and tune a dungeon" is what sits on top: monster roles, relics with trade-offs, and two progression tracks.</p>
-      <p class="body-text">I built the dig loop first and tested it alone, about 25 of my own runs, to confirm the near-miss tension worked before letting combat depend on it. Playtesters later confirmed it on their own: they could see exactly how close they'd come, and the frustration kept them digging.</p>
+      <div class="section-line" id="problem">Early prototypes</div>
+      <p class="body-text">I tested digging on its own for about 25 runs. I wanted to know if running out of mana one tile short would make me try again.</p>
+      <p class="body-text">Then I added the dungeon. Now when I dig up a new monster, I have to decide who gets kicked out of the squad.</p>
     </div>
 
     <!-- ═══ Playtesting & Iteration ═══ -->
     <div id="playtest" style="margin-top:72px; scroll-margin-top:90px;">
       <div class="section-line">What playtesting changed</div>
-      <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:660px; margin-bottom:28px;">
-        Several playtest problems looked obvious at first, but the actual causes turned out to be something completely different. Taking the time to understand the problem before changing the design saved a lot of unnecessary work. Two cases show it best.
-      </p>
 
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; align-items:start;" class="playtest-pair">
 
@@ -648,47 +644,47 @@
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; overflow:hidden;">
           <figure class="gif-slot" style="margin:0; border:none; border-radius:0;">
             <video src="../rip_combat.mp4" aria-label="Rest in Profit: role-based combat formation" style="display:block; width:100%; max-width:300px; margin:0 auto; aspect-ratio:9/16; object-fit:contain; background:#05050c;" autoplay loop muted playsinline preload="metadata" onerror="this.style.display='none'; this.closest('.gif-slot').classList.add('gif-missing')"></video>
-            <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_combat.mp4</code> here</span></div>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
           </figure>
           <div style="padding:18px 20px;">
-            <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">A balance problem that wasn't one</h4>
+            <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Why the squad died on wave 4</h4>
             <div class="ba-tags"><span>BEFORE · dies at wave 4</span><span class="after">AFTER · lasts to ~wave 14</span></div>
-            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">A fully leveled squad was dying at wave 4, which looked like a numbers problem. It wasn't: my ranged damage dealer was standing in the melee and getting killed. The fix was <strong style="color:var(--text);">positioning by role</strong> — each role holding a distance based on its attack range — not a stat change. Same stats, same monsters, ten waves longer. Now I check whether the numbers are really the problem before I change them.</p>
+            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">My ranged attacker was standing in melee range and getting killed. I made each monster keep its distance based on its attack range. The same squad got to about wave 14 with exactly the same stats.</p>
           </div>
         </div>
 
         <!-- Tutorial diagnosis -->
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 22px;">
-          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Three feature requests, one cause</h4>
-          <div class="ba-tags"><span>PLAYTEST · three asks</span><span class="after">FIX · teach the loop, no new systems</span><span class="after">RETEST · clearer, more fun</span></div>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0 0 10px;">Playtesters asked for tap damage, said earning nothing offline felt bad, and wanted raids to have real consequences. One at a time, that's three new features. Together, it's one problem: nobody had explained the loop to them. Habits from other mobile games filled the gaps, and none of them knew a fallen monster could be revived.</p>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">So I didn't change the systems. I built the <strong style="color:var(--text);">Necroguide</strong>, a tutorial that runs across both scenes, advances only on real gameplay events, and resumes where the player left off. New testers said it made the game easy to understand, and that understanding it made it more fun. I never added tap damage — what players wanted was something to do while watching a fight, and optional active moments answer that instead. <a href="#active-moments" style="color:var(--accent2); font-weight:600;">More below ↓</a></p>
+          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Why I built a tutorial</h4>
+          <div class="ba-tags"><span>Players asked for three changes</span><span class="after">I built the Necroguide</span><span class="after">Retest · clearer and more fun</span></div>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0 0 10px;">Testers wanted tap damage, offline earnings and higher stakes for raids. None of them knew they could revive a fallen monster. I’d left them guessing how combat worked.</p>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I built the <strong style="color:var(--text);">Necroguide</strong>, a tutorial that follows players between the graveyard and dungeon. It waits for them to perform each action and remembers where they left off. New testers said the game was easier to follow and more fun. For players who wanted something to do during combat, I added <a href="#active-moments" style="color:var(--accent2); font-weight:600;">optional actions ↓</a></p>
         </div>
       </div>
 
       <!-- Three smaller changes, condensed -->
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 22px; margin-bottom:16px;">
-        <h4 style="margin:0 0 14px; font-size:0.95rem; color:var(--text);">Three more things testing changed</h4>
+        <h4 style="margin:0 0 14px; font-size:0.95rem; color:var(--text);">Other changes</h4>
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:16px;">
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.6;"><strong style="color:var(--text);">Offline raids are simulated.</strong><br>Paying <em>time × a rate</em> would have made this an idle game. Instead, missed waves play out as numbers using your army's real stats and abilities, with nobody reviving the fallen while you're away.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.6;"><strong style="color:var(--text);">Events are part of the economy.</strong><br>Returning to a checkpoint re-triggered between-wave events almost every wave, so collections filled far too fast. A wave-counting bug; events are now spaced 5–6 waves apart. Any reward that repeats is economy, even when it looks like an event.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.6;"><strong style="color:var(--text);">A frontline that couldn't hold.</strong><br>Testers liked the Werewolf but he died instantly — partly a bug firing his ability backwards. After the fix: more HP, and a level-4 upgrade granting 5 seconds of full damage reduction. <em>Retest pending; it may prove too strong.</em></div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.6;"><strong style="color:var(--text);">Offline raids</strong><br>I simulate missed waves using the squad’s stats and abilities. Nobody’s there to revive fallen monsters.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.6;"><strong style="color:var(--text);">Checkpoint rewards</strong><br>A bug triggered events almost every wave after a checkpoint, filling collections too quickly. Events now occur every five or six waves.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.6;"><strong style="color:var(--text);">Werewolf</strong><br>His ability was firing backwards. I fixed it, raised his HP and gave him five seconds of immunity at level 4. I still need to test whether I went too far.</div>
         </div>
       </div>
 
       <!-- Validated -->
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 22px; margin-bottom:16px;">
-        <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">What held up</h4>
+        <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">What players did</h4>
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px;">
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.55;"><strong style="color:var(--text);">The near miss works.</strong><br>Testers could see exactly how close they'd come to a find. It frustrated them the way I wanted, and they kept digging.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.55;"><strong style="color:var(--text);">Relics drive decisions.</strong><br>Testers re-planned their loadout before choosing whether to go on an expedition or farm coins.</div>
-          <div style="font-size:0.8rem; color:var(--muted); line-height:1.55;"><strong style="color:var(--text);">Two players, two strategies.</strong><br>One built a stat wall and barely dug; the other min-maxed monsters and relics. A small sample, but both worked, which is what I wanted to see.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.55;"><strong style="color:var(--text);">Near misses</strong><br>Seeing the last tile they’d missed frustrated testers enough to try again.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.55;"><strong style="color:var(--text);">Relics</strong><br>Players changed their loadouts depending on whether they wanted to dig or farm coins.</div>
+          <div style="font-size:0.8rem; color:var(--muted); line-height:1.55;"><strong style="color:var(--text);">Two play styles</strong><br>One player barely dug and spent heavily on stats. The other fine-tuned monsters and relics. Both got by.</div>
         </div>
       </div>
 
       <!-- Scoped out -->
       <div style="border-left:2px solid var(--border); padding:4px 0 4px 16px;">
-        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong style="color:var(--text);">What's built:</strong> the full loop — expeditions across several areas, nine signature abilities, 25 relic effects, between-wave events, offline raids and the tutorial. Prestige and later biomes are designed, not finished; deciding what to leave on paper is part of the work. Next: retest the Werewolf and event fixes, give free players real Soul Gem sources, then add prestige.</p>
+        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong>Playable now</strong> · Several dig areas, nine abilities, 25 relic effects, events, offline raids and the tutorial. I still need to retest the Werewolf and event changes and add ways to earn free Soul Gems. Prestige and later biomes are on paper.</p>
       </div>
     </div>
 
@@ -696,22 +692,22 @@
     <div style="margin-top:72px;">
       <div class="section-line">Digging</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:14px;">
-        You pay to enter an area — each has its own grid size, buried monsters, mana budget and a price that rises a little each trip — and tap tiles to uncover the <strong style="color:var(--text);">shape</strong> of a buried monster. It's Disco Zoo's shape reveal, as grave robbing. Everything buried in a dig is shown up front, and rarer monsters take up fewer tiles, so they're harder to find.
+        Each graveyard shows you which monsters are buried there. Spend mana to reveal tiles until you uncover a monster’s shape. Rare monsters take up fewer tiles, so they’re harder to find. Grid size and mana vary by area.
       </p>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:28px;">
-        The dig is tuned so you often end up <em>one tile short</em>, which is exactly when the game offers you more: 5 digs for a Soul Gem, 5 free for an ad, or you walk away and see the tiles you missed, so you know how close you were. Bigger finds get bigger celebrations — a captured monster's pieces merge into one creature on a book page, coins fly to the counter — and each trip ends on a summary that sends you to the next expedition or back to the dungeon.
+        I tuned digs to leave you one tile short fairly often. One Soul Gem or an ad buys five more digs. Walk away and you see exactly what you missed. Each find comes together on a page of your collection book.
       </p>
 
       <div class="gif-showcase" style="margin-bottom:28px;">
         <figure class="gif-slot">
           <video src="../rip_dig_nearmiss.mp4" aria-label="Rest in Profit near-miss" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_dig_nearmiss.mp4</code> here</span></div>
-          <figcaption>The near miss: <span>one tile short and out of mana</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>One tile short <span>Out of mana</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../rip_dig_summary.mp4" aria-label="Rest in Profit dig summary" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_dig_summary.mp4</code> here</span></div>
-          <figcaption>The summary: <span>what you found this trip</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Expedition summary <span>Your finds</span></figcaption>
         </figure>
       </div>
     </div>
@@ -720,70 +716,70 @@
     <div style="margin-top:72px;">
       <div class="section-line">The dungeon</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:14px;">
-        Your monsters <strong style="color:var(--text);">move and fight in real time</strong> and arrange themselves by role, so your decision is <em>which roles to bring</em>, not where to drag each unit on a small screen. You start with four slots and unlock two more by collecting monsters. The fight keeps going, and earning, while you're off digging.
+        Pick four monsters and they’ll position themselves by role. Collect more to unlock two extra slots. Your squad keeps fighting and earning coins while you dig.
       </p>
       <div class="roles-grid" style="margin-bottom:20px;">
         <div class="role-pill role-tank">
           <div class="role-name">Frontline</div>
-          <div class="role-desc">Goes to the front and takes the hits. If it falls behind, it speeds up until it's back in front.</div>
+          <div class="role-desc">Takes the hits and speeds up if it falls behind.</div>
         </div>
         <div class="role-pill role-dps">
           <div class="role-name">Damage</div>
-          <div class="role-desc">Stays back and only moves up when its target leaves range, so ranged units hold deep and melee units stay just behind the front.</div>
+          <div class="role-desc">Moves only when the target is out of range. Melee attackers stay behind the front line and ranged attackers hang back.</div>
         </div>
         <div class="role-pill role-sup">
           <div class="role-name">Support</div>
-          <div class="role-desc">Holds the middle, between the wall and the damage line.</div>
+          <div class="role-desc">Stays between the front line and damage dealers.</div>
         </div>
       </div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:28px;">
-        Heroes walk in from the edge and form their own front line. Each kill pays a bounty and each cleared wave pays a bonus. When there's nothing left to fight, heroes start wrecking the dungeon. There's <strong style="color:var(--accent2);">no lose screen</strong>: tap a fallen monster to revive it on a timer, or spend a Soul Gem to revive everyone. If the whole army falls, the dungeon is overrun, which pushes you back to digging and upgrading instead of punishing you. You can return to checkpoints every five waves and farm them. Hits have sparks, damage numbers, screen shake and hit-stop, and a panel under the fight shows each monster's health, income and DPS.
+        Heroes attack from the edge of the dungeon. They’ll start tearing it apart if your squad falls. Tap a monster to start its revival timer or spend a Soul Gem to revive everyone. You can replay checkpoints every five waves to earn coins. The panel below the fight tracks health, income and damage per second.
       </p>
       <div class="gif-showcase" style="margin-bottom:8px;">
         <figure class="gif-slot">
           <video src="../rip_ability.mp4" aria-label="Rest in Profit monster ability" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_ability.mp4</code> here</span></div>
-          <figcaption>A signature ability: <span>one of nine, unlocking as the monster levels up</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Signature ability <span>One of nine unlocked by leveling up monsters</span></figcaption>
         </figure>
       </div>
     </div>
 
     <!-- ═══ Active moments ═══ -->
     <div id="active-moments" style="margin-top:72px; scroll-margin-top:90px;">
-      <div class="section-line">Giving auto-combat something to do</div>
+      <div class="section-line">What to do during a fight</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:700px; margin-bottom:24px;">
-        Auto-combat lets the formation, roles and upgrades do the work, which raises a question: <strong style="color:var(--text);">what does a player do while watching a fight that's going fine?</strong> Not tap damage — then reflexes would matter more than the army you built. Active moments are optional, quick to read, and reward paying attention with a tactical choice without punishing you for letting the army run.
+        I wanted players to be able to help without making the outcome depend on how fast they could tap.
       </p>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; margin-bottom:16px; align-items:start;">
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:20px;">
           <h4 style="font-size:0.95rem; color:var(--text); margin:0 0 8px;">Green graves</h4>
-          <p style="font-size:0.8rem; color:var(--muted); line-height:1.65; margin:0;">Green graves rise during waves. Tapping one raises a temporary undead ally, so you decide <em style="color:var(--text);">when</em> extra help matters: to save a losing frontline, to answer a dangerous raid, or to hold it for the next threat. Your formation is still where the power comes from.</p>
+          <p style="font-size:0.8rem; color:var(--muted); line-height:1.65; margin:0;">Tap a green grave to raise a temporary ally. Do you need backup now, or can you save it for the next raid?</p>
         </div>
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:20px;">
           <h4 style="font-size:0.95rem; color:var(--text); margin:0 0 8px;">Treasure chests</h4>
-          <p style="font-size:0.8rem; color:var(--muted); line-height:1.65; margin:0;">Chests appear during a raid. If you're watching, you can grab one right away; if you're not, it pays out at the wave break anyway. Paying attention feels good, and being away doesn't feel bad.</p>
+          <p style="font-size:0.8rem; color:var(--muted); line-height:1.65; margin:0;">Grab a chest during a raid or let it pay out automatically at the end of the wave.</p>
         </div>
       </div>
 
       <div style="background:linear-gradient(135deg, rgba(147,51,234,0.10), rgba(192,132,252,0.03)); border:1px solid rgba(147,51,234,0.3); border-radius:12px; padding:22px 24px;">
         <h4 style="font-size:1rem; color:var(--text); margin:0 0 10px;">Between-wave events</h4>
-        <p style="font-size:0.82rem; color:var(--muted); line-height:1.7; max-width:760px; margin:0 0 14px;">Now and then an event fills the gap between waves with a real decision, so there's a reason to look up at natural pauses while normal waves stay quick. Events are rare, skippable and short, and they never give permanent power.</p>
+        <p style="font-size:0.82rem; color:var(--muted); line-height:1.7; max-width:760px; margin:0 0 14px;">Every few waves you can take a short detour for a temporary reward. You can skip any event.</p>
         <div class="effects-wrap" style="margin-top:0;">
-          <span class="effect-pill"><strong>The Shadow Merchant:</strong> buy a temporary contract for a few waves, or banish him.</span>
-          <span class="effect-pill"><strong>Ritual Idol:</strong> an optional DPS challenge for your formation, with tiered rewards.</span>
+          <span class="effect-pill"><strong>Shadow Merchant</strong> Buy a short contract or banish him.</span>
+          <span class="effect-pill"><strong>Ritual Idol</strong> Test your squad’s damage output for tiered rewards.</span>
         </div>
       </div>
 
       <div class="gif-showcase" style="margin-top:20px;">
         <figure class="gif-slot gif-slot--event">
           <video src="../rip_shadow_merchant.mp4" aria-label="Rest in Profit: Shadow Merchant event" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_shadow_merchant.mp4</code> here</span></div>
-          <figcaption>The Shadow Merchant: <span>a short-term deal, or banish him</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Shadow Merchant <span>Choosing a contract</span></figcaption>
         </figure>
         <figure class="gif-slot gif-slot--event">
           <video src="../rip_ritual_idol.mp4" aria-label="Rest in Profit: Ritual Idol event" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_ritual_idol.mp4</code> here</span></div>
-          <figcaption>Ritual Idol: <span>an optional DPS challenge with tiered rewards</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Ritual Idol <span>Testing the squad’s damage</span></figcaption>
         </figure>
       </div>
     </div>
@@ -792,7 +788,7 @@
     <div style="margin-top:72px;">
       <div class="section-line">Progression and economy</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:28px;">
-        Two kinds of power, kept separate so each is easy to understand, and tuned so the two things you spend coins on never starve each other.
+        Duplicates raise income and unlock abilities. Coins pay for attack and health.
       </p>
       <div class="prog-row">
         <div class="prog-block">
@@ -800,7 +796,7 @@
           <ul>
             <li>Dupes level a monster, 1 to 5</li>
             <li>Each level raises its income</li>
-            <li>Its ability comes online at level 3</li>
+            <li>Its ability unlocks at level 3</li>
             <li>18 copies to max a Common, 8 an Epic</li>
           </ul>
         </div>
@@ -810,21 +806,21 @@
             <li>Spend coins on Attack &amp; Health</li>
             <li>Separate tracks, per monster</li>
             <li>Linear stat gain, exponential cost</li>
-            <li>Capped, so there's a known ceiling</li>
+            <li>Maximum level 25</li>
           </ul>
         </div>
         <div class="prog-block">
           <h3 style="color:var(--accent2);">The currencies</h3>
           <ul>
-            <li>Coins: power and access</li>
-            <li>Mana: your budget per dig</li>
-            <li>Soul Gems: premium, buys time only</li>
-            <li>Offline earnings, simulated</li>
+            <li>Coins pay for digs and stat upgrades</li>
+            <li>Mana limits digs per expedition</li>
+            <li>Soul Gems buy extra digs and revives</li>
+            <li>Offline earnings capped at 8 hours</li>
           </ul>
         </div>
       </div>
       <p style="font-size:0.8rem; color:var(--muted); line-height:1.65; max-width:680px; margin-top:20px;">
-        Duplicates change <em style="color:var(--text);">what a monster does</em> — income and abilities; coins raise <em style="color:var(--text);">its numbers</em>. One rule keeps that cozy while still giving it a grind: <strong style="color:var(--text);">cheap to explore, expensive to power up</strong>. Expeditions get only a little pricier each time, so collecting never blocks you, while combat upgrades cost exponentially and are where most coins go.
+        I kept digs cheap so players could still collect monsters while saving up for expensive combat upgrades.
       </p>
     </div>
 
@@ -854,31 +850,28 @@
       .eco-table td:first-child { color:var(--text); font-weight:600; }
     </style>
     <div style="margin-top:56px;" id="economy">
-      <div class="section-line">The economy, by the numbers</div>
-      <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
-        One currency runs both halves of the game. Combat earns it, and digging and upgrading spend it. Here's where coins come from, where they go, and the curves that keep the two sinks from fighting each other.
-      </p>
+      <div class="section-line">Coin costs</div>
       <div class="eco-flow">
         <div class="eco-col">
           <h4 style="color:#a3e635;">Sources</h4>
           <div class="eco-item"><strong>Hero bounties</strong><span>Every kill pays out, multiplied by the monster's duplicate level: &times;1.0 / 1.25 / 1.6 / 2.0 / 2.5</span></div>
-          <div class="eco-item"><strong>Wave-clear bonus</strong><span>A lump sum for each wave you clear, so progressing earns more than sitting on kills.</span></div>
-          <div class="eco-item"><strong>Offline raids</strong><span>Simulated rather than paid out as time &times; rate, and capped at 8 hours so leaving for days doesn't pile up coins</span></div>
-          <div class="eco-item"><strong>Dig coins</strong><span>A small bonus. Kept small on purpose, so digging never competes with defending as a way to earn.</span></div>
+          <div class="eco-item"><strong>Wave-clear bonus</strong><span>A bonus for clearing the wave gives players a reason to push past easy kills.</span></div>
+          <div class="eco-item"><strong>Offline raids</strong><span>The game simulates up to eight hours of combat with your current squad.</span></div>
+          <div class="eco-item"><strong>Dig coins</strong><span>A small bonus that keeps dungeon defense the main source of income.</span></div>
         </div>
         <div class="eco-hub"><b>Coins</b><small>one currency,<br>both loops</small></div>
         <div class="eco-col">
           <h4 style="color:#fb7185;">Sinks</h4>
-          <div class="eco-item"><strong>Expeditions &middot; access</strong><span>Linear: 100 coins, +10 per run, capped at 2,000. Collecting stays affordable.</span></div>
+          <div class="eco-item"><strong>Expeditions</strong><span>100 coins to start, plus 10 per run up to 2,000.</span></div>
           <div class="eco-item"><strong>Attack &amp; Health &middot; power</strong><span>Exponential: 10 &times; rarity &times; 1.15<sup>level</sup>. Rarity multiplier &times;1 / 2.5 / 6. Hard cap at level 25 (base stat &times;3.5).</span></div>
         </div>
       </div>
-      <div class="eco-gem"><strong style="color:var(--accent2);">Soul Gems sit outside this loop.</strong> Free players earn them, and they buy time (extra digs, revives, collecting income early). They never buy into either sink, so the coin economy can't be paid around.</div>
+      <div class="eco-gem">Soul Gems can buy extra digs, revives and early payouts. You still need coins for expedition entry and stat upgrades.</div>
 
       <div class="eco-chart">
         <div class="eco-legend"><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px dashed #a3e635;"></span>Expedition (run N)</span><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px solid #cbd5e1;"></span>Common stat level</span><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px solid #60a5fa;"></span>Rare stat level</span><span style="display:inline-flex;align-items:center;gap:6px;margin-right:16px;"><span style="width:18px;height:0;border-top:2px solid #c084fc;"></span>Epic stat level</span></div>
         <div class="eco-scroll"><svg viewBox="0 0 680 300" role="img" aria-label="Cost of the Nth purchase: expeditions rise linearly, stat upgrades rise exponentially" style="width:100%;height:auto;font-family:Inter,sans-serif;font-size:11px;fill:#7878a0;"><line x1="52" x2="664" y1="260.0" y2="260.0" stroke="#21213a"/><text x="44" y="264.0" text-anchor="end">0</text><line x1="52" x2="664" y1="199.0" y2="199.0" stroke="#21213a"/><text x="44" y="203.0" text-anchor="end">450</text><line x1="52" x2="664" y1="138.0" y2="138.0" stroke="#21213a"/><text x="44" y="142.0" text-anchor="end">900</text><line x1="52" x2="664" y1="77.0" y2="77.0" stroke="#21213a"/><text x="44" y="81.0" text-anchor="end">1,350</text><line x1="52" x2="664" y1="16.0" y2="16.0" stroke="#21213a"/><text x="44" y="20.0" text-anchor="end">1,800</text><text x="52.0" y="278" text-anchor="middle">0</text><text x="154.0" y="278" text-anchor="middle">4</text><text x="256.0" y="278" text-anchor="middle">8</text><text x="358.0" y="278" text-anchor="middle">12</text><text x="460.0" y="278" text-anchor="middle">16</text><text x="562.0" y="278" text-anchor="middle">20</text><text x="664.0" y="278" text-anchor="middle">24</text><text x="358" y="296" text-anchor="middle">Purchase number (expedition run, or upgrade level)</text><path d="M52.0,246.4 L77.5,245.1 L103.0,243.7 L128.5,242.4 L154.0,241.0 L179.5,239.7 L205.0,238.3 L230.5,237.0 L256.0,235.6 L281.5,234.2 L307.0,232.9 L332.5,231.5 L358.0,230.2 L383.5,228.8 L409.0,227.5 L434.5,226.1 L460.0,224.8 L485.5,223.4 L511.0,222.0 L536.5,220.7 L562.0,219.3 L587.5,218.0 L613.0,216.6 L638.5,215.3 L664.0,213.9" fill="none" stroke="#a3e635" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M52.0,258.6 L77.5,258.4 L103.0,258.2 L128.5,257.9 L154.0,257.6 L179.5,257.3 L205.0,256.9 L230.5,256.4 L256.0,255.9 L281.5,255.2 L307.0,254.5 L332.5,253.7 L358.0,252.7 L383.5,251.7 L409.0,250.4 L434.5,249.0 L460.0,247.3 L485.5,245.4 L511.0,243.2 L536.5,240.7 L562.0,237.8 L587.5,234.5 L613.0,230.7 L638.5,226.3 L664.0,221.2" fill="none" stroke="#cbd5e1" stroke-width="2.2"/><path d="M52.0,256.6 L77.5,256.1 L103.0,255.5 L128.5,254.8 L154.0,254.1 L179.5,253.2 L205.0,252.2 L230.5,251.0 L256.0,249.6 L281.5,248.1 L307.0,246.3 L332.5,244.2 L358.0,241.9 L383.5,239.1 L409.0,236.0 L434.5,232.4 L460.0,228.3 L485.5,223.5 L511.0,218.1 L536.5,211.8 L562.0,204.5 L587.5,196.2 L613.0,186.6 L638.5,175.6 L664.0,163.0" fill="none" stroke="#60a5fa" stroke-width="2.2"/><path d="M52.0,251.9 L77.5,250.6 L103.0,249.2 L128.5,247.6 L154.0,245.8 L179.5,243.6 L205.0,241.2 L230.5,238.4 L256.0,235.1 L281.5,231.4 L307.0,227.1 L332.5,222.2 L358.0,216.5 L383.5,210.0 L409.0,202.5 L434.5,193.8 L460.0,183.9 L485.5,172.5 L511.0,159.3 L536.5,144.2 L562.0,126.9 L587.5,106.9 L613.0,84.0 L638.5,57.5 L664.0,27.2" fill="none" stroke="#c084fc" stroke-width="2.2"/><circle cx="256.0" cy="235.6" r="4" fill="#c084fc"/><text x="250.0" y="223.6" text-anchor="end" fill="#c084fc">Epic passes a dig at level 8</text><circle cx="511.0" cy="222.0" r="4" fill="#60a5fa"/><text x="505.0" y="252.0" text-anchor="end" fill="#60a5fa">Rare at level 18</text></svg></div>
-        <p style="font-size:0.76rem; color:var(--muted); line-height:1.6; margin:8px 0 0;">Cost of the Nth purchase. Early on, a dig costs more than an upgrade, so the start of the game is about collecting. Epic upgrades pass the price of a dig at level 8, and Rare upgrades at level 18. Common upgrades never do, which keeps commons worth investing in next to stronger monsters.</p>
+        <p style="font-size:0.76rem; color:var(--muted); line-height:1.6; margin:8px 0 0;">An Epic upgrade costs more than a dig by level 8. Rares cross that line at level 18. Commons stay cheaper all the way to the cap.</p>
       </div>
 
       <table class="eco-table">
@@ -889,7 +882,7 @@
       </table>
 
       <p style="font-size:0.8rem; color:var(--muted); line-height:1.65; max-width:680px; margin-top:20px;">
-        <strong style="color:var(--text);">Why a hard cap:</strong> waves can only be tuned against a known maximum. Infinite upgrades would leave hero difficulty chasing a number that never stops. <strong style="color:var(--text);">What tuning changed:</strong> in the first closed test, players reached wave 100 too easily. I made hero HP and attack scale much faster and tied offline earnings to the player's relics.
+        I capped stats at level 25 so I could balance waves against a fully upgraded squad. In the first closed test, players reached wave 100 too easily. I increased how fast hero HP and attack grow and made relics affect offline earnings.
       </p>
     </div>
 
@@ -919,21 +912,21 @@
     <div style="margin-top:72px;">
       <div class="section-line">Relics</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:14px;">
-        This is where you build your strategy, and it's the deepest systems work on the project. You collect relics but can only equip a <strong style="color:var(--text);">limited number</strong>, so every relic you use is one you picked over another. Two rules keep the choices interesting:
+        Each relic takes up a socket. You’ll find more relics than you can equip.
       </p>
       <div class="pillars-grid" style="margin-bottom:28px;">
         <div class="pillar">
-          <h4>Rarity sets the trade-off</h4>
-          <p>Commons have a small cost, Rares a sharper trade-off, Epics are pure power, and Legendaries change how a build works. Rarity tells you what kind of trade you're making, not only how strong it is.</p>
+          <h4>Rarity</h4>
+          <p>Commons have small drawbacks and Rares ask you to give up more. Epics give a straight bonus. Legendaries change how the whole squad works.</p>
         </div>
         <div class="pillar">
-          <h4>Every relic works alone</h4>
-          <p>A relic has to earn its slot by itself. Synergy is a bonus between two relics that are already good, never a requirement. You can only equip one Legendary, so it becomes the center of the build.</p>
+          <h4>Combinations</h4>
+          <p>I designed every relic to work on its own, even when two work better together. You can equip one Legendary at a time.</p>
         </div>
       </div>
 
       <p style="font-size:0.82rem; color:var(--muted); line-height:1.6; max-width:680px; margin-bottom:4px;">
-        One relic per tier, out of <strong style="color:var(--text);">25</strong>, to show what each rarity trades away. I drew the icons as 32×32 pixel art.
+        I drew all 25 icons at 32×32 pixels.
       </p>
       <div class="wk-grid" id="relicGrid">
         <article class="wk-card wk-b-common" data-rar="common">
@@ -949,7 +942,7 @@
           <div class="wk-body">
             <div class="wk-head"><h4>Forbidden Potion</h4><span class="rar rar-rare">Rare</span></div>
             <span class="side-tag side-combat">Combat</span>
-            <p>+50% army damage, but monsters have −30% max HP. A glass-cannon gamble.</p>
+            <p>+50% army damage, −30% max HP.</p>
           </div>
         </article>
         <article class="wk-card wk-b-epic" data-rar="epic">
@@ -957,7 +950,7 @@
           <div class="wk-body">
             <div class="wk-head"><h4>Choir of Bones</h4><span class="rar rar-epic">Epic</span></div>
             <span class="side-tag side-combat">Combat</span>
-            <p>+2% army damage for every duplicate you own. Rewards grinding.</p>
+            <p>+2% army damage per duplicate you own.</p>
           </div>
         </article>
         <article class="wk-card wk-b-legendary" data-rar="legendary">
@@ -965,12 +958,12 @@
           <div class="wk-body">
             <div class="wk-head"><h4>Reaper&#x27;s Attrition</h4><span class="rar rar-legendary">Legendary</span></div>
             <span class="side-tag side-combat">Combat</span>
-            <p>30% of the damage your Frontline takes heals everyone else; the Frontline takes +20% damage and can&#x27;t heal itself. Builds around sustain.</p>
+            <p>The Frontline takes 20% more damage and can’t heal itself. The rest of the squad heals for 30% of the damage it takes.</p>
           </div>
         </article>
       </div>
       <p style="font-size:0.78rem; color:var(--muted); line-height:1.6; max-width:680px; margin-top:16px;">
-        You find relics by digging. Each area has its own pool, with a pity timer so dry streaks end. The Reliquary gets more sockets as you find more relics, and you drag relics between the shelf and the sockets. All 25 effects work, across digging, the economy and combat — including three Legendaries, of which only one can be equipped at a time.
+        Each dig area has its own relics. A pity timer limits dry spells. As your collection grows, the Reliquary unlocks more sockets. All 25 effects work, including three Legendaries.
       </p>
     </div>
 
@@ -978,28 +971,28 @@
     <div style="margin-top:72px;">
       <div class="section-line" id="monetization">Monetization</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:14px;">
-        A free-to-play game has to pay for itself, and how it does that is a design decision like any other. I set one rule first: <strong style="color:var(--text);">premium buys time and convenience, never power</strong>. Everything else follows from it.
+        I kept permanent upgrades out of the cash shop.
       </p>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:28px;">
-        The clearest test was interstitial ads. Forced ads with a paid "remove ads" option are a common, proven model, and I turned it down because it clashes with a cozy game where you choose when to engage. So there are <strong style="color:var(--text);">no interstitials and no ad you didn't tap</strong>: every ad either doubles a reward or gets you out of a bad moment, capped per placement and per day. Timed ad buffs are ad-only on purpose — selling them for premium currency would be selling power through the back door.
+        Forced ad breaks felt out of place in a quiet graveyard. Players choose when to watch an ad for a reward or a temporary buff. I cap views per placement and per day. Timed ad buffs can’t be bought with gems.
       </p>
 
       <div class="mechanics-grid" style="margin-bottom:28px;">
         <div class="mechanic-card">
           <h3>Soul Gems buy time</h3>
-          <p>Extra digs, instant revives, collecting a raid's income early, a coin boost. Priced so the cheapest pack is a few dozen small conveniences rather than one big advantage.</p>
+          <p>Extra digs, instant revives, early raid payouts and a coin boost. Even the smallest pack covers a few dozen small purchases.</p>
         </div>
         <div class="mechanic-card">
-          <h3>Free players earn them</h3>
-          <p>Daily login, collection milestones, first clears, rare finds while digging, and a daily ad. A currency a free player never touches teaches nobody what it's for.</p>
+          <h3>Planned free sources</h3>
+          <p>Daily logins, collection milestones, first clears, rare finds and a daily ad.</p>
         </div>
         <div class="mechanic-card">
           <h3>What I won't sell</h3>
-          <p>Stat upgrades, relics, monsters, duplicate levels, Reliquary sockets, formation slots. Those are the game. Selling any of them would collapse the coin economy the whole design rests on.</p>
+          <p>Stat upgrades, relics, monsters, duplicate levels, Reliquary sockets and formation slots.</p>
         </div>
         <div class="mechanic-card">
-          <h3>Balanced at zero</h3>
-          <p>Waves are tuned for a player with no buffs, no gems and no ads watched. Spending raises the ceiling, never the floor. Otherwise the free game is quietly broken and the paid one is the real one.</p>
+          <h3>Free play</h3>
+          <p>Waves assume zero buffs, gems or ad views.</p>
         </div>
       </div>
 
@@ -1020,52 +1013,49 @@
       <div class="shot-grid">
         <figure class="shot">
           <img src="../soul_gem_shop.png" alt="Rest in Profit: Soul Gem store" onerror="this.closest('.shot').classList.add('is-missing')">
-          <div class="shot-missing"><span style="font-size:1.4rem; color:var(--accent2); opacity:0.7;">◆</span><span>Drop <code>soul_gem_shop.png</code> here</span></div>
-          <figcaption>The store: <span>five tiers, plain prices, no pressure tactics</span></figcaption>
+          <div class="shot-missing"><span style="font-size:1.4rem; color:var(--accent2); opacity:0.7;">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Store <span>Five gem packs</span></figcaption>
         </figure>
         <figure class="shot">
           <img src="../watch_an_ad_1.png" alt="Rest in Profit: rewarded ad offer" onerror="this.closest('.shot').classList.add('is-missing')">
-          <div class="shot-missing"><span style="font-size:1.4rem; color:var(--accent2); opacity:0.7;">◆</span><span>Drop <code>watch_an_ad_1.png</code> here</span></div>
-          <figcaption>An ad offer: <span>shown when it's useful</span></figcaption>
+          <div class="shot-missing"><span style="font-size:1.4rem; color:var(--accent2); opacity:0.7;">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Optional ad <span>Reward offer</span></figcaption>
         </figure>
         <figure class="shot">
           <img src="../watch_an_ad_2.png" alt="Rest in Profit: ad buff" onerror="this.closest('.shot').classList.add('is-missing')">
-          <div class="shot-missing"><span style="font-size:1.4rem; color:var(--accent2); opacity:0.7;">◆</span><span>Drop <code>watch_an_ad_2.png</code> here</span></div>
-          <figcaption>An ad buff: <span>timed, never sold for gems</span></figcaption>
+          <div class="shot-missing"><span style="font-size:1.4rem; color:var(--accent2); opacity:0.7;">◆</span><span>Preview unavailable</span></div>
+          <figcaption>Timed buff <span>Available through ads only</span></figcaption>
         </figure>
       </div>
 
       <div style="border-left:2px solid var(--border); padding:4px 0 4px 16px;">
-        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong style="color:var(--text);">Status:</strong> the currency, what it buys and the store are built. The ad network isn't connected yet, so ad placements give their reward directly while I test the design. This is all reasoning, not data. I'd want retention and conversion numbers before claiming any of it works.</p>
+        <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;"><strong style="color:var(--text);">The store and currency work.</strong> I haven’t connected an ad network yet. Testers get the reward immediately, so I don’t have retention or conversion data for ads.</p>
       </div>
     </div>
 
     <!-- ═══ What I cut ═══ -->
     <div style="margin-top:72px;">
       <div class="section-line">What I cut</div>
-      <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:28px;">
-        Two features I designed and then decided not to build.
-      </p>
 
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; align-items:start;">
 
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; overflow:hidden;">
           <figure class="gif-slot" style="margin:0; border:none; border-radius:0;">
             <img src="../rip_concept_parts_01.png" alt="Parts and assembly concept art" style="display:block; width:100%; aspect-ratio:4/3; object-fit:contain; background:#05050c; image-rendering:pixelated;" onerror="this.style.display='none'; this.closest('.gif-slot').classList.add('gif-missing')">
-            <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Drop <code>rip_concept_parts_01.png</code> here</span></div>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">◆</span><span>Preview unavailable</span></div>
           </figure>
           <div style="padding:18px 20px;">
             <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Parts &amp; assembly</h4>
-            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0 0 10px;">At first you dug up <em style="color:var(--text);">pieces</em> — a hand, a skull, a ribcage — and built monsters from them. It fit the necromancer fantasy perfectly and worked against the dig loop: a grid reveal is satisfying because you uncover one whole shape, and parts turned every find into an inventory item waiting for three more finds.</p>
-            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I switched to whole monsters. The severed hand and the brain from the concept art became relic icons.</p>
+            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0 0 10px;">My first design had you collect hands, skulls and ribcages to assemble a monster. Finding a hand felt unfinished. You’d uncovered a whole shape on the grid and still had to wait for the rest of the body.</p>
+            <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I switched to digging up whole monsters. The hand and brain survived as relic icons.</p>
           </div>
         </div>
 
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px;">
-          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Parallel farming areas</h4>
-          <div class="ba-tags"><span>TEMPTING · more to manage, more income</span><span class="after">CUT · two economies, split focus</span></div>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0 0 10px;">Several dungeons running at once, each with its own squad earning coins, like Sushi Bar Idle. It's a proven structure, and it would have given extra monsters somewhere to go.</p>
-          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I cut it for two reasons. Every extra dungeon is another income curve to balance against the one upgrade curve, which was already the hardest part of the project. And the fight is about one line holding under pressure; spreading it across screens turns it into resource allocation, which is closer to the idle game I decided this isn't.</p>
+          <h4 style="margin:0 0 10px; font-size:0.95rem; color:var(--text);">Multiple dungeons</h4>
+          <div class="ba-tags"><span>Idea · extra squads</span><span class="after">Cut · too many sources of income</span></div>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0 0 10px;">I considered letting spare monsters earn coins in other dungeons, like the parallel areas in Sushi Bar Idle.</p>
+          <p style="font-size:0.82rem; color:var(--muted); line-height:1.65; margin:0;">I’d have to balance several streams of income against one upgrade curve. I also liked watching a single front line hang on by a thread. Switching between dungeons would take you away from that fight.</p>
         </div>
 
       </div>
@@ -1074,17 +1064,14 @@
     <!-- ═══ Working solo ═══ -->
     <div style="margin-top:72px;">
       <div class="section-line">Working solo</div>
-      <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:20px;">
-        Two scope decisions that made a systems-heavy solo project possible.
-      </p>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; align-items:start;">
         <div class="note-card">
-          <h4>I built the tools first</h4>
-          <p>To work faster alone I built <strong style="color:var(--text);">22 Unity editor tools</strong>: inspectors for monsters, relics and dig areas, content generators that keep existing tuning when re-run, windows for level curves and offline time, tools to jump to any wave or event, and save-snapshot device builds. A build hook also fails any release build that still uses test ads.</p>
+          <h4>22 Unity editor tools</h4>
+          <p>I built inspectors for monsters, relics and dig areas. My generators preserve balance tweaks when I regenerate content. I can edit level curves, simulate time away, jump to a wave or event and test saves on a device. A build check blocks releases with test ads enabled.</p>
         </div>
         <div class="note-card">
-          <h4>The sound isn't mine, on purpose</h4>
-          <p>Making it myself was eating days on a skill I'm not working on, so I wrote a short brief — what the dig tap, the reveal, the hit, the death and the revive each need to tell the player — and sourced sounds that fit it. On a solo project I now decide early which skills I'm <em style="color:var(--text);">developing</em> and which I just need <em style="color:var(--text);">solved</em>, and put the saved time into the first group.</p>
+          <h4>Sound</h4>
+          <p>Making sound effects was taking days. I wrote down what players needed to hear when digging, finding a monster, landing a hit, dying or reviving. Then I sourced sounds that fit.</p>
         </div>
       </div>
     </div>

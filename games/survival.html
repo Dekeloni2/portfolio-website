@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Brave the Wilderness | Dekel Riess</title>
-  <meta name="description" content="Brave the Wilderness, a mobile survival game where every craft is a merge: 117 items, 196 merges, five tiers. Design breakdown." />
+  <meta name="description" content="We designed 196 recipes for Brave the Wilderness, a mobile survival game where every recipe combines two items. The Android build goes up to tier 3." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Brave the Wilderness | Dekel Riess" />
-  <meta property="og:description" content="Brave the Wilderness, a mobile survival game where every craft is a merge: 117 items, 196 merges, five tiers. Design breakdown." />
+  <meta property="og:description" content="We designed 196 recipes for Brave the Wilderness, a mobile survival game where every recipe combines two items. The Android build goes up to tier 3." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/games/survival.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/survival.png" />
   <meta property="og:image:width" content="1200" />
@@ -1021,7 +1021,7 @@
           <h2 style="margin:0;">Brave the Wilderness</h2>
         </div>
         <p class="concept">
-          A mobile survival game where every craft is a merge. You gather resources, stay alive, and merge what you collect into better items.
+          Dodge zombies and turn whatever you can pick up into better gear. We designed 196 recipes, each combining two items into one.
         </p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Engine</span><span class="game-info-val">Unity</span></div>
@@ -1029,7 +1029,7 @@
           <div class="game-info-item"><span class="game-info-key">Genre</span><span class="game-info-val">Survival, merge</span></div>
           <div class="game-info-item"><span class="game-info-key">Team</span><span class="game-info-val">2 people</span></div>
           <div class="game-info-item" style="background:rgba(147,51,234,0.08); border:1px solid rgba(147,51,234,0.2); border-radius:6px; padding:6px 10px;">
-            <span class="game-info-key" style="color:var(--accent2);">My role</span><span class="game-info-val">Lead designer: progression, economy, crafting, balance</span>
+            <span class="game-info-key" style="color:var(--accent2);">My role</span><span class="game-info-val">Lead designer · progression, economy, crafting and balance</span>
           </div>
           <div class="game-info-item"><span class="game-info-key">System</span><span class="game-info-val">117 items &middot; 196 merges &middot; 5 tiers</span></div>
           <div class="game-info-item"><span class="game-info-key">Context</span><span class="game-info-val">Course final project</span></div>
@@ -1041,49 +1041,46 @@
 
       <div class="game-content-col">
         <div class="key-decisions">
-          <h3>Key decisions</h3>
+          <h3>Design notes</h3>
           <ol>
-            <li><strong>Every craft is two items in, one out,</strong> with no benches or menus, so players learn one rule in ten seconds. <a href="#merge">More ↓</a></li>
-            <li><strong>Put the catalysts in the harder phases,</strong> so difficulty is also the loot table and every run is about when to stop. <a href="#merge">More ↓</a></li>
-            <li><strong>Gave Gold a job in the score economy</strong> instead of adding a fifth weapon track that would break the merge rule. <a href="#gold">More ↓</a></li>
-            <li><strong>Cut the shop for scope,</strong> but kept the full design on paper. <a href="#shop">More ↓</a></li>
+            <li>Two pieces of copper ore make an ingot. Every recipe works the same way. <a href="#merge">More ↓</a></li>
+            <li>You have to survive until Expert to find tier 5 materials. <a href="#merge">More ↓</a></li>
+            <li>We turned a useless Gold Ingot into a way to boost your score. <a href="#gold">More ↓</a></li>
+            <li>Why we cut the shop <a href="#shop">More ↓</a></li>
           </ol>
         </div>
-        <div class="section-line" id="breakdown">What the design is built on</div>
+        <div class="section-line" id="breakdown">Survival and crafting</div>
         <div class="pillars-grid">
           <div class="pillar">
-            <h4>Surviving is the score</h4>
-            <p>Staying alive earns points. Survival is the reward loop, not only the win condition.</p>
+            <h4>Scoring</h4>
+            <p>You earn points for staying alive.</p>
           </div>
           <div class="pillar">
-            <h4>Merging is progression</h4>
-            <p>Resources merge into better versions. There's no upgrade menu; you get stronger by collecting and combining.</p>
+            <h4>Upgrades</h4>
+            <p>Merge resources to improve your gear without opening a menu.</p>
           </div>
           <div class="pillar">
-            <h4>A shop to work toward <span style="font-size:0.6rem; color:var(--accent2);">(cut for scope)</span></h4>
-            <p>Merge far enough and a shop unlocks, so your points have somewhere to go. Details below.</p>
+            <h4>Shop <span style="font-size:0.6rem; color:var(--accent2);">(cut for scope)</span></h4>
+            <p>The plan was to unlock a shop through crafting and let players spend survival points.</p>
           </div>
           <div class="pillar">
-            <h4>Strength from playing</h4>
-            <p>Playing is enough to get strong. There's no meta grind.</p>
+            <h4>Fresh starts</h4>
+            <p>Your upgrades reset each run.</p>
           </div>
           <div class="pillar">
-            <h4>You choose the difficulty</h4>
-            <p>The longer you survive, the harder it gets and the rarer the loot. The real decision is when to stop.</p>
+            <h4>Risk</h4>
+            <p>Enemies get tougher as you play, but they also drop rarer materials.</p>
           </div>
         </div>
 
         <div class="section-line" style="margin-top:36px;">The core loop</div>
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:8px;">
-          <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; margin-bottom:16px;">
-            Four steps and no menus in between. Each step feeds the next, which keeps a run going and makes stopping a real decision.
-          </p>
           <div class="loop-chain">
             <div class="loop-step"><div class="loop-dot">1</div><div class="loop-step-text">Gather resources while staying alive</div></div>
             <div class="loop-connector"></div>
             <div class="loop-step"><div class="loop-dot">2</div><div class="loop-step-text">Merge two items into one better item</div></div>
             <div class="loop-connector"></div>
-            <div class="loop-step"><div class="loop-dot">3</div><div class="loop-step-text">Survive longer; later phases drop rarer materials</div></div>
+            <div class="loop-step"><div class="loop-dot">3</div><div class="loop-step-text">Survive until rarer materials drop</div></div>
             <div class="loop-connector"></div>
             <div class="loop-step"><div class="loop-dot">4</div><div class="loop-step-text">Bank your points and push on, or stop</div></div>
           </div>
@@ -1095,10 +1092,10 @@
     <div style="margin-top:72px;">
       <div class="section-line" id="merge">The merge rule</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:14px;">
-        Every craft is <strong style="color:var(--text);">two items in, one item out</strong>, same type or different. There's no crafting bench, furnace or upgrade menu; even ore becomes an ingot by merging two ore. Players learn the rule in the first ten seconds and never need another one.
+        You can combine items on the spot. Both ingredients can be the same item, as with copper ore. You don’t need a bench or furnace.
       </p>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:28px;">
-        The hard part is making one rule carry <strong style="color:var(--accent2);">117 items across five tiers</strong> without turning the game into a memory test. Three more rules handle that.
+        With 117 items, we didn’t want players to have to memorize 196 combinations.
       </p>
 
       <figure style="margin:0 0 34px; max-width:680px;">
@@ -1115,13 +1112,13 @@
           <rect x="470" y="34" width="170" height="86" rx="12" fill="#1b1233" stroke="#9333ea" stroke-width="2"/>
           <text x="555" y="72" text-anchor="middle" fill="#ededf5" font-size="17" font-weight="700">Copper Ingot</text>
           <text x="555" y="96" text-anchor="middle" fill="#c084fc" font-size="12" font-weight="600">T2 · one tier up ↑</text>
-          <text x="340" y="142" text-anchor="middle" fill="#7878a0" font-size="12.5">The same rule builds all 117 items. Even ore becomes an ingot by merging two ore.</text>
+          <text x="340" y="142" text-anchor="middle" fill="#7878a0" font-size="12.5">Two pieces of copper ore make one ingot.</text>
         </svg>
       </figure>
 
-      <h4 style="font-size:0.9rem; font-weight:700; color:var(--text); margin-bottom:6px;">Upgrading always works the same way</h4>
+      <h4 style="font-size:0.9rem; font-weight:700; color:var(--text); margin-bottom:6px;">Upgrading gear</h4>
       <p style="font-size:0.8rem; color:var(--muted); line-height:1.6; max-width:660px; margin-bottom:18px;">
-        You never craft a finished item again from scratch. Merge it with that tier's <em>catalyst</em> and you get the same item one tier up. Weapons and armor use different catalysts, so a good weapon run doesn't hand you good armor too.
+        Merge a finished item with a catalyst to raise it one tier. Weapons and armor use different catalysts, so finding a weapon upgrade doesn’t automatically improve your armor.
       </p>
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:12px;">
         <div class="cat-track">
@@ -1138,12 +1135,12 @@
         </div>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 18px; margin-bottom:32px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-        <strong style="color:var(--text);">Every ore has a job.</strong> Copper, Iron, Silver and Hell are the weapon catalysts. <strong style="color:#e8c07d;">Gold</strong> brews the Fortune Draught (+30% survival points), so mining feeds your score instead of combat. <strong style="color:#dfe3ff;">Moon</strong> only drops on Expert and forges the Lunar weapons.
+        Gold makes a Fortune Draught that boosts survival points by 30%. Moon ore only drops on Expert and goes into Lunar weapons.
       </div>
 
-      <h4 style="font-size:0.9rem; font-weight:700; color:var(--text); margin-bottom:6px;">Harder phases hold the catalysts</h4>
+      <h4 style="font-size:0.9rem; font-weight:700; color:var(--text); margin-bottom:6px;">When materials drop</h4>
       <p style="font-size:0.8rem; color:var(--muted); line-height:1.6; max-width:660px; margin-bottom:18px;">
-        Each catalyst only appears in a later difficulty phase, and the phase depends on how long you've survived. The only way to T5 goes through the hardest part of the run.
+        The longer you survive, the higher the difficulty. Each phase adds new drops.
       </p>
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:14px;">
         <div class="tier-card" style="--tc:#4ade80;">
@@ -1168,12 +1165,12 @@
         </div>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 18px; margin-bottom:32px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-        <strong style="color:var(--text);">Why it matters:</strong> difficulty is usually only a cost. Here it's also the loot table. Expert has the toughest enemies and the only T5 materials, so every run comes down to how long you stay.
+        Only the Expert phase drops the materials you need for tier 5 gear.
       </div>
 
       <h4 style="font-size:0.9rem; font-weight:700; color:var(--text); margin-bottom:6px;">Flat stats early, percentages late</h4>
       <p style="font-size:0.8rem; color:var(--muted); line-height:1.6; max-width:660px; margin-bottom:0;">
-        T1&ndash;T3 gear gives flat stats, so early upgrades feel big and are easy to read. T4&ndash;T5 give percentages, so late gear multiplies instead of piling up flat bonuses, and it would have stacked cleanly with the shop's percentage upgrades. This keeps the endgame from flattening out or blowing up.
+        Tiers 1 to 3 add flat stats. At tiers 4 and 5, percentage bonuses start scaling with the gear you already have. We designed them to stack with the shop multipliers.
       </p>
     </div>
 
@@ -1181,13 +1178,13 @@
     <div style="margin-top:72px;">
       <div class="section-line">The crafting web</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:14px;">
-        The whole designed economy as one graph: <strong style="color:var(--text);">117 items, 196 merges, five tiers</strong>. Search for an item, drag nodes, hover to trace a chain, or click an item to see its recipe and stats.
+        Search for an item or click it to see its recipe and stats. Drag items to rearrange the graph and hover to trace a chain.
       </p>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:16px;">
-        This is the real production data. The same table generates the design doc, the item and recipe ScriptableObjects, and the import sheet.
+        We used the same table to generate the design doc, import sheet and Unity ScriptableObjects for items and recipes.
       </p>
       <div style="background:rgba(147,51,234,0.08); border:1px solid rgba(147,51,234,0.2); border-radius:8px; padding:11px 15px; margin-bottom:24px; font-size:0.8rem; color:var(--muted); line-height:1.6; max-width:680px;">
-        <strong style="color:var(--accent2);">Designed vs. built:</strong> the graph is the full design. The submitted build is a playable slice of it: early-game crafting plus one mid-game tier, up to T3.
+        <strong style="color:var(--accent2);">The Android build goes up to tier 3.</strong> The graph covers all five tiers we designed.
       </div>
 
       <div class="controls">
@@ -1218,28 +1215,25 @@
     <!-- ═══ Core loop in motion ═══ -->
     <div style="margin-top:72px;">
       <div class="section-line">Gameplay</div>
-      <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
-        Pick up, merge, survive longer, repeat.
-      </p>
       <div class="gif-showcase">
         <figure class="gif-slot">
           <video src="../survival_gather.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Gathering resources and surviving" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Drop survival_gather.mp4 here</span></div>
-          <figcaption>Gathering: <span>picking up branches, stone and flowers while dodging zombies</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+          <figcaption>Gathering <span>Dodging zombies while collecting branches, stones and flowers</span></figcaption>
         </figure>
         <figure class="gif-slot">
           <video src="../survival_merge.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Merging two items into a higher tier" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-          <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Drop survival_merge.mp4 here</span></div>
-          <figcaption>Merging: <span>two Branches become one Stick, with no menu</span></figcaption>
+          <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+          <figcaption>Merging <span>Two branches make a stick.</span></figcaption>
         </figure>
       </div>
     </div>
 
     <!-- ═══ Shop economy ═══ -->
     <div style="margin-top:72px;">
-      <div class="section-line" id="shop">Shop economy (designed, then cut)</div>
+      <div class="section-line" id="shop">The shop we cut</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
-        I designed the shop in full, then cut it from the build for scope. Survival points would buy flat stat upgrades first and percentage multipliers after. Percentages are worthless until there's something to multiply, so the shop teaches its own build order.
+        We cut the shop to finish on time. Our plan was to sell flat upgrades first, so players would have something worth multiplying by the time they unlocked percentage bonuses.
       </p>
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:16px;">
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px 20px;">
@@ -1253,10 +1247,10 @@
       </div>
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px 20px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-          <strong style="color:var(--text);">Resets every run:</strong> there's no permanent power creep, and no guarantee you'll reach the shop again.
+          The shop would reset every run. You’d need to unlock it again.
         </div>
         <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px 20px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-          <strong style="color:var(--text);">Also sells materials:</strong> rare ones you can't reliably farm, which connects points to crafting.
+          You could also spend points on rare materials that were hard to farm.
         </div>
       </div>
     </div>
@@ -1265,10 +1259,10 @@
     <div style="margin-top:72px;">
       <div class="section-line">Weapons</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:14px;">
-        Each line trades attack speed against damage per hit, and all three land in the same DPS range at each tier, so you pick by feel, not power. The Dagger is the crit weapon and the only one with a bonus stat.
+        We kept damage per second similar across weapons at each tier. Clubs hit hard and slowly. Daggers attack quickly and get a crit bonus. Spears sit in between.
       </p>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
-        Past T5 there's an optional top tier: a finished Void weapon plus a <strong style="color:#dfe3ff;">Moon Ingot</strong> forges a <strong style="color:#dfe3ff;">Lunar</strong> weapon, the strongest in the game.
+        Merge a tier 5 Void weapon with a Moon Ingot to forge its Lunar version.
       </p>
       <div class="spec-grid">
         <div class="spec-card">
@@ -1300,10 +1294,10 @@
         </div>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin-top:16px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-        <strong style="color:var(--text);">Damage follows enemy HP:</strong> damage per hit grows about 3&ndash;4&times; per tier, taking DPS from ~13 at T1 to ~1,760 at T5 and ~3,040 at the top tier, with armor percentages on top. Late enemies have thousands of HP, so the curve has to keep up.
+        Late enemies have thousands of HP, so damage per hit roughly triples or quadruples each tier. Before armor bonuses, DPS goes from about 13 at T1 to 1,760 at T5 and 3,040 for Lunar weapons.
       </div>
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin-top:12px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-        <strong style="color:var(--text);">About the numbers:</strong> they're a first pass, tuned for feel on a five-day deadline, and the game is meant to feel generous rather than finely balanced. The shape of the curve matters more than any single value. Every number lives in the data table, so the whole curve can be retuned from the spreadsheet without touching code.
+        We had five days to tune these numbers, so they’re a first pass. We can rebalance the whole curve in a spreadsheet.
       </div>
     </div>
 
@@ -1311,7 +1305,7 @@
     <div style="margin-top:72px;">
       <div class="section-line">Armor</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
-        Four common slots go from T1 to T5 and are mostly defensive. The two rare slots, Gloves and Shoulders, start at T2, need a rarer base and carry the offensive stats. Stats switch from flat to percentage at T4.
+        Four common armor slots focus on defense. Gloves and Shoulders start at tier 2, use rarer materials and boost offense.
       </p>
       <figure style="margin:0 0 22px; max-width:520px;">
         <svg viewBox="0 0 560 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Six armour slots on a character: Helmet, Chest, Pants and Boots are common; Gloves and Shoulders are rare and carry offensive stats" style="width:100%; height:auto; display:block; font-family:'Inter',system-ui,sans-serif;">
@@ -1391,7 +1385,7 @@
         </table>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px 20px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-        <strong style="color:var(--text);">Gloves and Shoulders</strong> follow MapleStory's rarity curve. Void Shoulders (+6% all stats) is the hardest item in the game on purpose. It needs Voidsteel, which needs a Zombie Core, so you have to survive into Expert again and again.
+        We borrowed the rarity curve for Gloves and Shoulders from MapleStory. Void Shoulders boost every stat by 6%. They’re the hardest item to craft because you need a Zombie Core from Expert to make Voidsteel.
       </div>
     </div>
 
@@ -1399,7 +1393,7 @@
     <div style="margin-top:72px;">
       <div class="section-line">Materials</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
-        Every chain starts with things you pick up off the ground and climbs through refinements of the same material. Two merges that cross lines open the tier gates, <strong style="color:var(--text);">Refined Crystal</strong> (Quartz Cluster + Gem) and <strong style="color:var(--text);">Void Shard</strong> (Zombie Core + Diamond), so progression depends on the drop table.
+        Two recipes unlock the last tiers. Quartz Cluster and Gem make Refined Crystal. Zombie Core and Diamond make Void Shard.
       </p>
       <figure style="margin:0 0 22px; max-width:680px;">
         <svg viewBox="0 0 680 182" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five material tiers ascending from T1 Primitive to T5 Void, each rarer and stronger" style="width:100%; height:auto; display:block; font-family:'Inter',system-ui,sans-serif;">
@@ -1430,60 +1424,60 @@
         <div class="tier-card" style="--tc:var(--t2);">
           <div class="tname">T2 Reinforced</div>
           <div class="tmat">Wood Log, Stone Chunk, Copper</div>
-          <div class="tsrc">Harvested with T1 tools or refined 2:1. Stone Chunk is the first armour catalyst.</div>
+          <div class="tsrc">Use T1 tools or combine two materials. Stone Chunk is the first armor catalyst.</div>
         </div>
         <div class="tier-card" style="--tc:var(--t3);">
           <div class="tname">T3 Iron</div>
           <div class="tmat">Zombie Steak, Flower Essence, Iron</div>
-          <div class="tsrc">Enemy drops and alchemy. Cured Hide and Iron Ingot open real combat gear.</div>
+          <div class="tsrc">Enemy drops and alchemy. Cured Hide and Iron Ingots unlock new combat gear.</div>
         </div>
         <div class="tier-card" style="--tc:var(--t4);">
           <div class="tname">T4 Crystal</div>
           <div class="tmat">Corrupted Claw, Gem, Silver, Gold</div>
-          <div class="tsrc">Hard-phase only. Refined Crystal gates T4; percentage stats begin here.</div>
+          <div class="tsrc">Hard only. Refined Crystal unlocks T4 and percentage bonuses.</div>
         </div>
         <div class="tier-card" style="--tc:var(--t5);">
           <div class="tname">T5 Void</div>
           <div class="tmat">Dense Bone, Zombie Core, Diamond, Moon, Hell</div>
-          <div class="tsrc">Expert only. Voidsteel is the hardest material; Moon forges the Lunar apex.</div>
+          <div class="tsrc">Expert only. Voidsteel is the toughest material. Moon ore goes into Lunar weapons.</div>
         </div>
       </div>
       <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px 20px; font-size:0.8rem; color:var(--muted); line-height:1.7;">
-        <strong style="color:var(--text);">Separate ladders:</strong> cordage (Vine &rarr; Cord &rarr; Rope) and alchemy (Flower &rarr; Crushed Petals &rarr; Flower Essence) never cross, so rope never turns into essence. Small rules like this keep a 117-item tree from feeling random.
+        We kept cordage and alchemy separate. Vines become cord, then rope. Flowers become crushed petals, then essence.
       </div>
     </div>
 
     <!-- ═══ Design in practice / design focus ═══ -->
     <div style="margin-top:72px;">
-      <div class="section-line" id="gold">Fixing a dead-end material</div>
+      <div class="section-line" id="gold">The problem with gold</div>
       <p style="font-size:0.85rem; color:var(--muted); line-height:1.7; max-width:680px; margin-bottom:24px;">
-        I went through every material to check that it fed into something. Gold didn't.
+        When we checked every material against the recipe list, we found that nothing used Gold Ingots.
       </p>
       <div class="postmortem-grid">
         <div class="pm-card pm-bad">
-          <h4>Before: Gold went nowhere</h4>
+          <h4>Before</h4>
           <ul>
-            <li>We had art for seven ore types, so I built the system to use all seven.</li>
-            <li>Six had a job: Copper, Iron, Silver and Hell as weapon catalysts, Moon for the top-tier weapons.</li>
-            <li>Gold became a Gold Ingot that <strong style="color:var(--text);">nothing used</strong>.</li>
-            <li>Players would mine it, assume it was valuable and find no use for it. That looks like a mistake, not a choice.</li>
+            <li>We had art for seven ore types.</li>
+            <li>Copper, Iron, Silver and Hell upgraded weapons. Moon unlocked Lunar gear.</li>
+            <li>You could merge Gold into an ingot.</li>
+            <li>Then it just sat in your inventory.</li>
           </ul>
         </div>
         <div class="pm-card pm-good">
-          <h4>After: Gold feeds the score</h4>
+          <h4>After</h4>
           <ul>
-            <li>Gold Ingot + Flower Essence makes a <strong style="color:var(--text);">Fortune Draught</strong>: +30% survival points for 25 seconds.</li>
-            <li>Mining now connects to the point economy, which no other ore touched.</li>
-            <li>Every ore has its own role, with no overlap.</li>
-            <li>Every material feeds at least one recipe.</li>
+            <li>Gold Ingot and Flower Essence make a Fortune Draught.</li>
+            <li>Drinking it boosts survival points by 30% for 25 seconds.</li>
+            <li>Gold became the only ore that affects your score.</li>
+            <li>Every material now has at least one use.</li>
           </ul>
         </div>
         <div class="pm-lesson">
-          <h4>Why not a Gold weapon?</h4>
+          <h4>Why not a gold weapon?</h4>
           <p>
-            That was the obvious fix, and the wrong one. A fifth weapon catalyst means a fifth tier-up track, which breaks the rule the whole system is built on, and Gold would have been a copy of Silver. Pointing it at the score gave it a job nothing else had without adding a rule.
+            We already had four weapon catalysts for four upgrades. Adding Gold would’ve meant another tier or a duplicate of Silver.
             <br><br>
-            The same pass cut <strong style="color:var(--text);">Sickle, Obsidian and Bronze</strong>: nothing used them and no gameplay needed them. I checked the graph first to confirm tools and weapons are meant to be end points, so removing them broke nothing. The rule I took from it: <strong style="color:var(--text);">if a material doesn't feed something, give it a purpose or cut it.</strong>
+            We also cut the Sickle, Obsidian and Bronze after checking that no other recipes needed them.
           </p>
         </div>
       </div>
@@ -1493,47 +1487,46 @@
       <div class="section-line">Open problems</div>
       <div class="pillars-grid">
         <div class="pillar">
-          <h4>Every merge has to feel like progress</h4>
-          <p>The hardest problem, and not solved. Each merge changes the item's name and tier color, which helps, but merges in the middle of the ladder still need a bigger payoff.</p>
+          <h4>Mid-tier upgrades</h4>
+          <p>Changing the name and color helps, but some middle tiers still feel like too little reward for the work.</p>
         </div>
         <div class="pillar">
-          <h4>Tuning the point economy</h4>
-          <p>Points have to come fast enough to feel rewarding and slow enough that spending them in the shop feels earned. Since everything resets each run, this curve decides whether a session feels generous or pointless.</p>
+          <h4>Earning points</h4>
+          <p>If we bring the shop back, we’ll need to test how long it takes to afford the first upgrade.</p>
         </div>
         <div class="pillar">
-          <h4>Limit supply, not steps</h4>
-          <p>Tiering up is easy to do and hard to supply. I tune progression speed with drop rates on Quartz, Gem, Diamond and boss materials, never by adding merge steps.</p>
+          <h4>Drop rates</h4>
+          <p>We set the pace through drop rates for Quartz, Gems, Diamonds and boss materials. The recipes stay the same.</p>
         </div>
         <div class="pillar">
-          <h4>Data, not code</h4>
-          <p>Every merge is one row: Category, Output, Input A, Input B, Tier. The crafting database keys on the unordered pair {A, B}, so merge order doesn't matter, and the tree can be rebalanced from a spreadsheet.</p>
+          <h4>Recipe data</h4>
+          <p>Each spreadsheet row lists the category, output, two inputs and tier. The game looks up the pair in either order, so players can merge A with B or B with A.</p>
         </div>
       </div>
     </div>
 
     <!-- ═══ Post-Mortem ═══ -->
     <div style="margin-top:72px;">
-      <div class="section-line">Post mortem</div>
+      <div class="section-line">Postmortem</div>
       <div class="postmortem-grid">
         <div class="pm-card pm-good">
           <h4>What worked</h4>
           <ul>
-            <li>Merging was fast to build and fast to write content for. Every craft is one recipe row, so new content never touched engine code.</li>
-            <li>New items cost ideas, not engineering, so the tree can keep growing on the same rule.</li>
-            <li>One idea carried the whole economy: you learn it in seconds, and it was deep enough for the full item ladder.</li>
+            <li>We could add a recipe with one spreadsheet row.</li>
+            <li>The same two-item rule worked across all five planned tiers.</li>
           </ul>
         </div>
         <div class="pm-card pm-bad">
-          <h4>What I'd change</h4>
+          <h4>What we’d change</h4>
           <ul>
-            <li>Allow recipes with more than two components. That's where the project started before I locked the rule in.</li>
-            <li>Lean into expensive multi-component recipes. They reward exploration and automation, and they're the part of crafting I enjoy designing most.</li>
-            <li>Add what was cut for scope: machines, workstations and more storage, like backpacks.</li>
+            <li>Try recipes with more than two ingredients, as we originally planned.</li>
+            <li>Make expensive recipes worth the effort of exploring and automating production.</li>
+            <li>Bring back the machines, workstations and backpacks we cut.</li>
           </ul>
         </div>
         <div class="pm-lesson">
-          <h4>What I learned</h4>
-          <p>Scope, and working around burnout. I wanted to build everything, but the version I finished was the one I could build without burning out. Sizing the project to the energy I actually had, and protecting it, mattered more than any single mechanic.</p>
+          <h4>Finishing on time</h4>
+          <p>We wanted to build the whole tree. With five days to finish, we stopped at tier 3 to avoid burning out.</p>
         </div>
       </div>
     </div>
@@ -1571,7 +1564,7 @@
 <section id="contact">
   <div class="container">
     <h2>Contact</h2>
-    <p>I'm open to internships and collaborations, and happy to get feedback on work in progress.</p>
+    <p>I’m open to internships and collaborations. Feedback on my games is welcome too.</p>
     <div class="contact-links">
       <a href="mailto:dekelriess@gmail.com" class="btn btn-primary">✉ dekelriess@gmail.com</a>
       <a href="https://linkedin.com/in/dekel-riess-39172433b" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
@@ -1677,7 +1670,7 @@ const network=new vis.Network(document.getElementById('graph'),{nodes,edges},{
 network.once('stabilizationIterationsDone',()=>network.setOptions({physics:false}));
 
 const panel=document.getElementById('panel');
-const DEFAULT='<h3>Explore the web</h3><p class="phint">Search a name above, or click any node to see its recipe and everything it feeds into. Hover to light up a merge chain.</p>'
+const DEFAULT='<h3>Explore the web</h3><p class="phint">Click an item to see how to make it and what it’s used for.</p>'
  +'<div class="legend"><div class="li"><span class="dot" style="background:var(--t1)"></span>T1 Primitive</div><div class="li"><span class="dot" style="background:var(--t2)"></span>T2 Reinforced</div><div class="li"><span class="dot" style="background:var(--t3)"></span>T3 Iron</div><div class="li"><span class="dot" style="background:var(--t4)"></span>T4 Crystal</div><div class="li"><span class="dot" style="background:var(--t5)"></span>T5 Void</div></div>'
  +'<div class="legend"><div class="li"><span class="dia" style="background:var(--muted)"></span>Raw material (found)</div><div class="li"><span class="ring"></span>Tier-up catalyst</div><div class="li"><span class="ring" style="border-color:#dfe3ff"></span>Apex (Moon)</div></div>';
 panel.innerHTML=DEFAULT;
@@ -1698,7 +1691,7 @@ function showNode(id){
   else if(inputs.length>=2){ html+='<div class="prow"><div class="k">Merge recipe</div><div class="merge-eq">'+chip(inputs[0])+'<span class="op">+</span>'+chip(inputs[1])+'<span class="op">&rarr;</span><strong>'+esc(n.id)+'</strong></div></div>'; }
   else { html+='<div class="prow"><div class="k">Recipe</div><div class="merge-eq">'+esc(n.recipe)+'</div></div>'; }
   if(outs.length){ html+='<div class="prow"><div class="k">Feeds into ('+outs.length+')</div><div>'+outs.map(chip).join('')+'</div></div>'; }
-  else { html+='<div class="prow"><div class="k">Feeds into</div><div class="phint">Top of its chain: a finished item.</div></div>'; }
+  else { html+='<div class="prow"><div class="k">Feeds into</div><div class="phint">Finished item.</div></div>'; }
   panel.innerHTML=html; bindChips();
 }
 
@@ -1732,7 +1725,7 @@ function runSearch(){
   dimTo(keep, matchSet);
   if(matches.length){
     panel.innerHTML='<h3>'+matches.length+' match'+(matches.length>1?'es':'')+' for &ldquo;'+esc(q)+'&rdquo;</h3>'
-      +'<p class="phint">Lit up: matches (white ring) plus everything they merge with. Click any for its recipe.</p>'
+      +'<p class="phint">White rings mark your matches. Click one for its recipe.</p>'
       +'<div class="prow"><div class="k">Matches</div><div>'+matches.map(chip).join('')+'</div></div>';
     bindChips();
   } else {
