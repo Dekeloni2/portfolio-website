@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dekel Riess | Systems &amp; Progression Designer</title>
-  <meta name="description" content="Dekel Riess, systems and progression designer. I design game economies and build playable prototypes in Unity and C#." />
+  <title>Dekel Riess | Systems Game Designer</title>
+  <meta name="description" content="Dekel Riess, systems game designer specializing in game economies, progression and balance, with over 10 years of experience designing Minecraft servers." />
   <link rel="icon" type="image/png" href="favicon.png" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Dekel Riess | Systems &amp; Progression Designer" />
-  <meta property="og:description" content="Dekel Riess, systems and progression designer. I design game economies and build playable prototypes in Unity and C#." />
+  <meta property="og:title" content="Dekel Riess | Systems Game Designer" />
+  <meta property="og:description" content="Dekel Riess, systems game designer specializing in game economies, progression and balance, with over 10 years of experience designing Minecraft servers." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/index.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/dekel.png" />
   <meta name="twitter:card" content="summary" />
@@ -457,7 +457,21 @@
       filter: drop-shadow(0 0 30px rgba(147,51,234,0.4));
     }
 
-    .hero-bio { color: var(--muted); font-size: 0.95rem; line-height: 1.75; margin-bottom: 32px; max-width: 420px; }
+    @font-face {
+      font-family: 'Pixel Operator';
+      src: url('fonts/PixelOperator-Bold.ttf') format('truetype');
+      font-weight: 700;
+      font-display: swap;
+    }
+    .hero-role {
+      font-family: 'Pixel Operator', monospace;
+      color: var(--text);
+      font-size: clamp(1.5rem, 8vw, 2rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    .hero-bio { color: var(--muted); font-size: 0.95rem; line-height: 1.75; margin-bottom: 24px; max-width: 460px; }
     .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
 
     .hero-right { display: flex; flex-direction: column; gap: 0; }
@@ -990,11 +1004,12 @@
           <span class="first">Dekel</span>
           <span class="last">Riess</span>
         </h1>
+        <p class="hero-role">Systems Game Designer</p>
         <p class="hero-bio">
-          I design and code game economies and progression systems. I started out running Minecraft servers over a decade ago. Now I’m studying at Tiltan College and looking for a game design role.
+          I design game systems that make progression meaningful, economies engaging, and player choices matter. With over 10 years of experience building and running Minecraft servers, I bring a hands-on understanding of how players interact with systems, what motivates them, and what keeps them invested. I enjoy turning these insights into mechanics, balancing decisions, and playable prototypes.
         </p>
         <p style="display:inline-block; font-size:0.82rem; font-weight:700; color:var(--accent2); letter-spacing:0.02em; border:1px solid rgba(147,51,234,0.35); background:rgba(147,51,234,0.06); border-radius:8px; padding:8px 14px; margin-bottom:28px;">
-          Systems design &middot; Unity &middot; C#
+          Game economies &middot; Progression &middot; Balance
         </p>
         <div class="hero-buttons">
           <a href="games.html" class="btn btn-primary">See my games</a>
@@ -1112,7 +1127,7 @@
 <section id="contact">
   <div class="container">
     <h2>Contact</h2>
-    <p>I’m interested in systems design roles and always happy to get feedback on a game.</p>
+    <p>I’m looking for a systems game designer role. Feedback on my games is welcome too.</p>
     <div class="contact-links">
       <a href="mailto:dekelriess@gmail.com" class="btn btn-primary">✉ dekelriess@gmail.com</a>
       <a href="https://linkedin.com/in/dekel-riess-39172433b" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
@@ -1120,7 +1135,7 @@
       <a href="https://github.com/Dekeloni2" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
       <span class="btn btn-secondary" style="cursor:default;"><img src="discord.png" alt="" style="width:16px;height:16px;object-fit:contain;margin-right:6px;vertical-align:-3px;">Discord: Dekeloni2</span>
     </div>
-    <p style="margin-top:40px; font-size:0.78rem; color:var(--muted);">© 2026 Dekel Riess · Systems &amp; Progression Designer · Updated November 2026</p>
+    <p style="margin-top:40px; font-size:0.78rem; color:var(--muted);">© 2026 Dekel Riess · Systems Game Designer · Updated November 2026</p>
   </div>
 </section>
 
