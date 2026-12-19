@@ -471,6 +471,30 @@
       line-height: 1.15;
       margin-bottom: 12px;
     }
+    @supports (background-clip: text) or (-webkit-background-clip: text) {
+      @media (forced-colors: none) {
+        .hero-role {
+          width: fit-content;
+          background-image:
+            linear-gradient(110deg, transparent 44%, #fff7cf88 48%, white 50%, #ffeaffaa 52%, transparent 56%),
+            linear-gradient(#ffe96a 24%, #ffae86 44%, #ff71c8 61%, #ee48ff 77%);
+          background-size: 240% 100%, 100% 100%;
+          background-position: 100% 0, 0 0;
+          background-repeat: no-repeat;
+          -webkit-background-clip: text;
+          background-clip: text;
+          color: transparent;
+          filter: drop-shadow(0 2px #652ac3) drop-shadow(0 0 8px #ed42ff55);
+        }
+        @media (prefers-reduced-motion: no-preference) {
+          .hero-role { animation: roleShine 7s linear 1.2s infinite; }
+        }
+      }
+    }
+    @keyframes roleShine {
+      0% { background-position: 100% 0, 0 0; }
+      22%, 100% { background-position: 0 0, 0 0; }
+    }
     .hero-bio { color: var(--muted); font-size: 0.95rem; line-height: 1.75; margin-bottom: 24px; max-width: 460px; }
     .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
 
