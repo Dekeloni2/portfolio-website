@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Minecraft Live Service Design | Dekel Riess</title>
-  <meta name="description" content="Minecraft server design since 2014. One server reached about 300 concurrent players, and YourGame bought a card trading concept." />
+  <meta name="description" content="Minecraft server design since 2014. One server reached about 200 concurrent players, and YourGame bought a card trading concept." />
   <link rel="icon" type="image/png" href="favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Minecraft Live Service Design | Dekel Riess" />
-  <meta property="og:description" content="Minecraft server design since 2014. One server reached about 300 concurrent players, and YourGame bought a card trading concept." />
+  <meta property="og:description" content="Minecraft server design since 2014. One server reached about 200 concurrent players, and YourGame bought a card trading concept." />
   <meta property="og:url" content="https://dekeloni2.github.io/portfolio-website/minecraft.html" />
   <meta property="og:image" content="https://dekeloni2.github.io/portfolio-website/og/minecraft.png" />
   <meta property="og:image:width" content="1200" />
@@ -230,9 +230,9 @@
     .gif-showcase { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
     .gif-slot { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color 0.2s, transform 0.2s; }
     .gif-slot:hover { border-color: rgba(147,51,234,0.6); transform: translateY(-3px); box-shadow: 0 0 28px rgba(147,51,234,0.12); }
-    .gif-slot video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; image-rendering: pixelated; }
+    .gif-slot video, .gif-slot img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; image-rendering: pixelated; }
     .gif-slot .gif-placeholder { display: none; }
-    .gif-slot.gif-missing video { display: none; }
+    .gif-slot.gif-missing video, .gif-slot.gif-missing img { display: none; }
     .gif-slot.gif-missing .gif-placeholder {
       display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
       aspect-ratio: 16 / 9; background: repeating-linear-gradient(45deg, rgba(147,51,234,0.04), rgba(147,51,234,0.04) 10px, transparent 10px, transparent 20px);
@@ -302,13 +302,13 @@
           <h2 style="margin:0;">Minecraft server design</h2>
         </div>
         <p class="concept">
-          I learned game design running Minecraft servers. I worked solo on some projects and with small teams on others. Our biggest server drew about 300 players at once.
+          I learned game design running Minecraft servers. I worked solo on some projects and with small teams on others. Our biggest server drew about 200 players at once.
         </p>
         <div class="game-info-row">
           <div class="game-info-item"><span class="game-info-key">Years</span><span class="game-info-val">Since 2014</span></div>
           <div class="game-info-item"><span class="game-info-key">Platform</span><span class="game-info-val">Minecraft (Java) multiplayer servers</span></div>
           <div class="game-info-item"><span class="game-info-key">Role</span><span class="game-info-val">Lead game designer and technical designer</span></div>
-          <div class="game-info-item"><span class="game-info-key">Scale</span><span class="game-info-val">About 300 concurrent players at peak</span></div>
+          <div class="game-info-item"><span class="game-info-key">Scale</span><span class="game-info-val">About 200 concurrent players at peak</span></div>
           <div class="game-info-item"><span class="game-info-key">My work</span><span class="game-info-val">World layout, progression, economy, quests, live content and textures</span></div>
         </div>
         <a href="https://docs.google.com/document/d/1oqzfVGrg5s3YNIGHqwxjItKhmd3gzFKwkxDQOZa_nqc/edit" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:20px; width:100%; justify-content:center;">Read an RPG server GDD ↗</a>
@@ -320,7 +320,7 @@
         <div class="key-decisions">
           <h3>Design notes</h3>
           <ol>
-            <li><strong>Spelling in combat</strong> let kids practice without pausing the game. <a href="#now">More ↓</a></li>
+            <li>How we built English practice into Minecraft’s combat and crafting. <a href="#now">More ↓</a></li>
             <li><strong>Level gates</strong> let me control when new areas opened up. <a href="#principles">More ↓</a></li>
             <li><strong>Distinct landmarks</strong> helped players navigate without a minimap. <a href="#principles">More ↓</a></li>
             <li><strong>Tougher enemies</strong> guarded the best loot deeper in the map. <a href="#principles">More ↓</a></li>
@@ -355,160 +355,102 @@
 
 
     <!-- ═══ What I'm running now ═══ -->
-    <div id="now" style="margin-top:80px; scroll-margin-top:80px;">
-      <div class="section-line">Teaching English in Minecraft</div>
-      <p class="body-text" style="max-width:700px; margin-bottom:28px;">
-        School Planet Labs gave Hebrew-speaking kids a way to practice English in Minecraft. To craft a bed, you had to spell BED.
-      </p>
-
-      <div class="server">
-        <div class="server-body">
-          <div class="server-head">
-            <h3>School Planet Labs</h3>
-            <span class="badge badge-shelf">Shelved · Dec 2026</span>
-          </div>
-          <div class="server-kind">Educational server · live service</div>
-          <div style="display:grid; grid-template-columns: 1.4fr 1fr; gap:22px; align-items:start;">
-            <div>
-              <div class="server-cols" style="grid-template-columns:1fr;">
-                <div>
-                  <h5>How it worked</h5>
-                  <p>The space RPG on the whiteboard became a OneBlock server. Kids earned Space Coin by filling in missing letters on monsters or spelling words at a crafting bench. After about 50 mined blocks, the game paused for a four-minute English lesson.</p>
-                </div>
-                <div style="margin-top:14px;">
-                  <h5>When to stop play</h5>
-                  <p>How often can you interrupt a kid who’s busy mining? Too many breaks made it hard to stay interested. Too few left little time to practice.</p>
-                </div>
-                <div style="margin-top:14px;">
-                  <h5>What worked</h5>
-                  <p>Letter mobs and the word machine let kids practice without stopping play. Separate lessons were easier to track on the parent dashboard, but they got in the way. A better measure might be which words kids can spell while crafting.</p>
-                </div>
-                <div style="margin-top:14px;">
-                  <h5>My role</h5>
-                  <p>Lead game design, lesson pacing, rewards and plugins for the lesson engine, parent dashboard and admin panel.</p>
-                </div>
-              </div>
-            </div>
-            <img src="minecraft_board.jpg" alt="The whiteboard where School Planet Labs started" style="width:100%; border-radius:10px; border:1px solid var(--border);" onerror="this.style.display='none'">
-          </div>
-          <div class="server-outcome"><strong>Seven families signed up for the supervised test.</strong> Only one child played regularly, so the test couldn’t tell us how much English kids learned. We tracked game and lesson progress without collecting personal data. The project was shelved in December 2026, before the planned free tier and monthly subscription launched.</div>
-        </div>
-      </div>
-
-
-      <div style="margin-top:28px;">
-        <div class="section-line" id="lettermobs">School Planet Labs &middot; letter mobs</div>
-        <p class="body-text" style="max-width:700px; margin-bottom:22px;">A Hebrew prompt asks for the missing letter in a monster’s English name. Type it to kill the mob and earn <strong>5 Space Coin</strong>.</p>
-        <div class="gif-showcase">
-          <figure class="gif-slot">
-            <video src="schoolplanet_lettermob_zombie.mp4" aria-label="A zombie labelled ZOMB_E is killed by typing the missing letter" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
-            <figcaption>ZOMB_E <span>Type I to kill the zombie. The reward appears in chat.</span></figcaption>
-          </figure>
-          <figure class="gif-slot">
-            <video src="schoolplanet_lettermob_creeper.mp4" aria-label="A creeper labelled CREEPE_ is killed by typing the missing letter" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
-            <figcaption>CREEPE_ <span>This time you need an R.</span></figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div style="margin-top:40px;">
-        <div class="section-line" id="wordmachine">School Planet Labs &middot; Bip's Word Machine</div>
-        <p class="body-text" style="max-width:700px; margin-bottom:22px;">Drag letter tiles into the grid to spell the item you want. A whole word earns <strong>20 Space Coin</strong>, four times the reward for a single letter.</p>
-        <div class="gif-showcase">
-          <figure class="gif-slot">
-            <video src="schoolplanet_wordmachine.mp4" aria-label="Letter tiles are arranged to spell BED and the machine produces a bed" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
-            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
-            <figcaption>BED <span>The machine gives you a bed as soon as you spell it.</span></figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div style="margin-top:40px;">
-        <div class="section-line" id="sp-postmortem">School Planet Labs &middot; post mortem</div>
-        <p class="body-text" style="max-width:700px;">I shelved the server in December 2026. Seven families signed up to test it and one child played regularly. The lesson engine, parent dashboard and admin panel were all built and working, so it never failed for lack of systems.</p>
-        <p class="body-text" style="max-width:700px;">The mechanics that put English inside the gameplay worked. Both the letter mobs and the word machine were understood on sight, without me explaining them, and the single currency meant a kid earned the same way whether they were fighting or spelling.</p>
-        <p class="body-text" style="max-width:700px;">The four-minute lesson was a mistake. It stopped a loop I had built to be hard to stop, and a kid who wants to keep mining treats the lesson as the price of mining. I kept it because lessons are easy to measure and the parent dashboard needed something to report. That is the wrong reason to keep a mechanic.</p>
-        <p class="body-text" style="max-width:700px;">The design is not what ended it. Running the server meant booking sessions with parents and being the adult responsible for whether a child learned English. I do not want that job, and I knew it before the test group was ever large enough to tell me whether the teaching worked.</p>
-        <p class="body-text" style="max-width:700px;">If I built it again I would start from the mechanics that teach through play and work out how to report on those, instead of bolting on a lesson layer because it charts well. I would also get more than one regular player before building three systems around them.</p>
-      </div>
-    </div>
 
     <!-- ═══ The Servers ═══ -->
     <div id="servers" style="margin-top:80px; scroll-margin-top:80px;">
-      <div class="section-line">Other servers</div>
-
-      <div class="server">
-        <img class="server-media" src="minecraft_rpg_world.jpg" alt="Custom RPG world with shaders, custom trees, farmland and paths" onerror="this.style.display='none'">
-        <div class="server-body">
-          <div class="server-head">
-            <h3>Solo RPG</h3>
-            <span class="badge badge-shelf">Designed · Full GDD</span>
-          </div>
-          <div class="server-kind">World design and progression</div>
-          <div class="server-cols">
-            <div>
-              <h5>Progression</h5>
-              <p>Players could pick a profession, build a home and complete card collections for stat bonuses.</p>
-            </div>
-            <div>
-              <h5>The world</h5>
-              <p>I split the map into zones about 70×70 blocks across, each with up to four exits. Players start in a green valley (levels 1 to 30). Later areas include a port, a warrior village in the chalk mountains, the magic city of Arcanum, a graveyard city and the forbidden Temple (levels 50 to 80). In the crime district, a villain hides in an underground railway. Each of the three floors in Midas’ Tunnel has tougher enemies and better loot.</p>
-            </div>
-          </div>
-          <div class="server-outcome">I also designed prestige and rebirth, a rune-peeling minigame and a parkour dimension for players who wanted to level up without fighting. I ran out of time to build it, but I’d like to come back to it.</div>
-          <div class="server-foot">
-            <a class="server-link" href="https://docs.google.com/document/d/1oqzfVGrg5s3YNIGHqwxjItKhmd3gzFKwkxDQOZa_nqc/edit" target="_blank" rel="noopener">Read the GDD ↗</a>
-          </div>
-        </div>
-      </div>
+      <div class="section-line">The servers</div>
 
       <div class="server">
         <div class="server-body">
           <div class="server-head">
-            <h3>PixelStory</h3>
-            <span class="badge badge-wip">Closed beta · ~50 players</span>
+            <h3>Dragon Cube</h3>
+            <span class="badge badge-done">Peak &middot; ~200 players online</span>
           </div>
-          <div class="server-kind">RPG server · concept, balance, economy and custom textures</div>
+          <div class="server-kind">Dragon Ball game mode on YourPixel &middot; Combat, progression and custom textures</div>
           <div class="server-cols">
             <div>
-              <h5>Combat</h5>
-              <p>Elves fight with bows, giants soak up damage and fairies fly and support the group. Dwarves are quick backstabbers. Angels unlock late in the game.</p>
+              <h5>How it worked</h5>
+              <p>Players chose a race, equipped three attacks and fought mobs to earn upgrade tokens. They could also train individual skills between fights.</p>
             </div>
             <div>
-              <h5>The world</h5>
-              <p>Each race had a home city. The human capital was the main landmark, and the graveyard surrounded a single enormous tree. We gave stronger gear more detailed textures so players could judge it at a glance.</p>
+              <h5>Lead game designer</h5>
+              <p>My role covered race stats, attack design, the training curve and upgrade values. Two teammates joined later to handle development and balancing.</p>
             </div>
           </div>
-          <div class="server-outcome">We closed the beta when we could no longer pay a programmer. The custom textures have since been lost.</div>
-          <div class="server-foot">
-            <a class="server-link" href="https://docs.google.com/document/d/1TAOHihi4RsB5LGpRu0Bj8BJHLbCApEnbnRPt8_K3ktc/edit" target="_blank" rel="noopener">Read the design doc ↗</a>
-            <span style="font-size:0.76rem; color:var(--muted);">The showcase video is private for now</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="server">
-        <div class="server-body">
-          <div class="server-head">
-            <h3>Our biggest server</h3>
-            <span class="badge badge-done">Ran live · ~300 concurrent</span>
-          </div>
-          <div class="server-kind">Original server · gameplay loop and textures</div>
-          <div class="server-cols">
+          <div class="server-cols" style="margin-top:18px;">
             <div>
-              <h5>Team of three</h5>
-              <p>We built the server from scratch as a team of two designers and a programmer.</p>
+              <h5>Choosing a race</h5>
+              <p>Each of the five races plays differently. A Namekian can take a beating. A Bo hits harder and moves faster, but has very little protection.</p>
             </div>
             <div>
-              <h5>My work</h5>
-              <p>About 90% of the gameplay design, plus the textures.</p>
+              <h5>Equipping attacks</h5>
+              <p>You can equip three attacks at a time, one each for left click, right click and the drop key.</p>
             </div>
           </div>
+          <div class="server-cols" style="margin-top:18px;">
+            <div>
+              <h5>Training skills</h5>
+              <p>We let players train each attack separately. You could focus on your favorite move or split your practice time across all three.</p>
+            </div>
+            <div>
+              <h5>Upgrading your character</h5>
+              <p>Defeated enemies drop tokens you can spend on your character’s health and power.</p>
+            </div>
+          </div>
+          <div class="server-outcome">We gave each player their own training room so nobody had to compete for kills.</div>
           <div class="server-foot">
             <a class="server-link" href="https://youtu.be/1Ps4Xxkx8eI" target="_blank" rel="noopener">Watch the showcase ↗</a>
           </div>
+        </div>
+      </div>
+
+      <div style="margin-top:40px;">
+        <div class="section-line" id="dc-training">Skill training</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">We used your best score in the memory game to set each skill’s stats. The further you got with a skill, the more damage it dealt and the shorter its cooldown became.</p>
+        <div class="gif-showcase">
+          <figure class="gif-slot">
+            <img src="dragoncube_before.png" alt="Destructo Disk at Train Record 0, Damage 2.25, Charge Time 4.0s">
+            <figcaption>Destructo Disk before training <span>· 2.25 damage · 4.0s charge</span></figcaption>
+          </figure>
+          <figure class="gif-slot">
+            <img src="dragoncube_after.png" alt="Destructo Disk at Train Record 130, Damage 5.175, Charge Time 1.7s">
+            <figcaption>Destructo Disk at 130 points <span>· 5.175 damage · 1.7s charge</span></figcaption>
+          </figure>
+        </div>
+        <div class="gif-showcase" style="margin-top:18px;">
+          <figure class="gif-slot">
+            <video src="dragoncube_training.mp4" aria-label="The colour memory minigame used to train an attack" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+            <figcaption>Memory game <span>· Pick a skill and repeat the colors in order to power up that attack.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div style="margin-top:40px;">
+        <div class="section-line" id="dc-race">Race selection and upgrades</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">We used bars to make it easy to compare Attack, Protection and Speed across races. For upgrades, we showed the exact stat increase next to the price.</p>
+        <div class="gif-showcase">
+          <figure class="gif-slot">
+            <video src="dragoncube_race.mp4" aria-label="Browsing the race selection menu and comparing stat bars" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+            <figcaption>Race selection <span>· Saiyans are all-rounders. Arcosians are slow and tough, while Bo are fast and fragile.</span></figcaption>
+          </figure>
+          <figure class="gif-slot">
+            <img src="dragoncube_upgrades.png" alt="The upgrades menu showing Max Health at 35.0 plus 1.75 for 200 tokens">
+            <figcaption>Max Health <span>· Spending 200 tokens here would raise your health from 35 to 36.75.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div style="margin-top:40px;">
+        <div class="section-line" id="dc-combat">Fighting Saibamen</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">Four seconds feels like a long time to charge an attack when the Saibamen are closing in. Even in the training room, they can take most of your health.</p>
+        <div class="gif-showcase">
+          <figure class="gif-slot">
+            <video src="dragoncube_combat.mp4" aria-label="Fighting Saibamen in an instanced training room with a charging attack" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+            <figcaption>Destructo Disk <span>· The disk fires when the bar fills. Defeating a Saibaman earns upgrade tokens.</span></figcaption>
+          </figure>
         </div>
       </div>
 
@@ -531,6 +473,168 @@
           </div>
           <div class="server-foot">
             <a class="server-link" href="https://youtu.be/Mvjvj4BttgI" target="_blank" rel="noopener">Watch the showcase ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="server">
+        <div class="server-body">
+          <div class="server-head">
+            <h3>Trading Cards: Heroes</h3>
+            <span class="badge badge-shelf">Previously live</span>
+          </div>
+          <div class="server-kind">An RPG built on the original card trading server</div>
+          <div class="server-cols">
+            <div>
+              <h5>Collecting cards</h5>
+              <p>Mobs dropped keys that opened crates. Each crate now held four cards instead of one. Players sold the cards for emeralds and could no longer trade with each other.</p>
+            </div>
+            <div>
+              <h5>Classes and equipment</h5>
+              <p>Each of the four classes had its own gear and passive bonuses. A separate inventory held gloves, rings, necklaces and artifacts.</p>
+            </div>
+          </div>
+          <div class="server-outcome"><strong>Looking back</strong>
+            <p style="margin-top:6px;">I changed too much at once. Players came back to trade cards and found an RPG where they couldn’t even trade. The menus were getting crowded, too. It took six lines of tooltip text just to explain the new inventory.</p>
+            <p style="margin-top:10px;">The server lost its players, and I no longer have the data to tell whether they left at the menu or after a session. Next time, I’d introduce one change at a time and track how many players came back.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:40px;">
+        <div class="section-line" id="tc-heroes">Rebirth and equipment</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">Rebirth was the first prestige system I designed. Once players reached level 200 in any class and had 10 million emeralds, they could reset their character for a Rebirth Token.</p>
+        <div class="gif-showcase">
+          <figure class="gif-slot">
+            <img src="tcheroes_rebirth.png" alt="The Rebirth tooltip describing a full character reset for a Rebirth Token">
+            <figcaption>Rebirth <span>· Players could spend tokens on weapons, armor, rings and artifacts.</span></figcaption>
+          </figure>
+          <figure class="gif-slot">
+            <img src="tcheroes_specialinv.png" alt="An item tooltip explaining the special inventory in several lines of text">
+            <figcaption>Special inventory <span>· Gear in these slots gave players extra health or damage.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div id="now" style="margin-top:40px; scroll-margin-top:80px;">
+      <div class="section-line">Teaching English in Minecraft</div>
+      <p class="body-text" style="max-width:700px; margin-bottom:28px;">
+        School Planet Labs was an educational platform for Hebrew-speaking kids learning English. Our biggest challenge was giving kids a reason to use English without asking them to stop playing Minecraft.
+      </p>
+
+      <div class="server">
+        <div class="server-body">
+          <div class="server-head">
+            <h3>School Planet Labs</h3>
+            <span class="badge badge-shelf">Shelved · Dec 2026</span>
+          </div>
+          <div class="server-kind">Minecraft OneBlock · English language learning</div>
+          <div style="display:grid; grid-template-columns: 1.4fr 1fr; gap:22px; align-items:start;">
+            <div>
+              <div class="server-cols" style="grid-template-columns:1fr;">
+                <div>
+                  <h5>How it worked</h5>
+                  <p>We started with the space RPG on the whiteboard and ended up building around OneBlock. Kids mined a single block that kept regenerating. Between blocks, they collected letters and fought mobs.</p>
+                </div>
+                <div style="margin-top:14px;">
+                  <h5>Where kids got stuck</h5>
+                  <p>After about 50 blocks, kids had to switch to a website connected to the server and complete a four-minute lesson before they could keep mining. Some needed a parent to read the instructions and show them where to click.</p>
+                </div>
+                <div style="margin-top:14px;">
+                  <h5>What worked better</h5>
+                  <p>Kids figured out letter mobs and Mip’s Word Machine on their own. Filling in a missing letter defeated a monster. Spelling a whole word let them craft an item. Both earned them Space Coin.</p>
+                </div>
+                <div style="margin-top:14px;">
+                  <h5>My role</h5>
+                  <p>Lead game design, lesson pacing, rewards and plugins for the lesson engine, parent dashboard and admin panel.</p>
+                </div>
+              </div>
+            </div>
+            <img src="minecraft_board.jpg" alt="The whiteboard where School Planet Labs started" style="width:100%; border-radius:10px; border:1px solid var(--border);" onerror="this.style.display='none'">
+          </div>
+          <div class="server-outcome"><strong>Seven families signed up for the supervised test.</strong> Only one child played regularly, so we couldn’t draw conclusions about how much English kids learned. We tracked game and lesson progress without collecting personal data.</div>
+        </div>
+      </div>
+      <div style="margin-top:28px;">
+        <div class="section-line" id="lettermobs">Letter mobs</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">A Hebrew prompt asks for the missing letter in a monster’s English name. Type it to kill the mob and earn <strong>5 Space Coin</strong>.</p>
+        <div class="gif-showcase">
+          <figure class="gif-slot">
+            <video src="schoolplanet_lettermob_zombie.mp4" aria-label="A zombie labelled ZOMB_E is killed by typing the missing letter" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+            <figcaption>ZOMB_E <span>Type I to kill the zombie. The reward appears in chat.</span></figcaption>
+          </figure>
+          <figure class="gif-slot">
+            <video src="schoolplanet_lettermob_creeper.mp4" aria-label="A creeper labelled CREEPE_ is killed by typing the missing letter" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+            <figcaption>CREEPE_ <span>This time you need an R.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div style="margin-top:40px;">
+        <div class="section-line" id="wordmachine">Mip’s Word Machine</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">Drag letter tiles into the grid to spell the item you want. A whole word earns <strong>20 Space Coin</strong>, four times the reward for a single letter.</p>
+        <div class="gif-showcase">
+          <figure class="gif-slot">
+            <video src="schoolplanet_wordmachine.mp4" aria-label="Letter tiles are arranged to spell BED and the machine produces a bed" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
+            <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
+            <figcaption>Crafting with letters <span>· The finished item appears as soon as the last tile is in place.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div style="margin-top:40px;">
+        <div class="section-line" id="sp-postmortem">Looking back at School Planet Labs</div>
+        <p class="body-text" style="max-width:700px;">At first, we liked the idea of connecting Minecraft to a lesson website. It made progress easy to show on the parent dashboard. But a kid who could fight a zombie on their own suddenly needed an adult just to start the lesson.</p>
+        <p class="body-text" style="max-width:700px;">If we built it again, we’d keep the practice inside Minecraft and show parents which words their kids could spell while crafting. We’d test that with more regular players before building out the dashboard.</p>
+        <p class="body-text" style="max-width:700px;">I shelved the project in December 2026, before we launched the planned free tier and monthly subscription. Running it meant scheduling sessions with parents and taking responsibility for each child’s English lessons. I realized I didn’t want to take that on long term.</p>
+      </div>
+      </div>
+
+      <div class="server">
+        <div class="server-body">
+          <div class="server-head">
+            <h3>PixelStory</h3>
+            <span class="badge badge-wip">Closed beta · ~50 players</span>
+          </div>
+          <div class="server-kind">RPG server · concept, balance, economy and custom textures</div>
+          <div class="server-cols">
+            <div>
+              <h5>Combat</h5>
+              <p>Elves fight with bows, giants soak up damage and fairies fly and support the group. Dwarves are quick backstabbers. Angels unlock late in the game.</p>
+            </div>
+            <div>
+              <h5>The world</h5>
+              <p>Each race had a home city. The human capital was the main landmark, and the graveyard surrounded a single enormous tree. We gave stronger gear more detailed textures so players could judge it at a glance.</p>
+            </div>
+          </div>
+          <div class="server-outcome">We closed the beta when we could no longer pay a programmer. The custom textures have since been lost, and no footage of the server survives, so the design doc is all that is left of it.</div>
+          <div class="server-foot">
+            <a class="server-link" href="https://docs.google.com/document/d/1TAOHihi4RsB5LGpRu0Bj8BJHLbCApEnbnRPt8_K3ktc/edit" target="_blank" rel="noopener">Read the design doc ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="server">
+        <img class="server-media" src="minecraft_rpg_world.jpg" alt="Custom RPG world with shaders, custom trees, farmland and paths" onerror="this.style.display='none'">
+        <div class="server-body">
+          <div class="server-head">
+            <h3>Solo RPG</h3>
+            <span class="badge badge-shelf">Designed · Full GDD</span>
+          </div>
+          <div class="server-kind">World design and progression</div>
+          <div class="server-cols">
+            <div>
+              <h5>Progression</h5>
+              <p>Players could pick a profession, build a home and complete card collections for stat bonuses.</p>
+            </div>
+            <div>
+              <h5>The world</h5>
+              <p>I split the map into zones about 70×70 blocks across, each with up to four exits. Players start in a green valley (levels 1 to 30). Later areas include a port, a warrior village in the chalk mountains, the magic city of Arcanum, a graveyard city and the forbidden Temple (levels 50 to 80). In the crime district, a villain hides in an underground railway. Each of the three floors in Midas’ Tunnel has tougher enemies and better loot.</p>
+            </div>
+          </div>
+          <div class="server-outcome">I also designed prestige and rebirth, a rune-peeling minigame and a parkour dimension for players who wanted to level up without fighting. I ran out of time to build it, but I’d like to come back to it.</div>
+          <div class="server-foot">
+            <a class="server-link" href="https://docs.google.com/document/d/1oqzfVGrg5s3YNIGHqwxjItKhmd3gzFKwkxDQOZa_nqc/edit" target="_blank" rel="noopener">Read the GDD ↗</a>
           </div>
         </div>
       </div>
