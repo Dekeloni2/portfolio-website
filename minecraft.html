@@ -366,47 +366,47 @@
             <h3>Dragon Cube</h3>
             <span class="badge badge-done">Peak &middot; ~200 players online</span>
           </div>
-          <div class="server-kind">Dragon Ball game mode on YourPixel &middot; Combat, progression and custom textures</div>
+          <div class="server-kind">Dragon Ball fan RPG on YourPixel &middot; Primarily PvE</div>
           <div class="server-cols">
             <div>
               <h5>How it worked</h5>
-              <p>Players chose a race, equipped three attacks and fought mobs to earn upgrade tokens. They could also train individual skills between fights.</p>
+              <p>Players chose a race and fought mobs to earn upgrade tokens. Between fights, they spent tokens on health and power, trained their attacks or took a break to build a house.</p>
             </div>
             <div>
               <h5>Lead game designer</h5>
-              <p>My role covered race stats, attack design, the training curve and upgrade values. Two teammates joined later to handle development and balancing.</p>
+              <p>My role covered race stats, attacks, the training curve and upgrade values. Two teammates joined later to handle development and balancing.</p>
             </div>
           </div>
           <div class="server-cols" style="margin-top:18px;">
             <div>
-              <h5>Choosing a race</h5>
-              <p>Each of the five races plays differently. A Namekian can take a beating. A Bo hits harder and moves faster, but has very little protection.</p>
+              <h5>Story progression</h5>
+              <p>Players unlocked skills as they advanced through the story. We planned to adapt all of Dragon Ball Z.</p>
             </div>
             <div>
               <h5>Equipping attacks</h5>
-              <p>You can equip three attacks at a time, one each for left click, right click and the drop key.</p>
+              <p>Players could equip three attacks at a time, one each for left click, right click and the drop key.</p>
             </div>
           </div>
           <div class="server-cols" style="margin-top:18px;">
             <div>
-              <h5>Training skills</h5>
-              <p>We let players train each attack separately. You could focus on your favorite move or split your practice time across all three.</p>
+              <h5>Class balance</h5>
+              <p>Our biggest challenge was keeping all four classes worth playing as players unlocked skills and upgraded their stats.</p>
             </div>
             <div>
-              <h5>Upgrading your character</h5>
-              <p>Defeated enemies drop tokens you can spend on your character’s health and power.</p>
+              <h5>Training rooms</h5>
+              <p>We gave each player a private room to fight Saibamen and earn training points without competing for kills.</p>
             </div>
           </div>
-          <div class="server-outcome">We gave each player their own training room so nobody had to compete for kills.</div>
           <div class="server-foot">
             <a class="server-link" href="https://youtu.be/1Ps4Xxkx8eI" target="_blank" rel="noopener">Watch the showcase ↗</a>
+            <a class="server-link" href="#dc-combat">Why we let players camp ↓</a>
           </div>
         </div>
       </div>
 
       <div style="margin-top:40px;">
         <div class="section-line" id="dc-training">Skill training</div>
-        <p class="body-text" style="max-width:700px; margin-bottom:22px;">We used your best score in the memory game to set each skill’s stats. The further you got with a skill, the more damage it dealt and the shorter its cooldown became.</p>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">Players trained each attack separately by repeating a sequence of colors from memory. A higher score meant more damage and a shorter cooldown for that attack.</p>
         <div class="gif-showcase">
           <figure class="gif-slot">
             <img src="dragoncube_before.png" alt="Destructo Disk at Train Record 0, Damage 2.25, Charge Time 4.0s">
@@ -421,19 +421,19 @@
           <figure class="gif-slot">
             <video src="dragoncube_training.mp4" aria-label="The colour memory minigame used to train an attack" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
             <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
-            <figcaption>Memory game <span>· Pick a skill and repeat the colors in order to power up that attack.</span></figcaption>
+            <figcaption>Memory game <span>· Each attack had its own best score. Beating it made that attack stronger.</span></figcaption>
           </figure>
         </div>
       </div>
 
       <div style="margin-top:40px;">
         <div class="section-line" id="dc-race">Race selection and upgrades</div>
-        <p class="body-text" style="max-width:700px; margin-bottom:22px;">We used bars to make it easy to compare Attack, Protection and Speed across races. For upgrades, we showed the exact stat increase next to the price.</p>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">Saiyans were the only race that could transform. Namekians could take a beating, while Bo traded protection for speed and damage.</p>
         <div class="gif-showcase">
           <figure class="gif-slot">
             <video src="dragoncube_race.mp4" aria-label="Browsing the race selection menu and comparing stat bars" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
             <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
-            <figcaption>Race selection <span>· Saiyans are all-rounders. Arcosians are slow and tough, while Bo are fast and fragile.</span></figcaption>
+            <figcaption>Race selection <span>· Players could compare Attack, Protection and Speed before choosing a race.</span></figcaption>
           </figure>
           <figure class="gif-slot">
             <img src="dragoncube_upgrades.png" alt="The upgrades menu showing Max Health at 35.0 plus 1.75 for 200 tokens">
@@ -443,15 +443,22 @@
       </div>
 
       <div style="margin-top:40px;">
-        <div class="section-line" id="dc-combat">Fighting Saibamen</div>
-        <p class="body-text" style="max-width:700px; margin-bottom:22px;">Four seconds feels like a long time to charge an attack when the Saibamen are closing in. Even in the training room, they can take most of your health.</p>
+        <div class="section-line" id="dc-combat" style="scroll-margin-top:80px;">Why we let players camp</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:14px;">Players quickly found spots where they could hit the Saibamen without getting hit back. Once they found one, they could stand there and farm training points indefinitely.</p>
+        <p class="body-text" style="max-width:700px; margin-bottom:22px;">We liked that players had figured out how to use the map to their advantage. We kept those spots open, but if a player stood still for too long, each kill earned fewer training points.</p>
         <div class="gif-showcase">
           <figure class="gif-slot">
             <video src="dragoncube_combat.mp4" aria-label="Fighting Saibamen in an instanced training room with a charging attack" autoplay loop muted playsinline preload="metadata" onerror="this.closest('.gif-slot').classList.add('gif-missing')"></video>
             <div class="gif-placeholder"><span class="gif-placeholder-icon">&#9670;</span><span>Preview unavailable</span></div>
-            <figcaption>Destructo Disk <span>· The disk fires when the bar fills. Defeating a Saibaman earns upgrade tokens.</span></figcaption>
+            <figcaption>Training room combat <span>· Charging Destructo Disk while the Saibamen close in.</span></figcaption>
           </figure>
         </div>
+      </div>
+
+      <div style="margin:40px 0;">
+        <div class="section-line">Looking back at Dragon Cube</div>
+        <p class="body-text" style="max-width:700px; margin-bottom:14px;">We’re especially proud of the map and the models. The grind could get tedious, but there was something satisfying about going back into a fight and seeing an attack charge twice as fast because you’d gotten better at the memory game.</p>
+        <p class="body-text" style="max-width:700px;">We shut down Dragon Cube when unstable plugins made the server too hard to maintain. If we revisited it, we’d add equipment to give players more ways to customize their characters.</p>
       </div>
 
       <div class="server">
